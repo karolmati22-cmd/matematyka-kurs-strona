@@ -192,6 +192,8 @@ sup { line-height: 0; }
 .pole.dobra { border-color: var(--dobrze-tekst); background: var(--dobrze-tlo); }
 .pole.zla { border-color: var(--zle-tekst); background: var(--zle-tlo); }
 .wiersz-pol { line-height: 3.25rem; margin: 0.5rem 0; }
+/* prawa strona równania z lukami: na telefonie linia łamie się tylko po znaku „=” */
+.prawa-strona { white-space: nowrap; }
 @media (max-width: 30rem) {
   .pole { width: 3.5rem; }
 }
