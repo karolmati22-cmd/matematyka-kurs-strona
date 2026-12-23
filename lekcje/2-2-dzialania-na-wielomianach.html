@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2.2 Działania na wielomianach i wyłączanie przed nawias — matura podstawowa z matematyki</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<header class="pasek">
+  <div class="pasek-srodek">
+    <a class="marka" href="../index.html">Matura z matematyki — poziom podstawowy</a>
+    <span class="sciezka">Moduł 2. Wyrażenia algebraiczne</span>
+  </div>
+</header>
+
+<main>
+  <p class="nadtytul">Lekcja 2.2</p>
+  <h1>Działania na wielomianach i wyłączanie przed nawias</h1>
+  <p class="wstep">
+    Dodawanie, odejmowanie i mnożenie wyrażeń z literami, a potem ruch w drugą stronę:
+    wyłączanie wspólnego czynnika przed nawias. Na maturze to drugie jest kluczem
+    do zadań z potęgami i do dowodów podzielności.
+  </p>
+
+  <h2>Trzy umiejętności</h2>
+  <ul class="wzory">
+    <li>
+      <span class="m">5x<sup>2</sup> + 3x − 2x<sup>2</sup> + x = 3x<sup>2</sup> + 4x</span>
+      <small>zbieranie wyrazów podobnych</small>
+    </li>
+    <li>
+      <span class="m">(a + b)(c + d) = ac + ad + bc + bd</span>
+      <small>mnożenie nawiasów</small>
+    </li>
+    <li>
+      <span class="m">ab + ac = a(b + c)</span>
+      <small>wyłączanie przed nawias</small>
+    </li>
+  </ul>
+  <p>
+    <strong>Wielomian</strong> to suma wyrazów takich jak <span class="m">3x<sup>2</sup></span>,
+    <span class="m">−5x</span> czy <span class="m">7</span>. Jeden taki wyraz nazywa się
+    <strong>jednomianem</strong>. Liter może być kilka, np. <span class="m">4a<sup>2</sup>b − 10ab<sup>2</sup></span>
+    — to wielomian dwóch zmiennych i działa się na nim tak samo.
+  </p>
+  <p>
+    <strong>Wyrazy podobne</strong> mają te same litery w tych samych potęgach — różnią się tylko
+    liczbą z przodu. Tylko je wolno do siebie dodawać: <span class="m">5x<sup>2</sup> − 2x<sup>2</sup> = 3x<sup>2</sup></span>,
+    ale <span class="m">3x<sup>2</sup> + 4x</span> zostaje tak, jak jest.
+  </p>
+  <p>
+    Przy mnożeniu nawiasów <strong>każdy</strong> wyraz z pierwszego nawiasu mnożymy przez
+    <strong>każdy</strong> wyraz z drugiego. Potęgi tej samej litery przy mnożeniu się dodają:
+    <span class="m">x · x<sup>2</sup> = x<sup>3</sup></span>.
+  </p>
+
+  <details class="rozwin">
+    <summary>Wyłączanie przed nawias krok po kroku</summary>
+    <p>
+      Wyłączanie to mnożenie czytane od końca. Przykład: <span class="m">6x<sup>3</sup> − 9x<sup>2</sup></span>.
+    </p>
+    <div class="przyklad">
+      <ul class="kroki">
+        <li>Liczby: największy wspólny dzielnik 6 i 9 to <span class="m">3</span>.</li>
+        <li>Litery: w obu wyrazach jest co najmniej <span class="m">x<sup>2</sup></span>.</li>
+        <li>Przed nawias idzie <span class="m">3x<sup>2</sup></span>. Każdy wyraz dzielimy przez <span class="m">3x<sup>2</sup></span>:
+          <span class="m">6x<sup>3</sup> : 3x<sup>2</sup> = 2x</span>, <span class="m">9x<sup>2</sup> : 3x<sup>2</sup> = 3</span>.</li>
+        <li class="wynik-przykladu"><span class="m">6x<sup>3</sup> − 9x<sup>2</sup> = 3x<sup>2</sup>(2x − 3)</span></li>
+      </ul>
+    </div>
+    <p>
+      Sprawdzenie zawsze jest proste: wymnóż z powrotem. <span class="m">3x<sup>2</sup> · 2x = 6x<sup>3</sup></span>
+      i <span class="m">3x<sup>2</sup> · 3 = 9x<sup>2</sup></span> — zgadza się.
+    </p>
+    <p>
+      Na rysunku: prostokąt o bokach <span class="m">a</span> i <span class="m">b + c</span> ma pole
+      <span class="m">a(b + c)</span>, a jednocześnie składa się z dwóch prostokątów o polach
+      <span class="m">ab</span> i <span class="m">ac</span>.
+    </p>
+    <svg class="rysunek" viewBox="0 0 260 150" role="img"
+         aria-label="Prostokąt o wysokości a i szerokości b plus c podzielony na prostokąt a razy b i prostokąt a razy c">
+      <rect x="30" y="10" width="140" height="100" fill="#99f6e4" stroke="#134e4a" stroke-width="2"/>
+      <rect x="170" y="10" width="80" height="100" fill="#fed7aa" stroke="#134e4a" stroke-width="2"/>
+      <g font-family="Cambria Math, Cambria, Times New Roman, serif" font-size="20" fill="#134e4a" text-anchor="middle">
+        <text x="100" y="67">ab</text>
+        <text x="210" y="67">ac</text>
+        <text x="100" y="138">b</text>
+        <text x="210" y="138">c</text>
+        <text x="15" y="67">a</text>
+      </g>
+    </svg>
+  </details>
+
+  <h2>Zadania z matury — krok po kroku</h2>
+  <p>
+    Najpierw spróbuj rozwiązać zadanie samodzielnie, a potem porównaj z rozwiązaniem.
+    <span class="w">Pomarańczowy kolor</span> pokazuje miejsce, na które warto spojrzeć.
+  </p>
+
+  <!-- Jedno zadanie = jeden blok <article class="matura">: pasek ze źródłem, wycinek z arkusza,
+       rozwiązanie. Obrazki wycina skrypt arkusze/skrypty/wytnij_do_lekcji.py. -->
+
+  <article class="matura">
+    <div class="matura-naglowek">
+      <span>Matura, maj 2025 · zadanie 2</span>
+      <span class="ile-pkt">1 pkt</span>
+    </div>
+    <figure class="wycinek-ramka">
+      <img class="wycinek" src="obrazy/MMAP-2505-zadanie-2.png" width="986" height="263"
+           alt="Zadanie 2. Liczba ułamek: 5 do potęgi 12 plus 5 do potęgi 13 plus 5 do potęgi 14, przez 5 do potęgi 12, jest równa: A. 30, B. 31, C. 5 do potęgi 12, D. 5 do potęgi 27.">
+      <figcaption>Treść zadania: Centralna Komisja Egzaminacyjna, arkusz MMAP-P0-100-A-2505.</figcaption>
+    </figure>
+    <div class="rozw">
+      <h3>Rozwiązanie</h3>
+      <p class="pomysl"><strong>Pomysł:</strong> tych potęg nie da się policzyć bez kalkulatora — i nie trzeba.
+        W liczniku każdy wyraz zawiera <span class="m">5<sup>12</sup></span>, więc wyłączamy go przed nawias
+        i skracamy z mianownikiem.</p>
+      <ol class="kroki-m">
+        <li>
+          <h4>Zapisz każdą potęgę przez <span class="m">5<sup>12</sup></span></h4>
+          <p>Przy mnożeniu potęg o tej samej podstawie wykładniki się dodają, więc
+            <span class="m">5<sup>13</sup> = 5<sup>12</sup> · 5</span> i
+            <span class="m">5<sup>14</sup> = 5<sup>12</sup> · 5<sup>2</sup></span>.</p>
+          <div class="rachunek">
+            <span class="m">5<sup>12</sup> + 5<sup>13</sup> + 5<sup>14</sup> = <span class="w">5<sup>12</sup></span> · 1 + <span class="w">5<sup>12</sup></span> · 5 + <span class="w">5<sup>12</sup></span> · 25</span>
+          </div>
+        </li>
+        <li>
+          <h4>Wyłącz <span class="m">5<sup>12</sup></span> przed nawias</h4>
+          <p>Z pierwszego wyrazu zostaje w nawiasie <span class="m">1</span> — nie zero.</p>
+          <div class="rachunek">
+            <span class="m">= <span class="w">5<sup>12</sup></span>(1 + 5 + 25) = 5<sup>12</sup> · 31</span>
+          </div>
+        </li>
+        <li>
+          <h4>Skróć z mianownikiem</h4>
+          <div class="rachunek">
+            <span class="m">
+              <span class="ulamek"><span><span class="skr">5<sup>12</sup></span> · 31</span><span><span class="skr">5<sup>12</sup></span></span></span>
+              = <strong>31</strong>
+            </span>
+          </div>
+        </li>
+      </ol>
+      <p class="odp">Odpowiedź: B</p>
+      <p class="blad-typowy"><strong>Uwaga na błąd.</strong> Potęg nie wolno dodawać przez dodawanie wykładników:
+        <span class="m zle-zapis">5<sup>12</sup> + 5<sup>13</sup> + 5<sup>14</sup> = 5<sup>39</sup></span>.
+        Ten błąd prowadzi do <span class="m">5<sup>39</sup> : 5<sup>12</sup> = 5<sup>27</sup></span>, czyli odpowiedzi D.
+        Wykładniki dodaje się tylko przy <strong>mnożeniu</strong> potęg.</p>
+      <p class="inaczej"><strong>Inny sposób.</strong> Ułamek z sumą w liczniku można rozbić na trzy ułamki:
+        <span class="m">5<sup>12</sup>/5<sup>12</sup> + 5<sup>13</sup>/5<sup>12</sup> + 5<sup>14</sup>/5<sup>12</sup> = 1 + 5 + 25 = 31</span>.</p>
+    </div>
+  </article>
+
+  <article class="matura">
+    <div class="matura-naglowek">
+      <span>Matura, maj 2025 · zadanie 5</span>
+      <span class="ile-pkt">2 pkt · dowód</span>
+    </div>
+    <figure class="wycinek-ramka">
+      <img class="wycinek" src="obrazy/MMAP-2505-zadanie-5.png" width="986" height="141"
+           alt="Zadanie 5. Wykaż, że dla każdej nieparzystej liczby naturalnej n liczba 3n kwadrat plus 2n plus 7 jest podzielna przez 4.">
+      <figcaption>Treść zadania: Centralna Komisja Egzaminacyjna, arkusz MMAP-P0-100-A-2505.</figcaption>
+    </figure>
+    <div class="rozw">
+      <h3>Rozwiązanie</h3>
+      <p class="pomysl"><strong>Pomysł:</strong> „podzielna przez 4” znaczy: da się ją zapisać jako
+        <span class="m">4 · (liczba całkowita)</span>. Liczbę nieparzystą zapisujemy jako
+        <span class="m">2k + 1</span>, wstawiamy, wymnażamy nawiasy i wyłączamy 4 przed nawias.</p>
+      <ol class="kroki-m">
+        <li>
+          <h4>Zapisz liczbę nieparzystą wzorem</h4>
+          <p>Każda nieparzysta liczba naturalna to <span class="m">n = 2k + 1</span>, gdzie
+            <span class="m">k</span> jest liczbą całkowitą, <span class="m">k ≥ 0</span>.</p>
+          <div class="rachunek">
+            <span class="m">3n<sup>2</sup> + 2n + 7 = 3(2k + 1)<sup>2</sup> + 2(2k + 1) + 7</span>
+          </div>
+        </li>
+        <li>
+          <h4>Kwadrat sumy z lekcji 2.1</h4>
+          <div class="rachunek">
+            <span class="m">(2k + 1)<sup>2</sup> = 4k<sup>2</sup> + 4k + 1</span>
+            <span class="m">= 3<span class="w">(4k<sup>2</sup> + 4k + 1)</span> + 2(2k + 1) + 7</span>
+          </div>
+        </li>
+        <li>
+          <h4>Wymnóż nawiasy</h4>
+          <p>Liczbę przed nawiasem mnożymy przez <strong>każdy</strong> wyraz w środku.</p>
+          <div class="rachunek">
+            <span class="m">= 12k<sup>2</sup> + 12k + 3 + 4k + 2 + 7</span>
+          </div>
+        </li>
+        <li>
+          <h4>Zbierz wyrazy podobne</h4>
+          <div class="rachunek">
+            <span class="m">12k + 4k = 16k</span>
+            <span class="m">3 + 2 + 7 = 12</span>
+            <span class="m">= 12k<sup>2</sup> + 16k + 12</span>
+          </div>
+        </li>
+        <li>
+          <h4>Wyłącz 4 przed nawias i zapisz wniosek</h4>
+          <p>12, 16 i 12 dzielą się przez 4.</p>
+          <div class="rachunek">
+            <span class="m">12k<sup>2</sup> + 16k + 12 = <span class="w">4</span>(3k<sup>2</sup> + 4k + 3)</span>
+          </div>
+          <p>Liczba <span class="m">k</span> jest całkowita, więc <span class="m">3k<sup>2</sup> + 4k + 3</span> też
+            jest całkowita. Liczba <span class="m">3n<sup>2</sup> + 2n + 7</span> jest zatem iloczynem 4 i liczby
+            całkowitej, czyli jest podzielna przez 4, co należało wykazać.</p>
+        </li>
+      </ol>
+      <p class="odp">Koniec dowodu</p>
+      <p class="blad-typowy"><strong>Jak to jest punktowane.</strong> Według zasad oceniania CKE 1 punkt jest już
+        za zapis <span class="m">n = 2k + 1</span> i wyrażenie z kroku 2, a 2 punkty
+        za doprowadzenie do postaci <span class="m">4(3k<sup>2</sup> + 4k + 3)</span>. Sprawdzenie na kilku
+        liczbach (np. <span class="m">n = 1, 3, 5</span>) daje 0 punktów — przykład to nie dowód.</p>
+      <p class="inaczej"><strong>Przyda się dalej.</strong> Z dwóch kolejnych liczb całkowitych, np.
+        <span class="m">n</span> i <span class="m">n + 1</span>, jedna zawsze jest parzysta. Tak samo z
+        <span class="m">n</span> i <span class="m">n + 3</span>: gdy <span class="m">n</span> jest nieparzysta,
+        to <span class="m">n + 3</span> jest parzysta.</p>
+    </div>
+  </article>
+
+  <h2>Teraz Ty</h2>
+  <p>To zadanie z matury 2026 sprawdza to samo: wyłączanie przed nawias w dowodzie. Rozwiąż je na kartce
+    i dopiero potem odsłoń rozwiązanie.</p>
+
+  <article class="matura">
+    <div class="matura-naglowek">
+      <span>Matura, maj 2026 · zadanie 7</span>
+      <span class="ile-pkt">2 pkt · dowód</span>
+    </div>
+    <figure class="wycinek-ramka">
+      <img class="wycinek" src="obrazy/MMAP-2605-zadanie-7.png" width="986" height="107"
+           alt="Zadanie 7. Wykaż, że dla każdej liczby całkowitej n liczba 7n kwadrat plus 21n jest podzielna przez 14.">
+      <figcaption>Treść zadania: Centralna Komisja Egzaminacyjna, arkusz MMAP-P0-100-A-2605.</figcaption>
+    </figure>
+    <div class="rozw">
+      <details class="rozwin">
+        <summary>Podpowiedź</summary>
+        <p><span class="m">14 = 7 · 2</span>. Co jest wspólne w wyrazach <span class="m">7n<sup>2</sup></span>
+          i <span class="m">21n</span>? A potem: czy któraś z liczb w iloczynie musi być parzysta?</p>
+      </details>
+      <details class="rozwin">
+        <summary>Pokaż rozwiązanie</summary>
+        <ol class="kroki-m">
+          <li>
+            <h4>Wyłącz wspólny czynnik</h4>
+            <p>Wspólne są: liczba 7 (bo <span class="m">21 = 7 · 3</span>) i litera <span class="m">n</span>.</p>
+            <div class="rachunek">
+              <span class="m">7n<sup>2</sup> + 21n = <span class="w">7n</span>(n + 3)</span>
+            </div>
+          </li>
+          <li>
+            <h4>Pokaż, że <span class="m">n(n + 3)</span> jest parzysta</h4>
+            <p>Gdy <span class="m">n</span> jest parzysta — iloczyn jest parzysty.
+              Gdy <span class="m">n</span> jest nieparzysta — to <span class="m">n + 3</span> jest parzysta,
+              więc iloczyn też jest parzysty. Zatem <span class="m">n(n + 3) = 2m</span> dla pewnej
+              liczby całkowitej <span class="m">m</span>.</p>
+          </li>
+          <li>
+            <h4>Zapisz wniosek</h4>
+            <div class="rachunek">
+              <span class="m">7n<sup>2</sup> + 21n = 7 · 2m = <span class="w">14</span>m</span>
+            </div>
+            <p>Liczba jest iloczynem 14 i liczby całkowitej, więc jest podzielna przez 14, co należało wykazać.</p>
+          </li>
+        </ol>
+        <p class="odp">Koniec dowodu</p>
+        <p class="blad-typowy"><strong>Jak to jest punktowane.</strong> Według zasad oceniania CKE 1 punkt jest
+          za uzasadnienie podzielności przez 7 albo przez 2, a 2 punkty — za oba. Uwaga: zapis
+          <span class="m zle-zapis">7n(n + 3) = 0</span> nie jest uzasadnieniem. To nie jest równanie —
+          nie dopisuj „= 0”.</p>
+      </details>
+    </div>
+  </article>
+
+  <h2>Najczęstsze błędy</h2>
+  <div class="uwaga">
+    <ul class="bledy">
+      <li>
+        <strong>Minus przed nawiasem.</strong>
+        <span class="m">−(x<sup>2</sup> − 4x − 1) = −x<sup>2</sup> + 4x + 1</span>. Minus zmienia znak
+        <strong>każdego</strong> wyrazu w nawiasie, nie tylko pierwszego.
+      </li>
+      <li>
+        <strong>Zgubiony iloczyn.</strong>
+        Dwa nawiasy po dwa wyrazy dają 2 · 2 = 4 iloczyny, nawias z 2 wyrazami razy nawias z 3 wyrazami —
+        6 iloczynów. Policz je, zanim zaczniesz zbierać wyrazy podobne.
+      </li>
+      <li>
+        <strong>Potęgi przy mnożeniu.</strong>
+        <span class="m">2x · 3x = 6x<sup>2</sup></span>, a nie <span class="m zle-zapis">6x</span>
+        ani <span class="m zle-zapis">5x</span>. Liczby się mnożą, wykładniki tej samej litery się dodają.
+      </li>
+      <li>
+        <strong>Dodawanie niepodobnych wyrazów.</strong>
+        <span class="m">2x<sup>2</sup> + 3x</span> to nie <span class="m zle-zapis">5x<sup>3</sup></span>
+        ani <span class="m zle-zapis">5x<sup>2</sup></span>. Tego się już nie da uprościć.
+      </li>
+      <li>
+        <strong>Zero zamiast jedynki.</strong>
+        Gdy wyłączasz cały wyraz, w nawiasie zostaje 1: <span class="m">x<sup>2</sup> + x = x(x + 1)</span>,
+        a nie <span class="m zle-zapis">x(x + 0)</span>. Wymnóż z powrotem — od razu widać błąd.
+      </li>
+    </ul>
+  </div>
+
+  <h2>Poćwicz sam</h2>
+  <p>
+    Dziewięć krótkich zadań po 1 punkcie i jedno zadanie na dowodzenie na koniec. Strona sama
+    sprawdza odpowiedzi. Każde zadanie można sprawdzić tylko raz — najpierw policz na kartce.
+  </p>
+
+  <section class="zadanie" data-typ="wybor">
+    <h3>Zadanie 1 <span class="punkty">(1 pkt)</span></h3>
+    <p>Wyrażenie <span class="m">(3x<sup>2</sup> − 2x + 5) − (x<sup>2</sup> − 4x − 1)</span> jest równe</p>
+    <ol class="odpowiedzi dwie-kolumny">
+      <li><span class="m">2x<sup>2</sup> − 6x + 4</span></li>
+      <li data-poprawna><span class="m">2x<sup>2</sup> + 2x + 6</span></li>
+      <li><span class="m">2x<sup>2</sup> + 2x + 4</span></li>
+      <li><span class="m">4x<sup>2</sup> − 6x + 4</span></li>
+    </ol>
+    <div class="rozwiazanie">
+      <span class="etykieta">Rozwiązanie</span>
+      <p>Minus zmienia znaki w drugim nawiasie:
+        <span class="m">3x<sup>2</sup> − 2x + 5 − x<sup>2</sup> + 4x + 1 = 2x<sup>2</sup> + 2x + 6</span>. Odpowiedź B.</p>
+    </div>
+  </section>
+
+  <section class="zadanie" data-typ="liczba">
+    <h3>Zadanie 2 <span class="punkty">(1 pkt)</span></h3>
+    <p>Uzupełnij luki tak, aby równość była prawdziwa dla każdej liczby <span class="m">x</span>.</p>
+    <p class="wiersz-pol">
+      <span class="m">(x + 3)(x − 5) = x<sup>2</sup> −</span>
+      <input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="2" aria-label="Współczynnik przy x">
+      <span class="m">x −</span>
+      <input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="15" aria-label="Wyraz wolny">
+    </p>
+    <div class="podpowiedz">
+      <span class="etykieta">Podpowiedź</span>
+      <p>Są cztery iloczyny: <span class="m">x · x</span>, <span class="m">x · (−5)</span>, <span class="m">3 · x</span>, <span class="m">3 · (−5)</span>.</p>
+    </div>
+    <div class="rozwiazanie">
+      <span class="etykieta">Rozwiązanie</span>
+      <p><span class="m">(x + 3)(x − 5) = x<sup>2</sup> − 5x + 3x − 15 = x<sup>2</sup> − 2x − 15</span>. W luki wpisujemy 2 i 15.</p>
+    </div>
+  </section>
+
+  <section class="zadanie" data-typ="wybor">
+    <h3>Zadanie 3 <span class="punkty">(1 pkt)</span></h3>
+    <p>Iloczyn <span class="m">2x(x<sup>2</sup> − 3x + 4)</span> jest równy</p>
+    <ol class="odpowiedzi dwie-kolumny">
+      <li><span class="m">2x<sup>3</sup> − 3x + 4</span></li>
+      <li><span class="m">2x<sup>3</sup> − 6x<sup>2</sup> + 4</span></li>
+      <li data-poprawna><span class="m">2x<sup>3</sup> − 6x<sup>2</sup> + 8x</span></li>
+      <li><span class="m">2x<sup>2</sup> − 6x + 8</span></li>
+    </ol>
+    <div class="rozwiazanie">
+      <span class="etykieta">Rozwiązanie</span>
+      <p><span class="m">2x · x<sup>2</sup> = 2x<sup>3</sup></span>, <span class="m">2x · (−3x) = −6x<sup>2</sup></span>,
+        <span class="m">2x · 4 = 8x</span>. Odpowiedź C.</p>
+    </div>
+  </section>
+
+  <section class="zadanie" data-typ="wybor">
+    <h3>Zadanie 4 <span class="punkty">(1 pkt)</span></h3>
+    <p>Wyrażenie <span class="m">6x<sup>3</sup> − 9x<sup>2</sup></span> jest równe</p>
+    <ol class="odpowiedzi dwie-kolumny">
+      <li><span class="m">3x(2x<sup>2</sup> − 3)</span></li>
+      <li data-poprawna><span class="m">3x<sup>2</sup>(2x − 3)</span></li>
+      <li><span class="m">3x<sup>2</sup>(2x − 9)</span></li>
+      <li><span class="m">3x<sup>3</sup>(2 − 3x)</span></li>
+    </ol>
+    <div class="podpowiedz">
+      <span class="etykieta">Podpowiedź</span>
+      <p>Wymnóż każdą odpowiedź z powrotem i porównaj z wyrażeniem.</p>
+    </div>
+    <div class="rozwiazanie">
+      <span class="etykieta">Rozwiązanie</span>
+      <p><span class="m">3x<sup>2</sup>(2x − 3) = 6x<sup>3</sup> − 9x<sup>2</sup></span>. Pozostałe odpowiedzi po wymnożeniu dają
+        <span class="m">6x<sup>3</sup> − 9x</span>, <span class="m">6x<sup>3</sup> − 27x<sup>2</sup></span> i
+        <span class="m">6x<sup>3</sup> − 9x<sup>4</sup></span>. Odpowiedź B.</p>
+    </div>
+  </section>
+
+  <section class="zadanie" data-typ="liczba">
+    <h3>Zadanie 5 <span class="punkty">(1 pkt)</span></h3>
+    <p>Uzupełnij luki tak, aby równość była prawdziwa dla wszystkich liczb <span class="m">a</span> i <span class="m">b</span>.</p>
+    <p class="wiersz-pol">
+      <span class="m">4a<sup>2</sup>b − 10ab<sup>2</sup> = 2ab(</span>
+      <input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="2" aria-label="Współczynnik przy a">
+      <span class="m">a −</span>
+      <input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="5" aria-label="Współczynnik przy b">
+      <span class="m">b)</span>
+    </p>
+    <div class="podpowiedz">
+      <span class="etykieta">Podpowiedź</span>
+      <p>Podziel każdy wyraz przez <span class="m">2ab</span>.</p>
+    </div>
+    <div class="rozwiazanie">
+      <span class="etykieta">Rozwiązanie</span>
+      <p><span class="m">4a<sup>2</sup>b : 2ab = 2a</span> oraz <span class="m">10ab<sup>2</sup> : 2ab = 5b</span>,
+        więc <span class="m">4a<sup>2</sup>b − 10ab<sup>2</sup> = 2ab(2a − 5b)</span>. W luki wpisujemy 2 i 5.</p>
+    </div>
+  </section>
+
+  <section class="zadanie" data-typ="liczba">
+    <h3>Zadanie 6 <span class="punkty">(1 pkt)</span></h3>
+    <p>Oblicz bez kalkulatora <span class="m">37 · 63 + 37 · 37</span>.</p>
+    <p class="wiersz-pol">
+      <label>Wynik:
+        <input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="3700">
+      </label>
+    </p>
+    <div class="podpowiedz">
+      <span class="etykieta">Podpowiedź</span>
+      <p>Liczba 37 jest w obu iloczynach. Wyłącz ją przed nawias.</p>
+    </div>
+    <div class="rozwiazanie">
+      <span class="etykieta">Rozwiązanie</span>
+      <p><span class="m">37 · 63 + 37 · 37 = 37(63 + 37) = 37 · 100 = 3700</span>.</p>
+    </div>
+  </section>
+
+  <section class="zadanie" data-typ="wybor">
+    <h3>Zadanie 7 <span class="punkty">(1 pkt)</span></h3>
+    <p>Iloczyn <span class="m">(2x − 1)(x<sup>2</sup> + x − 3)</span> jest równy</p>
+    <ol class="odpowiedzi dwie-kolumny">
+      <li><span class="m">2x<sup>3</sup> − x<sup>2</sup> − 7x − 3</span></li>
+      <li><span class="m">2x<sup>3</sup> + 3x<sup>2</sup> − 5x + 3</span></li>
+      <li><span class="m">2x<sup>3</sup> + x<sup>2</sup> − 5x + 3</span></li>
+      <li data-poprawna><span class="m">2x<sup>3</sup> + x<sup>2</sup> − 7x + 3</span></li>
+    </ol>
+    <div class="podpowiedz">
+      <span class="etykieta">Podpowiedź</span>
+      <p>Powinno wyjść 2 · 3 = 6 iloczynów, zanim zaczniesz zbierać wyrazy podobne.</p>
+    </div>
+    <div class="rozwiazanie">
+      <span class="etykieta">Rozwiązanie</span>
+      <p><span class="m">2x<sup>3</sup> + 2x<sup>2</sup> − 6x − x<sup>2</sup> − x + 3 = 2x<sup>3</sup> + x<sup>2</sup> − 7x + 3</span>. Odpowiedź D.</p>
+    </div>
+  </section>
+
+  <section class="zadanie" data-typ="pf">
+    <h3>Zadanie 8 <span class="punkty">(1 pkt)</span></h3>
+    <p>Oceń prawdziwość zdań. Punkt jest za obie poprawne odpowiedzi.</p>
+    <ul class="zdania">
+      <li data-odp="P">
+        <span>Dla każdej liczby <span class="m">x</span> zachodzi
+        <span class="m">x<sup>2</sup> + x = x(x + 1)</span>.</span>
+      </li>
+      <li data-odp="F">
+        <span>Dla każdej liczby <span class="m">x</span> zachodzi
+        <span class="m">(x + 2)(x − 3) = x<sup>2</sup> − 6</span>.</span>
+      </li>
+    </ul>
+    <div class="rozwiazanie">
+      <span class="etykieta">Rozwiązanie</span>
+      <p>
+        Pierwsze zdanie jest prawdziwe: <span class="m">x(x + 1) = x<sup>2</sup> + x</span>.
+        Drugie jest fałszywe: po wymnożeniu
+        <span class="m">(x + 2)(x − 3) = x<sup>2</sup> − 3x + 2x − 6 = x<sup>2</sup> − x − 6</span> —
+        brakuje wyrazu <span class="m">−x</span>.
+      </p>
+    </div>
+  </section>
+
+  <section class="zadanie" data-typ="liczba">
+    <h3>Zadanie 9 <span class="punkty">(1 pkt)</span></h3>
+    <p>
+      Oblicz wartość wyrażenia
+      <span class="m"><span class="ulamek"><span>2<sup>20</sup> + 2<sup>21</sup> + 2<sup>22</sup></span><span>2<sup>20</sup></span></span></span>.
+    </p>
+    <p class="wiersz-pol">
+      <label>Wynik:
+        <input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="7">
+      </label>
+    </p>
+    <div class="podpowiedz">
+      <span class="etykieta">Podpowiedź</span>
+      <p>Tak samo jak w zadaniu z matury 2025: wyłącz <span class="m">2<sup>20</sup></span> przed nawias.</p>
+    </div>
+    <div class="rozwiazanie">
+      <span class="etykieta">Rozwiązanie</span>
+      <p>
+        <span class="m">2<sup>20</sup> + 2<sup>21</sup> + 2<sup>22</sup> = 2<sup>20</sup>(1 + 2 + 4) = 2<sup>20</sup> · 7</span>,
+        więc po skróceniu z mianownikiem zostaje <span class="m">7</span>.
+      </p>
+    </div>
+  </section>
+
+  <section class="zadanie" data-typ="otwarte">
+    <h3>Zadanie 10 <span class="punkty">(na dowodzenie, bez punktów)</span></h3>
+    <p>
+      Wykaż, że dla każdej liczby całkowitej <span class="m">n</span> liczba
+      <span class="m">(n + 3)<sup>2</sup> − (n − 1)<sup>2</sup></span> jest podzielna przez 8.
+    </p>
+    <p>Zapisz dowód na kartce, a potem porównaj go z rozwiązaniem.</p>
+    <div class="podpowiedz">
+      <span class="etykieta">Podpowiedź</span>
+      <p>Rozpisz oba kwadraty wzorami z lekcji 2.1, uprość i wyłącz 8 przed nawias.</p>
+    </div>
+    <div class="rozwiazanie">
+      <span class="etykieta">Rozwiązanie</span>
+      <p>
+        Rozpisujemy kwadraty, a drugi bierzemy w nawias (minus zmienia wszystkie znaki):
+        <span class="m">(n<sup>2</sup> + 6n + 9) − (n<sup>2</sup> − 2n + 1) = n<sup>2</sup> + 6n + 9 − n<sup>2</sup> + 2n − 1 = 8n + 8</span>.
+      </p>
+      <p>
+        Wyłączamy 8 przed nawias: <span class="m">8n + 8 = 8(n + 1)</span>.
+      </p>
+      <p>
+        Liczba <span class="m">n + 1</span> jest całkowita, więc dana liczba jest iloczynem 8 i liczby
+        całkowitej. Jest zatem podzielna przez 8, co należało wykazać.
+      </p>
+    </div>
+  </section>
+
+  <section class="podsumowanie" aria-label="Wynik">
+    <h2 style="margin-top: 0">Twój wynik</h2>
+    <p id="wynik" role="status" aria-live="polite">Włącz obsługę JavaScript w przeglądarce, aby sprawdzać odpowiedzi.</p>
+    <button type="button" class="przycisk drugi" id="od-nowa">Zacznij od nowa</button>
+  </section>
+
+  <p><a href="../index.html">Wróć do spisu lekcji</a></p>
+</main>
+
+<footer class="stopka-strony">
+  Zakres: podstawa programowa, dział II „Wyrażenia algebraiczne”, punkty 2 i 3.
+  Treści zadań maturalnych pochodzą z arkuszy Centralnej Komisji Egzaminacyjnej (egzaminy.gov.pl);
+  rozwiązania i komentarze są własne.
+</footer>
+
+<script src="../zadania.js"></script>
+</body>
+</html>

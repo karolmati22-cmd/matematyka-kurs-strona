@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2.1 Wzory skróconego mnożenia — matura podstawowa z matematyki</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<header class="pasek">
+  <div class="pasek-srodek">
+    <a class="marka" href="../index.html">Matura z matematyki — poziom podstawowy</a>
+    <span class="sciezka">Moduł 2. Wyrażenia algebraiczne</span>
+  </div>
+</header>
+
+<main>
+  <p class="nadtytul">Lekcja 2.1</p>
+  <h1>Wzory skróconego mnożenia</h1>
+  <p class="wstep">
+    Trzy wzory i sześć zadań z prawdziwych matur. Pod każdym zadaniem jest rozwiązanie
+    krok po kroku — z wyjaśnieniem, skąd bierze się każda linijka.
+  </p>
+
+  <h2>Trzy wzory</h2>
+  <ul class="wzory">
+    <li>
+      <span class="m">(a + b)<sup>2</sup> = a<sup>2</sup> + 2ab + b<sup>2</sup></span>
+      <small>kwadrat sumy</small>
+    </li>
+    <li>
+      <span class="m">(a − b)<sup>2</sup> = a<sup>2</sup> − 2ab + b<sup>2</sup></span>
+      <small>kwadrat różnicy</small>
+    </li>
+    <li>
+      <span class="m">(a − b)(a + b) = a<sup>2</sup> − b<sup>2</sup></span>
+      <small>różnica kwadratów</small>
+    </li>
+  </ul>
+  <p>
+    W miejscu <span class="m">a</span> i <span class="m">b</span> może stać cokolwiek: liczba,
+    litera, pierwiastek albo całe wyrażenie, np. <span class="m">2x</span>. Te wzory są w tablicach
+    „Wybrane wzory matematyczne”, które dostajesz na egzaminie.
+  </p>
+
+  <details class="rozwin">
+    <summary>Skąd się to bierze</summary>
+    <p>
+      Kwadrat to mnożenie przez siebie, więc wystarczy wymnożyć nawiasy:
+    </p>
+    <div class="przyklad">
+      <ul class="kroki">
+        <li><span class="m">(a + b)<sup>2</sup> = (a + b)(a + b)</span></li>
+        <li><span class="m">= a<sup>2</sup> + ab + ba + b<sup>2</sup></span></li>
+        <li class="wynik-przykladu"><span class="m">= a<sup>2</sup> + 2ab + b<sup>2</sup></span></li>
+      </ul>
+    </div>
+    <p>
+      To samo widać na rysunku. Kwadrat o boku <span class="m">a + b</span> składa się z czterech
+      części: kwadratu <span class="m">a<sup>2</sup></span>, kwadratu <span class="m">b<sup>2</sup></span>
+      i dwóch prostokątów <span class="m">ab</span>.
+    </p>
+    <svg class="rysunek" viewBox="0 0 220 220" role="img"
+         aria-label="Kwadrat o boku a plus b podzielony na kwadrat a kwadrat, kwadrat b kwadrat i dwa prostokąty a razy b">
+      <rect x="10" y="10" width="140" height="140" fill="#99f6e4" stroke="#134e4a" stroke-width="2"/>
+      <rect x="150" y="10" width="60" height="140" fill="#fed7aa" stroke="#134e4a" stroke-width="2"/>
+      <rect x="10" y="150" width="140" height="60" fill="#fed7aa" stroke="#134e4a" stroke-width="2"/>
+      <rect x="150" y="150" width="60" height="60" fill="#ccfbf1" stroke="#134e4a" stroke-width="2"/>
+      <g font-family="Cambria Math, Cambria, Times New Roman, serif" font-size="20" fill="#134e4a" text-anchor="middle">
+        <text x="80" y="87">a²</text>
+        <text x="180" y="87">ab</text>
+        <text x="80" y="187">ab</text>
+        <text x="180" y="187">b²</text>
+      </g>
+    </svg>
+  </details>
+
+  <h2>Zadania z matury — krok po kroku</h2>
+  <p>
+    Najpierw spróbuj rozwiązać zadanie samodzielnie, a potem porównaj z rozwiązaniem.
+    <span class="w">Pomarańczowy kolor</span> pokazuje miejsce, na które warto spojrzeć.
+  </p>
+
+  <!-- Jedno zadanie = jeden blok <article class="matura">: pasek ze źródłem, wycinek z arkusza,
+       rozwiązanie. Obrazki wycina skrypt arkusze/skrypty/wytnij_do_lekcji.py. -->
+
+  <article class="matura">
+    <div class="matura-naglowek">
+      <span>Matura, maj 2025 · zadanie 4</span>
+      <span class="ile-pkt">1 pkt</span>
+    </div>
+    <figure class="wycinek-ramka">
+      <img class="wycinek" src="obrazy/MMAP-2505-zadanie-4.png" width="985" height="398"
+           alt="Zadanie 4. Dla każdej liczby rzeczywistej x wartość wyrażenia (3x + 2) do kwadratu minus (2x − 3) do kwadratu jest równa wartości wyrażenia: A. 5x² − 5, B. 5x² + 13, C. 5x² + 24x − 5, D. 5x² + 24x − 13.">
+      <figcaption>Treść zadania: Centralna Komisja Egzaminacyjna, arkusz MMAP-P0-100-A-2505.</figcaption>
+    </figure>
+    <div class="rozw">
+      <h3>Rozwiązanie</h3>
+      <p class="pomysl"><strong>Pomysł:</strong> są tu dwa nawiasy podniesione do kwadratu. Każdy
+        rozpisujemy wzorem, a potem odejmujemy drugi wynik od pierwszego.</p>
+      <ol class="kroki-m">
+        <li>
+          <h4>Pierwszy nawias — kwadrat sumy</h4>
+          <p>Tutaj <span class="m">a = 3x</span>, <span class="m">b = 2</span>.</p>
+          <div class="rachunek">
+            <span class="m">(3x + 2)<sup>2</sup> = (3x)<sup>2</sup> + 2 · 3x · 2 + 2<sup>2</sup></span>
+            <span class="m">= 9x<sup>2</sup> + 12x + 4</span>
+          </div>
+        </li>
+        <li>
+          <h4>Drugi nawias — kwadrat różnicy</h4>
+          <p>Tutaj <span class="m">a = 2x</span>, <span class="m">b = 3</span>.</p>
+          <div class="rachunek">
+            <span class="m">(2x − 3)<sup>2</sup> = (2x)<sup>2</sup> − 2 · 2x · 3 + 3<sup>2</sup></span>
+            <span class="m">= 4x<sup>2</sup> − 12x + 9</span>
+          </div>
+        </li>
+        <li>
+          <h4>Odejmij — drugi wynik w nawiasie</h4>
+          <p>Minus stoi przed całym drugim kwadratem, więc zmienia znak <strong>każdego</strong>
+            z trzech wyrazów.</p>
+          <div class="rachunek">
+            <span class="m">9x<sup>2</sup> + 12x + 4 <span class="w">− (</span>4x<sup>2</sup> − 12x + 9<span class="w">)</span></span>
+            <span class="m">= 9x<sup>2</sup> + 12x + 4 <span class="w">− 4x<sup>2</sup> + 12x − 9</span></span>
+          </div>
+        </li>
+        <li>
+          <h4>Zbierz podobne wyrazy</h4>
+          <div class="rachunek">
+            <span class="m">9x<sup>2</sup> − 4x<sup>2</sup> = 5x<sup>2</sup></span>
+            <span class="m">12x + 12x = 24x</span>
+            <span class="m">4 − 9 = −5</span>
+            <span class="m"><strong>5x<sup>2</sup> + 24x − 5</strong></span>
+          </div>
+        </li>
+      </ol>
+      <p class="odp">Odpowiedź: C</p>
+      <p class="blad-typowy"><strong>Uwaga na błąd.</strong> Kto zapomni o nawiasie w kroku 3, dostanie
+        <span class="m">9x<sup>2</sup> + 12x + 4 − 4x<sup>2</sup> − 12x + 9 = 5x<sup>2</sup> + 13</span>,
+        czyli odpowiedź B. Ta błędna odpowiedź jest w zadaniu specjalnie.</p>
+      <p class="inaczej"><strong>Szybkie sprawdzenie.</strong> Wstaw <span class="m">x = 1</span>:
+        <span class="m">5<sup>2</sup> − (−1)<sup>2</sup> = 24</span>, a odpowiedź C daje
+        <span class="m">5 + 24 − 5 = 24</span>. Zgadza się.</p>
+    </div>
+  </article>
+
+  <article class="matura">
+    <div class="matura-naglowek">
+      <span>Matura, maj 2025 · zadanie 1</span>
+      <span class="ile-pkt">1 pkt</span>
+    </div>
+    <figure class="wycinek-ramka">
+      <img class="wycinek" src="obrazy/MMAP-2505-zadanie-1.png" width="985" height="330"
+           alt="Zadanie 1. Liczba (pierwiastek z 32 minus pierwiastek z 2) do kwadratu jest równa: A. 16, B. 18, C. 30, D. 34.">
+      <figcaption>Treść zadania: Centralna Komisja Egzaminacyjna, arkusz MMAP-P0-100-A-2505.</figcaption>
+    </figure>
+    <div class="rozw">
+      <h3>Rozwiązanie</h3>
+      <p class="pomysl"><strong>Pomysł:</strong> to kwadrat różnicy, tylko zamiast liter są pierwiastki:
+        <span class="m">a = √32</span>, <span class="m">b = √2</span>.</p>
+      <ol class="kroki-m">
+        <li>
+          <h4>Rozpisz wzorem na kwadrat różnicy</h4>
+          <div class="rachunek">
+            <span class="m">(√32 − √2)<sup>2</sup> = (√32)<sup>2</sup> − 2 · √32 · √2 + (√2)<sup>2</sup></span>
+          </div>
+        </li>
+        <li>
+          <h4>Policz każdy kawałek osobno</h4>
+          <p>Pierwiastek podniesiony do kwadratu znika. Iloczyn dwóch pierwiastków to pierwiastek z iloczynu.</p>
+          <div class="rachunek">
+            <span class="m">(√32)<sup>2</sup> = 32</span>
+            <span class="m">(√2)<sup>2</sup> = 2</span>
+            <span class="m">√32 · √2 = √64 = <span class="w">8</span></span>
+          </div>
+        </li>
+        <li>
+          <h4>Złóż wynik</h4>
+          <div class="rachunek">
+            <span class="m">32 − 2 · <span class="w">8</span> + 2 = 32 − 16 + 2 = <strong>18</strong></span>
+          </div>
+        </li>
+      </ol>
+      <p class="odp">Odpowiedź: B</p>
+      <p class="blad-typowy"><strong>Uwaga na błąd.</strong> <span class="m">32 − 2 = 30</span> (odpowiedź C)
+        wychodzi wtedy, gdy zgubi się środkowy wyraz <span class="m">2ab</span>. To najczęstszy błąd
+        w całym temacie.</p>
+      <p class="inaczej"><strong>Inny sposób.</strong> <span class="m">√32 = √16 · √2 = 4√2</span>, więc w nawiasie
+        jest <span class="m">4√2 − √2 = 3√2</span>, a <span class="m">(3√2)<sup>2</sup> = 9 · 2 = 18</span>.</p>
+    </div>
+  </article>
+
+  <article class="matura">
+    <div class="matura-naglowek">
+      <span>Matura, maj 2026 · zadanie 6</span>
+      <span class="ile-pkt">1 pkt</span>
+    </div>
+    <figure class="wycinek-ramka">
+      <img class="wycinek" src="obrazy/MMAP-2605-zadanie-6.png" width="985" height="352"
+           alt="Zadanie 6. Wartość wyrażenia x² + 10x + 25 dla x równego pierwiastek z 2 minus 5 jest równa: A. 2, B. pierwiastek z 2, C. 2 − 20 pierwiastków z 2, D. 62 − 10 pierwiastków z 2.">
+      <figcaption>Treść zadania: Centralna Komisja Egzaminacyjna, arkusz MMAP-P0-100-A-2605.</figcaption>
+    </figure>
+    <div class="rozw">
+      <h3>Rozwiązanie</h3>
+      <p class="pomysl"><strong>Pomysł:</strong> wzór działa też w drugą stronę. Zanim wstawisz niewygodną
+        liczbę, sprawdź, czy wyrażenie da się „zwinąć” do nawiasu.</p>
+      <ol class="kroki-m">
+        <li>
+          <h4>Rozpoznaj kwadrat sumy</h4>
+          <p>Na końcu stoi <span class="m">25 = 5<sup>2</sup></span>, a w środku <span class="m">10x = 2 · x · 5</span>.
+            To dokładnie prawa strona wzoru dla <span class="m">a = x</span>, <span class="m">b = 5</span>.</p>
+          <div class="rachunek">
+            <span class="m">x<sup>2</sup> + 10x + 25 = x<sup>2</sup> + 2 · x · 5 + 5<sup>2</sup> = <span class="w">(x + 5)<sup>2</sup></span></span>
+          </div>
+        </li>
+        <li>
+          <h4>Dopiero teraz wstaw liczbę</h4>
+          <p>W nawiasie <span class="m">−5</span> i <span class="m">+5</span> znoszą się.</p>
+          <div class="rachunek">
+            <span class="m">(√2 − 5 + 5)<sup>2</sup> = (√2)<sup>2</sup> = <strong>2</strong></span>
+          </div>
+        </li>
+      </ol>
+      <p class="odp">Odpowiedź: A</p>
+      <p class="blad-typowy"><strong>Uwaga na błąd.</strong> Wstawienie liczby od razu też prowadzi do wyniku,
+        ale wymaga trzech linijek rachunków z pierwiastkami i łatwo pomylić znak:
+        <span class="m">(√2 − 5)<sup>2</sup> + 10(√2 − 5) + 25 = 27 − 10√2 + 10√2 − 50 + 25 = 2</span>.</p>
+    </div>
+  </article>
+
+  <article class="matura">
+    <div class="matura-naglowek">
+      <span>Matura próbna, marzec 2026 · zadanie 6</span>
+      <span class="ile-pkt">1 pkt</span>
+    </div>
+    <figure class="wycinek-ramka">
+      <img class="wycinek" src="obrazy/MMAP-2601-zadanie-6.png" width="985" height="326"
+           alt="Zadanie 6. Dla każdej liczby rzeczywistej x różnej od −10 oraz różnej od 0 wartość wyrażenia: ułamek (x² + 20x + 100) przez x³ razy ułamek x² przez (x + 10) jest równa wartości wyrażenia: A. 20x + 10, B. 1 przez x, C. (x + 10) przez x, D. (x² + 30) przez x.">
+      <figcaption>Treść zadania: Centralna Komisja Egzaminacyjna, arkusz MMAP-P0-100-2601.</figcaption>
+    </figure>
+    <div class="rozw">
+      <h3>Rozwiązanie</h3>
+      <p class="pomysl"><strong>Pomysł:</strong> ułamki skraca się tylko wtedy, gdy licznik i mianownik są
+        zapisane jako iloczyn. Licznik pierwszego ułamka trzeba więc najpierw zwinąć do nawiasu.</p>
+      <ol class="kroki-m">
+        <li>
+          <h4>Zwiń licznik do kwadratu sumy</h4>
+          <p><span class="m">100 = 10<sup>2</sup></span> oraz <span class="m">20x = 2 · x · 10</span>,
+            czyli <span class="m">a = x</span>, <span class="m">b = 10</span>.</p>
+          <div class="rachunek">
+            <span class="m">x<sup>2</sup> + 20x + 100 = <span class="w">(x + 10)<sup>2</sup></span></span>
+          </div>
+        </li>
+        <li>
+          <h4>Zapisz wyrażenie jeszcze raz</h4>
+          <div class="rachunek">
+            <span class="m">
+              <span class="ulamek"><span><span class="w">(x + 10)<sup>2</sup></span></span><span>x<sup>3</sup></span></span>
+              ·
+              <span class="ulamek"><span>x<sup>2</sup></span><span>x + 10</span></span>
+            </span>
+          </div>
+        </li>
+        <li>
+          <h4>Skróć to, co się powtarza</h4>
+          <p><span class="m">(x + 10)<sup>2</sup></span> to <span class="m">(x + 10)(x + 10)</span> — jeden nawias
+            skraca się z mianownikiem drugiego ułamka. <span class="m">x<sup>3</sup></span> to
+            <span class="m">x<sup>2</sup> · x</span> — <span class="m">x<sup>2</sup></span> skraca się z licznikiem
+            drugiego ułamka.</p>
+          <div class="rachunek">
+            <span class="m">
+              <span class="ulamek"><span>(x + 10) · <span class="skr">(x + 10)</span></span><span><span class="skr">x<sup>2</sup></span> · x</span></span>
+              ·
+              <span class="ulamek"><span><span class="skr">x<sup>2</sup></span></span><span><span class="skr">x + 10</span></span></span>
+              =
+              <strong><span class="ulamek"><span>x + 10</span><span>x</span></span></strong>
+            </span>
+          </div>
+        </li>
+      </ol>
+      <p class="odp">Odpowiedź: C</p>
+      <p class="blad-typowy"><strong>Uwaga na błąd.</strong> Nie wolno skracać pojedynczych składników sumy,
+        np. <span class="m">x<sup>2</sup></span> z licznika <span class="m">x<sup>2</sup> + 20x + 100</span>
+        z <span class="m">x<sup>2</sup></span> obok. Skracamy tylko czynniki, czyli to, co jest mnożone.</p>
+      <p class="inaczej"><strong>Po co założenie w treści?</strong> Dla <span class="m">x = 0</span>
+        i <span class="m">x = −10</span> mianowniki byłyby zerem, a przez zero się nie dzieli.</p>
+    </div>
+  </article>
+
+  <article class="matura">
+    <div class="matura-naglowek">
+      <span>Matura próbna, marzec 2026 · zadanie 5</span>
+      <span class="ile-pkt">2 pkt · dowód</span>
+    </div>
+    <figure class="wycinek-ramka">
+      <img class="wycinek" src="obrazy/MMAP-2601-zadanie-5.png" width="985" height="89"
+           alt="Zadanie 5. Wykaż, że liczba 2501 do potęgi czwartej minus 2499 do potęgi czwartej jest podzielna przez 10 000.">
+      <figcaption>Treść zadania: Centralna Komisja Egzaminacyjna, arkusz MMAP-P0-100-2601.</figcaption>
+    </figure>
+    <div class="rozw">
+      <h3>Rozwiązanie</h3>
+      <p class="pomysl"><strong>Pomysł:</strong> „podzielna przez 10 000” znaczy: da się ją zapisać jako
+        <span class="m">10 000 · (liczba całkowita)</span>. Tych potęg nie liczymy — rozkładamy różnicę
+        na czynniki wzorem na różnicę kwadratów, i to dwa razy.</p>
+      <ol class="kroki-m">
+        <li>
+          <h4>Czwarta potęga to kwadrat kwadratu</h4>
+          <div class="rachunek">
+            <span class="m">2501<sup>4</sup> − 2499<sup>4</sup> = (2501<sup>2</sup>)<sup>2</sup> − (2499<sup>2</sup>)<sup>2</sup></span>
+          </div>
+        </li>
+        <li>
+          <h4>Różnica kwadratów — pierwszy raz</h4>
+          <p>Tutaj <span class="m">a = 2501<sup>2</sup></span>, <span class="m">b = 2499<sup>2</sup></span>.</p>
+          <div class="rachunek">
+            <span class="m">= <span class="w">(2501<sup>2</sup> − 2499<sup>2</sup>)</span> · (2501<sup>2</sup> + 2499<sup>2</sup>)</span>
+          </div>
+        </li>
+        <li>
+          <h4>Różnica kwadratów — drugi raz</h4>
+          <p>Pierwszy nawias to znowu różnica kwadratów, tym razem zwykłych liczb.</p>
+          <div class="rachunek">
+            <span class="m"><span class="w">2501<sup>2</sup> − 2499<sup>2</sup></span> = (2501 − 2499) · (2501 + 2499)</span>
+            <span class="m">= 2 · 5000 = <span class="w">10 000</span></span>
+          </div>
+        </li>
+        <li>
+          <h4>Zapisz wniosek</h4>
+          <div class="rachunek">
+            <span class="m">2501<sup>4</sup> − 2499<sup>4</sup> = <span class="w">10 000</span> · (2501<sup>2</sup> + 2499<sup>2</sup>)</span>
+          </div>
+          <p>Liczba <span class="m">2501<sup>2</sup> + 2499<sup>2</sup></span> jest całkowita, więc cała liczba
+            jest iloczynem <span class="m">10 000</span> i liczby całkowitej. Jest zatem podzielna przez
+            <span class="m">10 000</span>, co należało wykazać.</p>
+        </li>
+      </ol>
+      <p class="odp">Koniec dowodu</p>
+      <p class="blad-typowy"><strong>Jak to jest punktowane.</strong> Według zasad oceniania CKE 1 punkt jest już
+        za zapis z kroku 2, a 2 punkty za pełne rozumowanie. Ostatnie zdanie (o liczbie całkowitej) jest
+        częścią dowodu — bez niego rozumowanie nie jest pełne.</p>
+    </div>
+  </article>
+
+  <h2>Teraz Ty</h2>
+  <p>To zadanie jest bardzo podobne do czwartego. Rozwiąż je na kartce i dopiero potem odsłoń rozwiązanie.</p>
+
+  <article class="matura">
+    <div class="matura-naglowek">
+      <span>Matura, maj 2025 · zadanie 8</span>
+      <span class="ile-pkt">1 pkt</span>
+    </div>
+    <figure class="wycinek-ramka">
+      <img class="wycinek" src="obrazy/MMAP-2505-zadanie-8.png" width="985" height="330"
+           alt="Zadanie 8. Dla każdej liczby rzeczywistej x różnej od −2 oraz różnej od 0 wartość wyrażenia: ułamek (x² + x) przez (x² + 4x + 4) razy ułamek (x + 2) przez x jest równa wartości wyrażenia: A. (x + 2) przez (4x + 4), B. (x + 1) przez (4x + 5), C. (x + 1) przez (x + 2), D. 2x przez (x + 2).">
+      <figcaption>Treść zadania: Centralna Komisja Egzaminacyjna, arkusz MMAP-P0-100-A-2505.</figcaption>
+    </figure>
+    <div class="rozw">
+      <details class="rozwin">
+        <summary>Pokaż rozwiązanie</summary>
+        <ol class="kroki-m">
+          <li>
+            <h4>Zapisz licznik i mianownik jako iloczyny</h4>
+            <p>W liczniku wyłączamy <span class="m">x</span> przed nawias. Mianownik to kwadrat sumy
+              dla <span class="m">a = x</span>, <span class="m">b = 2</span>.</p>
+            <div class="rachunek">
+              <span class="m">x<sup>2</sup> + x = x(x + 1)</span>
+              <span class="m">x<sup>2</sup> + 4x + 4 = <span class="w">(x + 2)<sup>2</sup></span></span>
+            </div>
+          </li>
+          <li>
+            <h4>Skróć</h4>
+            <div class="rachunek">
+              <span class="m">
+                <span class="ulamek"><span><span class="skr">x</span> · (x + 1)</span><span>(x + 2) · <span class="skr">(x + 2)</span></span></span>
+                ·
+                <span class="ulamek"><span><span class="skr">x + 2</span></span><span><span class="skr">x</span></span></span>
+                =
+                <strong><span class="ulamek"><span>x + 1</span><span>x + 2</span></span></strong>
+              </span>
+            </div>
+          </li>
+        </ol>
+        <p class="odp">Odpowiedź: C</p>
+      </details>
+    </div>
+  </article>
+
+  <h2>Najczęstsze błędy</h2>
+  <div class="uwaga">
+    <ul class="bledy">
+      <li>
+        <strong>Zgubiony środkowy wyraz.</strong>
+        <span class="m zle-zapis">(a + b)<sup>2</sup> = a<sup>2</sup> + b<sup>2</sup></span> — to nieprawda.
+        Sprawdź na liczbach: <span class="m">(1 + 2)<sup>2</sup> = 9</span>,
+        a <span class="m">1<sup>2</sup> + 2<sup>2</sup> = 5</span>.
+      </li>
+      <li>
+        <strong>Kwadrat tylko litery.</strong>
+        <span class="m">(2x)<sup>2</sup> = 4x<sup>2</sup></span>, a nie
+        <span class="m zle-zapis">2x<sup>2</sup></span>. Do kwadratu idzie cały wyraz, razem z liczbą.
+      </li>
+      <li>
+        <strong>Zły znak na końcu.</strong>
+        W <span class="m">(a − b)<sup>2</sup></span> minus jest tylko przy środkowym wyrazie.
+        Ostatni wyraz <span class="m">b<sup>2</sup></span> zawsze ma plus.
+      </li>
+      <li>
+        <strong>Minus przed nawiasem.</strong>
+        Gdy odejmujesz rozpisany kwadrat, weź go w nawias: minus zmienia znak każdego wyrazu.
+      </li>
+    </ul>
+  </div>
+
+  <h2>Poćwicz sam</h2>
+  <p>
+    Dziewięć krótkich zadań po 1 punkcie i jedno zadanie na dowodzenie na koniec. Strona sama
+    sprawdza odpowiedzi. Każde zadanie można sprawdzić tylko raz — najpierw policz na kartce.
+  </p>
+
+  <section class="zadanie" data-typ="wybor">
+    <h3>Zadanie 1 <span class="punkty">(1 pkt)</span></h3>
+    <p>Wyrażenie <span class="m">(x + 4)<sup>2</sup></span> jest równe</p>
+    <ol class="odpowiedzi dwie-kolumny">
+      <li><span class="m">x<sup>2</sup> + 16</span></li>
+      <li><span class="m">x<sup>2</sup> + 4x + 16</span></li>
+      <li data-poprawna><span class="m">x<sup>2</sup> + 8x + 16</span></li>
+      <li><span class="m">x<sup>2</sup> + 8x + 8</span></li>
+    </ol>
+    <div class="rozwiazanie">
+      <span class="etykieta">Rozwiązanie</span>
+      <p><span class="m">(x + 4)<sup>2</sup> = x<sup>2</sup> + 2 · x · 4 + 4<sup>2</sup> = x<sup>2</sup> + 8x + 16</span>. Odpowiedź C.</p>
+    </div>
+  </section>
+
+  <section class="zadanie" data-typ="liczba">
+    <h3>Zadanie 2 <span class="punkty">(1 pkt)</span></h3>
+    <p>Uzupełnij luki tak, aby równość była prawdziwa dla każdej liczby <span class="m">x</span>.</p>
+    <p class="wiersz-pol">
+      <span class="m">(3x − 2)<sup>2</sup> =</span>
+      <input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="9" aria-label="Współczynnik przy x kwadrat">
+      <span class="m">x<sup>2</sup> −</span>
+      <input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="12" aria-label="Współczynnik przy x">
+      <span class="m">x +</span>
+      <input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="4" aria-label="Wyraz wolny">
+    </p>
+    <div class="podpowiedz">
+      <span class="etykieta">Podpowiedź</span>
+      <p>Tutaj <span class="m">a = 3x</span>, <span class="m">b = 2</span>. Pamiętaj, że <span class="m">(3x)<sup>2</sup></span> to nie <span class="m">3x<sup>2</sup></span>.</p>
+    </div>
+    <div class="rozwiazanie">
+      <span class="etykieta">Rozwiązanie</span>
+      <p><span class="m">(3x − 2)<sup>2</sup> = (3x)<sup>2</sup> − 2 · 3x · 2 + 2<sup>2</sup> = 9x<sup>2</sup> − 12x + 4</span>. W luki wpisujemy 9, 12 i 4.</p>
+    </div>
+  </section>
+
+  <section class="zadanie" data-typ="wybor">
+    <h3>Zadanie 3 <span class="punkty">(1 pkt)</span></h3>
+    <p>Iloczyn <span class="m">(2x − 5)(2x + 5)</span> jest równy</p>
+    <ol class="odpowiedzi dwie-kolumny">
+      <li data-poprawna><span class="m">4x<sup>2</sup> − 25</span></li>
+      <li><span class="m">2x<sup>2</sup> − 25</span></li>
+      <li><span class="m">4x<sup>2</sup> + 25</span></li>
+      <li><span class="m">4x<sup>2</sup> − 20x + 25</span></li>
+    </ol>
+    <div class="rozwiazanie">
+      <span class="etykieta">Rozwiązanie</span>
+      <p><span class="m">(2x − 5)(2x + 5) = (2x)<sup>2</sup> − 5<sup>2</sup> = 4x<sup>2</sup> − 25</span>. Odpowiedź A.</p>
+    </div>
+  </section>
+
+  <section class="zadanie" data-typ="liczba">
+    <h3>Zadanie 4 <span class="punkty">(1 pkt)</span></h3>
+    <p>Oblicz wartość wyrażenia <span class="m">(√5 + 2)(√5 − 2)</span>.</p>
+    <p class="wiersz-pol">
+      <label>Wynik:
+        <input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="1">
+      </label>
+    </p>
+    <div class="podpowiedz">
+      <span class="etykieta">Podpowiedź</span>
+      <p>To różnica kwadratów. Ile to jest <span class="m">(√5)<sup>2</sup></span>?</p>
+    </div>
+    <div class="rozwiazanie">
+      <span class="etykieta">Rozwiązanie</span>
+      <p><span class="m">(√5 + 2)(√5 − 2) = (√5)<sup>2</sup> − 2<sup>2</sup> = 5 − 4 = 1</span>.</p>
+    </div>
+  </section>
+
+  <section class="zadanie" data-typ="wybor">
+    <h3>Zadanie 5 <span class="punkty">(1 pkt)</span></h3>
+    <p>Liczba <span class="m">(√3 + 1)<sup>2</sup></span> jest równa</p>
+    <ol class="odpowiedzi dwie-kolumny">
+      <li><span class="m">4</span></li>
+      <li data-poprawna><span class="m">4 + 2√3</span></li>
+      <li><span class="m">4 + √3</span></li>
+      <li><span class="m">3 + 2√3</span></li>
+    </ol>
+    <div class="rozwiazanie">
+      <span class="etykieta">Rozwiązanie</span>
+      <p><span class="m">(√3 + 1)<sup>2</sup> = (√3)<sup>2</sup> + 2 · √3 · 1 + 1<sup>2</sup> = 3 + 2√3 + 1 = 4 + 2√3</span>. Odpowiedź B.</p>
+    </div>
+  </section>
+
+  <section class="zadanie" data-typ="liczba">
+    <h3>Zadanie 6 <span class="punkty">(1 pkt)</span></h3>
+    <p>Oblicz bez kalkulatora <span class="m">52<sup>2</sup> − 48<sup>2</sup></span>.</p>
+    <p class="wiersz-pol">
+      <label>Wynik:
+        <input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="400">
+      </label>
+    </p>
+    <div class="podpowiedz">
+      <span class="etykieta">Podpowiedź</span>
+      <p>Użyj wzoru <span class="m">a<sup>2</sup> − b<sup>2</sup> = (a − b)(a + b)</span>.</p>
+    </div>
+    <div class="rozwiazanie">
+      <span class="etykieta">Rozwiązanie</span>
+      <p><span class="m">52<sup>2</sup> − 48<sup>2</sup> = (52 − 48)(52 + 48) = 4 · 100 = 400</span>.</p>
+    </div>
+  </section>
+
+  <section class="zadanie" data-typ="wybor">
+    <h3>Zadanie 7 <span class="punkty">(1 pkt)</span></h3>
+    <p>Wyrażenie <span class="m">x<sup>2</sup> − 10x + 25</span> można zapisać w postaci</p>
+    <ol class="odpowiedzi dwie-kolumny">
+      <li data-poprawna><span class="m">(x − 5)<sup>2</sup></span></li>
+      <li><span class="m">(x + 5)<sup>2</sup></span></li>
+      <li><span class="m">(x − 5)(x + 5)</span></li>
+      <li><span class="m">(x − 25)<sup>2</sup></span></li>
+    </ol>
+    <div class="rozwiazanie">
+      <span class="etykieta">Rozwiązanie</span>
+      <p><span class="m">x<sup>2</sup> − 10x + 25 = x<sup>2</sup> − 2 · x · 5 + 5<sup>2</sup> = (x − 5)<sup>2</sup></span>. Odpowiedź A.</p>
+    </div>
+  </section>
+
+  <section class="zadanie" data-typ="pf">
+    <h3>Zadanie 8 <span class="punkty">(1 pkt)</span></h3>
+    <p>Oceń prawdziwość zdań. Punkt jest za obie poprawne odpowiedzi.</p>
+    <ul class="zdania">
+      <li data-odp="F">
+        <span>Dla dowolnych liczb <span class="m">a</span> i <span class="m">b</span> zachodzi
+        <span class="m">(a + b)<sup>2</sup> = a<sup>2</sup> + b<sup>2</sup></span>.</span>
+      </li>
+      <li data-odp="P">
+        <span>Dla każdej liczby <span class="m">x</span> zachodzi
+        <span class="m">(x − 1)<sup>2</sup> = (1 − x)<sup>2</sup></span>.</span>
+      </li>
+    </ul>
+    <div class="rozwiazanie">
+      <span class="etykieta">Rozwiązanie</span>
+      <p>
+        Pierwsze zdanie jest fałszywe: brakuje wyrazu <span class="m">2ab</span>
+        (np. dla <span class="m">a = 1</span>, <span class="m">b = 2</span> lewa strona to 9, a prawa 5).
+        Drugie jest prawdziwe: oba kwadraty po rozpisaniu dają
+        <span class="m">x<sup>2</sup> − 2x + 1</span>.
+      </p>
+    </div>
+  </section>
+
+  <section class="zadanie" data-typ="liczba">
+    <h3>Zadanie 9 <span class="punkty">(1 pkt)</span></h3>
+    <p>
+      Oblicz wartość wyrażenia <span class="m">(x + 1)<sup>2</sup> − (x − 1)<sup>2</sup></span>
+      dla <span class="m">x = 25</span>.
+    </p>
+    <p class="wiersz-pol">
+      <label>Wynik:
+        <input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="100">
+      </label>
+    </p>
+    <div class="podpowiedz">
+      <span class="etykieta">Podpowiedź</span>
+      <p>Najpierw uprość wyrażenie, a dopiero potem wstaw <span class="m">x = 25</span>.</p>
+    </div>
+    <div class="rozwiazanie">
+      <span class="etykieta">Rozwiązanie</span>
+      <p>
+        <span class="m">(x + 1)<sup>2</sup> − (x − 1)<sup>2</sup> = (x<sup>2</sup> + 2x + 1) − (x<sup>2</sup> − 2x + 1) = 4x</span>.
+        Dla <span class="m">x = 25</span> otrzymujemy <span class="m">4 · 25 = 100</span>.
+      </p>
+    </div>
+  </section>
+
+  <section class="zadanie" data-typ="otwarte">
+    <h3>Zadanie 10 <span class="punkty">(na dowodzenie, bez punktów)</span></h3>
+    <p>
+      Wykaż, że dla każdej liczby rzeczywistej <span class="m">x</span> prawdziwa jest nierówność
+      <span class="m">x<sup>2</sup> + 9 ≥ 6x</span>.
+    </p>
+    <p>Zapisz dowód na kartce, a potem porównaj go z rozwiązaniem.</p>
+    <div class="podpowiedz">
+      <span class="etykieta">Podpowiedź</span>
+      <p>Przenieś wszystko na lewą stronę i poszukaj wzoru skróconego mnożenia.</p>
+    </div>
+    <div class="rozwiazanie">
+      <span class="etykieta">Rozwiązanie</span>
+      <p>
+        Przenosimy <span class="m">6x</span> na lewą stronę:
+        <span class="m">x<sup>2</sup> − 6x + 9 ≥ 0</span>.
+      </p>
+      <p>
+        Lewa strona to kwadrat różnicy: <span class="m">x<sup>2</sup> − 6x + 9 = (x − 3)<sup>2</sup></span>,
+        więc nierówność ma postać <span class="m">(x − 3)<sup>2</sup> ≥ 0</span>.
+      </p>
+      <p>
+        Kwadrat dowolnej liczby rzeczywistej jest nieujemny, więc ta nierówność jest prawdziwa dla
+        każdego <span class="m">x</span>. Przekształcenia były równoważne, zatem prawdziwa jest też
+        nierówność wyjściowa. To kończy dowód.
+      </p>
+    </div>
+  </section>
+
+  <section class="podsumowanie" aria-label="Wynik">
+    <h2 style="margin-top: 0">Twój wynik</h2>
+    <p id="wynik" role="status" aria-live="polite">Włącz obsługę JavaScript w przeglądarce, aby sprawdzać odpowiedzi.</p>
+    <button type="button" class="przycisk drugi" id="od-nowa">Zacznij od nowa</button>
+  </section>
+
+  <p><a href="../index.html">Wróć do spisu lekcji</a></p>
+</main>
+
+<footer class="stopka-strony">
+  Lekcja próbna. Zakres: podstawa programowa, dział II „Wyrażenia algebraiczne”, punkt 1.
+  Treści zadań maturalnych pochodzą z arkuszy Centralnej Komisji Egzaminacyjnej (egzaminy.gov.pl);
+  rozwiązania i komentarze są własne.
+</footer>
+
+<script src="../zadania.js"></script>
+</body>
+</html>
