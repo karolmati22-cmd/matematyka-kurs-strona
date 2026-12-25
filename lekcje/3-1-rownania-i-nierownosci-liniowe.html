@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>3.1 Równania i nierówności liniowe — matura podstawowa z matematyki</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<!-- Plik zbudowany z narzedzia/tresci/3-1.txt - poprawki rób tam. -->
+
+<header class="pasek">
+  <div class="pasek-srodek">
+    <a class="marka" href="../index.html">Matura z matematyki — poziom podstawowy</a>
+    <span class="sciezka">Moduł 3. Równania i nierówności</span>
+  </div>
+</header>
+
+<main>
+<p class="nadtytul">Lekcja 3.1</p>
+<h1>Równania i nierówności liniowe</h1>
+<p class="wstep">Równanie liniowe to takie, w którym niewiadoma jest tylko w pierwszej potędze. Rozwiązuje się je jedną metodą: litery na lewo, liczby na prawo. W nierównościach dochodzi jedna dodatkowa zasada — o odwracaniu znaku.</p>
+
+<h2>Co wolno robić</h2>
+<ul class="wzory">
+<li><span class="m"><span class="c">3x − 5 = 7</span></span>, czyli <span class="m"><span class="c">3x = 7 + 5</span></span><small>przenosząc wyraz na drugą stronę, zmieniasz jego znak</small></li>
+<li><span class="m"><span class="c">3x = 12</span></span>, czyli <span class="m"><span class="c">x = 4</span></span><small>obie strony można podzielić przez tę samą liczbę różną od zera</small></li>
+<li><span class="m"><span class="c">−2x &lt; 6</span></span>, czyli <span class="m"><span class="c">x <span class="w">&gt;</span> −3</span></span><small>w nierówności dzielenie lub mnożenie przez liczbę ujemną odwraca znak</small></li>
+</ul>
+<p>Takie przekształcenia nazywa się <strong>równoważnymi</strong>: nowe równanie ma dokładnie te same rozwiązania co poprzednie.</p>
+
+<h2>Ile rozwiązań może mieć równanie</h2>
+<ul class="wzory">
+<li><span class="m"><span class="c">2x + 1 = 7</span></span>, czyli <span class="m"><span class="c">x = 3</span></span><small>jedno rozwiązanie</small></li>
+<li><span class="m"><span class="c">2x + 1</span> <span class="c">= 2x + 5</span></span>, czyli <span class="m"><span class="c">1 = 5</span></span><small>równanie sprzeczne: litery znikły, została nieprawda — brak rozwiązań</small></li>
+<li><span class="m"><span class="c">2(x + 1)</span> <span class="c">= 2x + 2</span></span>, czyli <span class="m"><span class="c">2 = 2</span></span><small>równanie tożsamościowe: litery znikły, została prawda — pasuje każda liczba</small></li>
+</ul>
+<details class="rozwin"><summary><span>Jak zapisać rozwiązanie nierówności na osi i jako przedział</span></summary>
+<p>Znak <span class="m"><span class="c">&lt;</span></span> lub <span class="m"><span class="c">&gt;</span></span> daje puste kółko i nawias okrągły: ta liczba <strong>nie</strong> należy do rozwiązania. Znak <span class="m"><span class="c">≤</span></span> lub <span class="m"><span class="c">≥</span></span> daje pełne kółko i nawias kwadratowy: ta liczba należy. Przy nieskończoności nawias jest zawsze okrągły.</p>
+<p><span class="m"><span class="c">x &gt; 2</span></span>, czyli przedział <span class="m"><span class="c">(2, ∞)</span></span>:</p>
+<svg class="rysunek" style="max-width: 24rem" viewBox="0 0 330 74" role="img" aria-label="Oś liczbowa: puste kółko w punkcie 2, zaznaczone wszystko na prawo"><rect x="160.0" y="20" width="146.0" height="24" fill="#fed7aa"/><line x1="160.0" y1="20" x2="306.0" y2="20" stroke="#c2410c" stroke-width="2"/><line x1="4" y1="44" x2="316" y2="44" stroke="#134e4a" stroke-width="2"/><path d="M326 44 L314 39 L314 49 Z" fill="#134e4a"/><line x1="160.0" y1="20" x2="160.0" y2="44" stroke="#c2410c" stroke-width="2"/><circle cx="160.0" cy="44" r="5" fill="#ffffff" stroke="#c2410c" stroke-width="2"/><text x="160.0" y="68" font-family="Cambria Math, Cambria, Times New Roman, serif" font-size="17" fill="#134e4a" text-anchor="middle">2</text></svg>
+<p><span class="m"><span class="c">x ≤ 2</span></span>, czyli przedział <span class="m"><span class="c">(−∞, 2]</span></span>:</p>
+<svg class="rysunek" style="max-width: 24rem" viewBox="0 0 330 74" role="img" aria-label="Oś liczbowa: pełne kółko w punkcie 2, zaznaczone wszystko na lewo"><rect x="8.0" y="20" width="152.0" height="24" fill="#fed7aa"/><line x1="8.0" y1="20" x2="160.0" y2="20" stroke="#c2410c" stroke-width="2"/><line x1="4" y1="44" x2="316" y2="44" stroke="#134e4a" stroke-width="2"/><path d="M326 44 L314 39 L314 49 Z" fill="#134e4a"/><line x1="160.0" y1="20" x2="160.0" y2="44" stroke="#c2410c" stroke-width="2"/><circle cx="160.0" cy="44" r="5" fill="#c2410c" stroke="#c2410c" stroke-width="2"/><text x="160.0" y="68" font-family="Cambria Math, Cambria, Times New Roman, serif" font-size="17" fill="#134e4a" text-anchor="middle">2</text></svg>
+</details>
+
+<h2>Zadanie z matury — krok po kroku</h2>
+<p>Najpierw spróbuj rozwiązać zadanie samodzielnie, a potem porównaj z rozwiązaniem.</p>
+
+<article class="matura"><div class="matura-naglowek"><span>Matura, maj 2025 · zadanie 6</span><span class="ile-pkt">1 pkt</span></div>
+<figure class="wycinek-ramka"><img class="wycinek" src="obrazy/MMAP-2505-zadanie-6.png" width="986" height="770" alt="Zadanie 6. Dana jest nierówność 3 − 2(1 − 2x) ≥ 2x − 17. Na którym rysunku poprawnie zaznaczono zbiór rozwiązań? A. od minus nieskończoności do 3, B. od 3 do nieskończoności, C. od minus nieskończoności do −9, D. od −9 do nieskończoności; wszystkie końce zamalowane."><figcaption>Treść zadania: Centralna Komisja Egzaminacyjna, arkusz MMAP-P0-100-A-2505.</figcaption></figure>
+<div class="rozw"><h3>Rozwiązanie</h3>
+<p class="pomysl"><strong>Pomysł:</strong> pozbywamy się nawiasu, zbieramy <span class="m"><span class="c">x</span></span> po lewej, liczby po prawej. Na końcu patrzymy, przez jaką liczbę dzielimy.</p>
+<ol class="kroki-m">
+<li><h4>Wymnóż nawias</h4>
+<p>Mnożymy przez <span class="m"><span class="c">−2</span></span>, więc zmieniają się oba znaki w nawiasie.</p>
+<div class="rachunek">
+<span class="m"><span class="c">3 <span class="w">− 2</span>(1 − 2x)</span> <span class="c">≥ 2x − 17</span></span>
+<span class="m"><span class="c">3 <span class="w">− 2 + 4x</span></span> <span class="c">≥ 2x − 17</span></span>
+<span class="m"><span class="c">1 + 4x</span> <span class="c">≥ 2x − 17</span></span>
+</div>
+</li>
+<li><h4>Litery na lewo, liczby na prawo</h4>
+<div class="rachunek">
+<span class="m"><span class="c">4x − 2x</span> <span class="c">≥ −17 − 1</span></span>
+<span class="m"><span class="c">2x ≥ −18</span></span>
+</div>
+</li>
+<li><h4>Podziel przez 2</h4>
+<p>Dwa jest dodatnie, więc znak nierówności <strong>zostaje</strong> taki sam.</p>
+<div class="rachunek">
+<span class="m"><span class="c">x ≥ −9</span></span>
+</div>
+</li>
+<li><h4>Dopasuj rysunek</h4>
+<p>Zaznaczamy <span class="m"><span class="c">−9</span></span> pełnym kółkiem i wszystko na prawo od niego.</p>
+<svg class="rysunek" style="max-width: 24rem" viewBox="0 0 330 74" role="img" aria-label="Oś liczbowa: pełne kółko w punkcie −9, zaznaczone wszystko na prawo"><rect x="90.0" y="20" width="216.0" height="24" fill="#fed7aa"/><line x1="90.0" y1="20" x2="306.0" y2="20" stroke="#c2410c" stroke-width="2"/><line x1="4" y1="44" x2="316" y2="44" stroke="#134e4a" stroke-width="2"/><path d="M326 44 L314 39 L314 49 Z" fill="#134e4a"/><line x1="90.0" y1="20" x2="90.0" y2="44" stroke="#c2410c" stroke-width="2"/><circle cx="90.0" cy="44" r="5" fill="#c2410c" stroke="#c2410c" stroke-width="2"/><text x="90.0" y="68" font-family="Cambria Math, Cambria, Times New Roman, serif" font-size="17" fill="#134e4a" text-anchor="middle">−9</text></svg>
+</li>
+</ol>
+<p class="odp">Odpowiedź: D</p>
+<p class="blad-typowy"><strong>Uwaga na błąd.</strong> Kto odwróci znak „na wszelki wypadek”, zaznaczy odpowiedź C. Znak odwraca się tylko przy dzieleniu lub mnożeniu przez liczbę <strong>ujemną</strong>, a nie wtedy, gdy ujemna liczba stoi po prawej stronie.</p>
+<p class="inaczej"><strong>Szybkie sprawdzenie.</strong> Wstaw <span class="m"><span class="c">x = 0</span></span>: <span class="m"><span class="c">3 − 2 = 1</span></span>, a po prawej <span class="m"><span class="c">−17</span></span>. Nierówność <span class="m"><span class="c">1 ≥ −17</span></span> jest prawdziwa, więc zero musi być zaznaczone. To od razu wyklucza odpowiedzi B i C.</p>
+</div></article>
+
+<h2>Teraz Ty</h2>
+<p>W tym zadaniu zrób na razie tylko <strong>punkt 1</strong>. Punkt 2 to nierówność kwadratowa — wrócimy do niej w lekcji 3.3.</p>
+
+<article class="matura"><div class="matura-naglowek"><span>Matura próbna, grudzień 2026 · zadanie 27</span><span class="ile-pkt">2 pkt (po 1 za zdanie)</span></div>
+<figure class="wycinek-ramka"><img class="wycinek" src="obrazy/MMAP-2612-zadanie-27.png" width="968" height="361" alt="Zadanie 27. Uzupełnij zdania przedziałami. 1. Zbiorem rozwiązań nierówności (1 − 3x) przez 2 większe od (x − 4) przez 3 jest przedział… 2. Zbiorem rozwiązań nierówności x² ≤ 9 jest przedział…"><figcaption>Treść zadania: Centralna Komisja Egzaminacyjna, arkusz MMAP-P0-100-2612.</figcaption></figure>
+<div class="rozw"><h3>Rozwiązanie</h3>
+<details class="rozwin"><summary>Pokaż rozwiązanie punktu 1</summary>
+<ol class="kroki-m">
+<li><h4>Pozbądź się ułamków</h4>
+<p>Wspólny mianownik to 6. Mnożymy obie strony przez 6 (liczba dodatnia, znak zostaje). Liczniki bierzemy w nawiasy.</p>
+<div class="rachunek">
+<span class="m"><span class="c"><span class="ulamek"><span>1−3x</span><span>2</span></span> &gt; <span class="ulamek"><span>x−4</span><span>3</span></span></span></span>
+<span class="m"><span class="c">3(1 − 3x)</span> <span class="c">&gt; 2(x − 4)</span></span>
+</div>
+</li>
+<li><h4>Wymnóż i uporządkuj</h4>
+<div class="rachunek">
+<span class="m"><span class="c">3 − 9x</span> <span class="c">&gt; 2x − 8</span></span>
+<span class="m"><span class="c">−9x − 2x</span> <span class="c">&gt; −8 − 3</span></span>
+<span class="m"><span class="c">−11x &gt; −11</span></span>
+</div>
+</li>
+<li><h4>Podziel przez liczbę ujemną</h4>
+<p>Dzielimy przez <span class="m"><span class="c">−11</span></span>, więc znak się odwraca.</p>
+<div class="rachunek">
+<span class="m"><span class="c">x <span class="w">&lt;</span> 1</span></span>
+</div>
+<svg class="rysunek" style="max-width: 24rem" viewBox="0 0 330 74" role="img" aria-label="Oś liczbowa: puste kółko w punkcie 1, zaznaczone wszystko na lewo"><rect x="8.0" y="20" width="187.0" height="24" fill="#fed7aa"/><line x1="8.0" y1="20" x2="195.0" y2="20" stroke="#c2410c" stroke-width="2"/><line x1="4" y1="44" x2="316" y2="44" stroke="#134e4a" stroke-width="2"/><path d="M326 44 L314 39 L314 49 Z" fill="#134e4a"/><line x1="195.0" y1="20" x2="195.0" y2="44" stroke="#c2410c" stroke-width="2"/><circle cx="195.0" cy="44" r="5" fill="#ffffff" stroke="#c2410c" stroke-width="2"/><text x="195.0" y="68" font-family="Cambria Math, Cambria, Times New Roman, serif" font-size="17" fill="#134e4a" text-anchor="middle">1</text></svg>
+</li>
+</ol>
+<p class="odp">Odpowiedź: przedział (−∞, 1)</p>
+<p class="blad-typowy"><strong>Uwaga na błąd.</strong> CKE uznaje odpowiedź tylko wtedy, gdy widać, czy przedział jest otwarty, czy domknięty. Znak <span class="m"><span class="c">&gt;</span></span> jest ostry, więc przy jedynce musi być nawias okrągły.</p>
+<p class="inaczej"><strong>A punkt 2?</strong> To nierówność kwadratowa. Miejsca zerowe <span class="m"><span class="c">x<sup>2</sup> − 9</span></span> to <span class="m"><span class="c">−3</span></span> i 3, więc odpowiedź to przedział <span class="m"><span class="c">[−3, 3]</span></span>. Cały sposób jest w lekcji 3.3.</p>
+</details>
+</div></article>
+
+<h2>Najczęstsze błędy</h2>
+<div class="uwaga"><ul class="bledy">
+<li><strong>Znak nieodwrócony.</strong> Z <span class="m"><span class="c">−2x &lt; 6</span></span> wynika <span class="m"><span class="c">x &gt; −3</span></span>, a nie <span class="m zle-zapis"><span class="c">x &lt; −3</span></span>. Sprawdź dla <span class="m"><span class="c">x = 0</span></span>: <span class="m"><span class="c">0 &lt; 6</span></span> to prawda, więc zero musi być w rozwiązaniu.</li>
+<li><strong>Minus przed nawiasem.</strong> <span class="m"><span class="c">−2(1 − 2x)</span> <span class="c">= −2 + 4x</span></span>, a nie <span class="m zle-zapis"><span class="c">−2 − 4x</span></span>.</li>
+<li><strong>Ułamek bez nawiasu.</strong> Po pomnożeniu przez wspólny mianownik licznik trzeba wziąć w nawias: <span class="m"><span class="c">3(1 − 3x)</span></span>, a nie <span class="m zle-zapis"><span class="c">3 · 1 − 3x</span></span>.</li>
+<li><strong>„Znikło <span class="m"><span class="c">x</span></span>, więc zero”.</strong> Gdy litery się skrócą, rozwiązaniem nie jest 0. Trzeba spojrzeć, czy to, co zostało, jest prawdą (każda liczba) czy fałszem (brak rozwiązań).</li>
+</ul></div>
+
+<h2>Poćwicz sam</h2>
+<p>Dziewięć krótkich zadań po 1 punkcie i jedno zadanie na dowodzenie. Każde zadanie można sprawdzić tylko raz — najpierw policz na kartce.</p>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 1 <span class="punkty">(1 pkt)</span></h3>
+<p>Rozwiąż równanie <span class="m"><span class="c">5x − 7</span> <span class="c">= 2x + 8</span></span>.</p>
+<p class="wiersz-pol"><span class="m"><span class="c">x =</span></span> <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="5" aria-label="Rozwiązanie"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">5x − 2x</span> <span class="c">= 8 + 7</span></span>, czyli <span class="m"><span class="c">3x = 15</span></span>, więc <span class="m"><span class="c">x = 5</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 2 <span class="punkty">(1 pkt)</span></h3>
+<p>Rozwiąż równanie <span class="m"><span class="c">3(x − 2) − 2(x + 1)</span> <span class="c">= 4</span></span>.</p>
+<p class="wiersz-pol"><span class="m"><span class="c">x =</span></span> <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="12" aria-label="Rozwiązanie"></span></p>
+<div class="podpowiedz"><span class="etykieta">Podpowiedź</span><p>Uważaj na <span class="m"><span class="c">−2(x + 1)</span></span>: oba wyrazy zmieniają znak.</p></div>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">3x − 6 − 2x − 2</span> <span class="c">= 4</span></span>, czyli <span class="m"><span class="c">x − 8 = 4</span></span>, więc <span class="m"><span class="c">x = 12</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 3 <span class="punkty">(1 pkt)</span></h3>
+<p>Równanie <span class="m"><span class="c">2(x + 3)</span> <span class="c">= 2x + 6</span></span></p>
+<ol class="odpowiedzi dwie-kolumny">
+<li>nie ma rozwiązań</li>
+<li>ma dokładnie jedno rozwiązanie: 0</li>
+<li>ma dokładnie jedno rozwiązanie: 3</li>
+<li data-poprawna>jest spełnione przez każdą liczbę rzeczywistą</li>
+</ol>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Po wymnożeniu <span class="m"><span class="c">2x + 6</span> <span class="c">= 2x + 6</span></span>, czyli <span class="m"><span class="c">6 = 6</span></span>. To prawda niezależnie od <span class="m"><span class="c">x</span></span>. Odpowiedź D.</p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 4 <span class="punkty">(1 pkt)</span></h3>
+<p>Równanie <span class="m"><span class="c">4x − 1</span> <span class="c">= 4x + 5</span></span></p>
+<ol class="odpowiedzi dwie-kolumny">
+<li data-poprawna>nie ma rozwiązań</li>
+<li>ma dokładnie jedno rozwiązanie: 0</li>
+<li>ma dokładnie jedno rozwiązanie: 6</li>
+<li>jest spełnione przez każdą liczbę rzeczywistą</li>
+</ol>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Po odjęciu <span class="m"><span class="c">4x</span></span> zostaje <span class="m"><span class="c">−1 = 5</span></span>, czyli nieprawda. Równanie jest sprzeczne. Odpowiedź A.</p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 5 <span class="punkty">(1 pkt)</span></h3>
+<p>Zbiorem rozwiązań nierówności <span class="m"><span class="c">7 − 2x &lt; 1</span></span> jest</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li><span class="m"><span class="c">(−∞, 3)</span></span></li>
+<li><span class="m"><span class="c">(−3, ∞)</span></span></li>
+<li data-poprawna><span class="m"><span class="c">(3, ∞)</span></span></li>
+<li><span class="m"><span class="c">[3, ∞)</span></span></li>
+</ol>
+<div class="podpowiedz"><span class="etykieta">Podpowiedź</span><p>Na końcu dzielisz przez <span class="m"><span class="c">−2</span></span>.</p></div>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">−2x &lt; −6</span></span>. Dzielimy przez <span class="m"><span class="c">−2</span></span> i odwracamy znak: <span class="m"><span class="c">x &gt; 3</span></span>. Odpowiedź C.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 6 <span class="punkty">(1 pkt)</span></h3>
+<p>Rozwiąż równanie <span class="m"><span class="c"><span class="ulamek"><span>x</span><span>2</span></span> + <span class="ulamek"><span>x</span><span>3</span></span> = 10</span></span>.</p>
+<p class="wiersz-pol"><span class="m"><span class="c">x =</span></span> <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="12" aria-label="Rozwiązanie"></span></p>
+<div class="podpowiedz"><span class="etykieta">Podpowiedź</span><p>Pomnóż obie strony przez 6.</p></div>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Po pomnożeniu przez 6: <span class="m"><span class="c">3x + 2x = 60</span></span>, czyli <span class="m"><span class="c">5x = 60</span></span>, więc <span class="m"><span class="c">x = 12</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 7 <span class="punkty">(1 pkt)</span></h3>
+<p>Zbiorem rozwiązań nierówności <span class="m"><span class="c"><span class="ulamek"><span>x−1</span><span>2</span></span> ≤ 3</span></span> jest</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li><span class="m"><span class="c">(−∞, 5]</span></span></li>
+<li data-poprawna><span class="m"><span class="c">(−∞, 7]</span></span></li>
+<li><span class="m"><span class="c">[7, ∞)</span></span></li>
+<li><span class="m"><span class="c">(−∞, 7)</span></span></li>
+</ol>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">x − 1 ≤ 6</span></span>, więc <span class="m"><span class="c">x ≤ 7</span></span>. Znak jest nieostry, dlatego nawias przy 7 jest kwadratowy. Odpowiedź B.</p></div>
+</section>
+
+<section class="zadanie" data-typ="pf"><h3>Zadanie 8 <span class="punkty">(1 pkt)</span></h3>
+<p>Oceń prawdziwość zdań. Punkt jest za obie poprawne odpowiedzi.</p>
+<ul class="zdania">
+<li data-odp="P"><span>Liczba <span class="m"><span class="c">−2</span></span> spełnia nierówność <span class="m"><span class="c">1 − 3x ≥ 7</span></span>.</span></li>
+<li data-odp="F"><span>Nierówność <span class="m"><span class="c">−x &gt; 4</span></span> jest równoważna nierówności <span class="m"><span class="c">x &gt; −4</span></span>.</span></li>
+</ul>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Pierwsze zdanie jest prawdziwe: <span class="m"><span class="c">1 − 3 · (−2)</span> <span class="c">= 7</span></span>, a <span class="m"><span class="c">7 ≥ 7</span></span>. Drugie jest fałszywe: po pomnożeniu przez <span class="m"><span class="c">−1</span></span> znak się odwraca, więc <span class="m"><span class="c">x &lt; −4</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 9 <span class="punkty">(1 pkt)</span></h3>
+<p>Podaj największą liczbę całkowitą, która spełnia nierówność <span class="m"><span class="c">3x − 5 &lt; 10</span></span>.</p>
+<p class="wiersz-pol">Liczba: <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="4" aria-label="Największa liczba całkowita"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">3x &lt; 15</span></span>, czyli <span class="m"><span class="c">x &lt; 5</span></span>. Piątka nie spełnia nierówności (znak jest ostry), więc największa liczba całkowita to <span class="m"><span class="c">4</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="otwarte"><h3>Zadanie 10 <span class="punkty">(na dowodzenie, bez punktów)</span></h3>
+<p>Wykaż, że równanie <span class="m"><span class="c">(x + 2)<sup>2</sup> − x<sup>2</sup></span> <span class="c">= 4(x + 3)</span></span> nie ma rozwiązań.</p>
+<div class="podpowiedz"><span class="etykieta">Podpowiedź</span><p>Rozpisz kwadrat sumy i sprawdź, co zostanie po uproszczeniu.</p></div>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Lewa strona: <span class="m"><span class="c">x<sup>2</sup> + 4x + 4 − x<sup>2</sup></span> <span class="c">= 4x + 4</span></span>. Prawa strona: <span class="m"><span class="c">4x + 12</span></span>.</p><p>Równanie ma więc postać <span class="m"><span class="c">4x + 4</span> <span class="c">= 4x + 12</span></span>, czyli <span class="m"><span class="c">4 = 12</span></span>.</p><p>To nieprawda dla każdej liczby <span class="m"><span class="c">x</span></span>, a przekształcenia były równoważne. Równanie jest sprzeczne, czyli nie ma rozwiązań, co należało wykazać.</p></div>
+</section>
+
+<section class="podsumowanie" aria-label="Wynik">
+  <h2 style="margin-top: 0">Twój wynik</h2>
+  <p id="wynik" role="status" aria-live="polite">Włącz obsługę JavaScript w przeglądarce, aby sprawdzać odpowiedzi.</p>
+  <button type="button" class="przycisk drugi" id="od-nowa">Zacznij od nowa</button>
+</section>
+
+<p><a href="../index.html">Wróć do spisu lekcji</a></p>
+</main>
+
+<footer class="stopka-strony">
+  Zakres: podstawa programowa, dział III „Równania i nierówności”, punkty 1, 2 i 3.
+  Treści zadań maturalnych pochodzą z arkuszy Centralnej Komisji Egzaminacyjnej (egzaminy.gov.pl);
+  rozwiązania i komentarze są własne.
+</footer>
+
+<script src="../zadania.js"></script>
+</body>
+</html>

@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>14.2 Zadania otwarte i dowody: jak zbierać punkty cząstkowe — matura podstawowa z matematyki</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<!-- Plik zbudowany z narzedzia/tresci/14-2.txt - poprawki rób tam. -->
+
+<header class="pasek">
+  <div class="pasek-srodek">
+    <a class="marka" href="../index.html">Matura z matematyki — poziom podstawowy</a>
+    <span class="sciezka">Moduł 14. Powtórka przed egzaminem</span>
+  </div>
+</header>
+
+<main>
+<p class="nadtytul">Lekcja 14.2</p>
+<h1>Zadania otwarte i dowody: jak zbierać punkty cząstkowe</h1>
+<p class="wstep">W zadaniu za 4 punkty nie trzeba dojść do końca, żeby coś dostać. Punkty są za konkretne kroki, a zasady oceniania CKE są jawne. Zobacz, za co dokładnie.</p>
+
+<h2>Trzy zasady CKE</h2>
+<p>Tak jest w uwagach ogólnych do zasad oceniania z maja 2025:</p>
+<ul class="wzory">
+<li>każda poprawna metoda jest dobra<small>nie musisz rozwiązywać tak jak w kluczu</small></li>
+<li>błąd rachunkowy to zwykle strata 1 punktu<small>jeśli metoda jest poprawna, błąd niczego nie upraszcza, a dalej liczysz konsekwentnie</small></li>
+<li>sam wynik to za mało<small>w zadaniu z poleceniem „Zapisz obliczenia” pokaż, skąd się wziął</small></li>
+</ul>
+
+<h2>Punkty w zadaniu za 4</h2>
+<p>Zadanie 31 z maja 2025 to prostopadłościan o największym polu (jest w lekcji 13.1). Tak CKE rozdzieliła punkty:</p>
+<ul class="wzory">
+<li>1 pkt<small>za samo <span class="m"><span class="c">x + 4 + |BF|</span> <span class="c">= 15</span></span> albo za samo ustalenie, że <span class="m"><span class="c">x ∈ (0, 11)</span></span></small></li>
+<li>2 pkt<small>za wzór <span class="m"><span class="c">P(x)</span> <span class="c">= −2x<sup>2</sup> + 22x + 88</span></span>, nawet bez dziedziny</small></li>
+<li>3 pkt<small>za wzór i dziedzinę albo za wzór i <span class="m"><span class="c">x = 5,5</span></span></small></li>
+<li>4 pkt<small>za wszystko razem</small></li>
+</ul>
+<p>Pierwszy punkt to jedna linijka. Natomiast za samą odpowiedź „5,5”, bez żadnego zapisu, było <strong>0 punktów</strong>.</p>
+
+<h2>Punkty w zadaniu za 2</h2>
+<p>Zadanie 26 z marca 2026 to objętość ostrosłupa (jest w lekcji 10.3).</p>
+<ul class="wzory">
+<li>1 pkt<small>za samą wysokość <span class="m"><span class="c">H = 2<span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>3</span></span></span></small></li>
+<li>2 pkt<small>za wysokość i objętość</small></li>
+</ul>
+<p>Dlatego zawsze licz tyle, ile umiesz, nawet gdy nie widzisz końca.</p>
+
+<h2>Dowód: co musi się w nim znaleźć</h2>
+<ul class="wzory">
+<li>1. Założenie<small>co wiesz i jak to zapisujesz, na przykład „<span class="m"><span class="c">n</span></span> jest nieparzysta, więc <span class="m"><span class="c">n = 2k + 1</span></span>”</small></li>
+<li>2. Przekształcenia<small>po kolei, bez przeskakiwania</small></li>
+<li>3. Wniosek<small>jedno zdanie, dlaczego to kończy dowód</small></li>
+</ul>
+<p>Kończysz słowami „co należało wykazać”.</p>
+<details class="rozwin"><summary><span>Przykład: dowód z maja 2025 z punktacją</span></summary>
+<p>Wykaż, że dla każdej liczby naturalnej nieparzystej <span class="m"><span class="c">n</span></span> liczba <span class="m"><span class="c">3n<sup>2</sup> + 2n + 7</span></span> jest podzielna przez 4. To zadanie za 2 punkty.</p>
+<div class="przyklad"><ul class="kroki">
+<li><span class="m"><span class="c">n = 2k + 1</span></span></li>
+<li><span class="m"><span class="c">3(2k + 1)<sup>2</sup> + 2(2k + 1) + 7</span></span></li>
+<li><span class="m">= 3(4k<sup>2</sup> + 4k + 1) + 2(2k + 1) + 7</span></li>
+</ul></div>
+<p>Do tego miejsca był już <strong>1 punkt</strong>.</p>
+<div class="przyklad"><ul class="kroki">
+<li><span class="m"><span class="c">= 12k<sup>2</sup> + 16k + 12</span></span></li>
+<li class="wynik-przykladu"><span class="m"><span class="c">= 4(3k<sup>2</sup> + 4k + 3)</span></span></li>
+</ul></div>
+<p>Liczba <span class="m"><span class="c">3k<sup>2</sup> + 4k + 3</span></span> jest całkowita, więc całość dzieli się przez 4, co należało wykazać. To <strong>drugi punkt</strong>.</p>
+<p>Kto sprawdził tylko <span class="m"><span class="c">n = 1</span></span>, <span class="m"><span class="c">n = 3</span></span> i <span class="m"><span class="c">n = 5</span></span>, dostawał <strong>0 punktów</strong>.</p>
+</details>
+
+<h2>Co napisać, gdy nie masz pomysłu</h2>
+<ul class="wzory">
+<li>geometria<small>narysuj figurę, podpisz dane, dorysuj wysokość, zapisz potrzebny wzór</small></li>
+<li>zadanie z treścią<small>oznacz niewiadome i zapisz choć jedno równanie</small></li>
+<li>funkcja kwadratowa<small>policz <span class="m"><span class="c">Δ</span></span>, miejsca zerowe albo wierzchołek</small></li>
+<li>ciąg<small>zapisz podane wyrazy za pomocą <span class="m"><span class="c">a<sub>1</sub></span></span> i <span class="m"><span class="c">r</span></span> albo <span class="m"><span class="c">a<sub>1</sub></span></span> i <span class="m"><span class="c">q</span></span></small></li>
+<li>nierówność<small>policz same miejsca zerowe</small></li>
+</ul>
+<p>Samo przepisanie wzoru z tablic zwykle nie wystarczy. Punkt pojawia się, gdy wstawisz do niego dane z zadania.</p>
+
+<h2>Dobry zapis i zły zapis</h2>
+<p>Zadanie: rozwiąż nierówność <span class="m"><span class="c">x<sup>2</sup> − 4x &lt; 0</span></span>.</p>
+<details class="rozwin"><summary><span>Zapis, który traci punkty</span></summary>
+<div class="przyklad"><ul class="kroki">
+<li><span class="m"><span class="c">x<sup>2</sup> &lt; 4x</span></span></li>
+<li><span class="m zle-zapis"><span class="c">x &lt; 4</span></span></li>
+</ul></div>
+<p>Dzielenie przez <span class="m"><span class="c">x</span></span> jest tu błędem, bo <span class="m"><span class="c">x</span></span> może być ujemny albo równy zero. Gubi się warunek <span class="m"><span class="c">x &gt; 0</span></span>.</p>
+</details>
+<details class="rozwin"><summary><span>Zapis na komplet punktów</span></summary>
+<div class="przyklad"><ul class="kroki">
+<li><span class="m"><span class="c">x(x − 4) &lt; 0</span></span></li>
+<li>Miejsca zerowe: <span class="m"><span class="c">x = 0</span></span> oraz <span class="m"><span class="c">x = 4</span></span></li>
+<li><span class="m"><span class="c">a = 1 &gt; 0</span></span>, ramiona paraboli idą w górę</li>
+<li class="wynik-przykladu"><span class="m"><span class="c">x ∈ (0, 4)</span></span></li>
+</ul></div>
+<p>Cztery krótkie linijki i widać całe rozumowanie.</p>
+</details>
+
+<h2>Teraz Ty</h2>
+<details class="rozwin"><summary><span>Ile punktów? Zadanie za 2 punkty: „Rozwiąż nierówność <span class="m"><span class="c">x<sup>2</sup> − 9 ≥ 0</span></span>”. Ktoś policzył <span class="m"><span class="c">x<sub>1</sub> = −3</span></span>, <span class="m"><span class="c">x<sub>2</sub> = 3</span></span> i napisał odpowiedź <span class="m"><span class="c">[−3, 3]</span></span>.</span></summary>
+<p>Miejsca zerowe są dobre, a zbiór rozwiązań zły.</p>
+<div class="przyklad"><ul class="kroki">
+<li class="wynik-przykladu">1 punkt z 2</li>
+</ul></div>
+<p>W maju 2025 (zadanie 10) za same poprawne miejsca zerowe też był 1 punkt. Poprawna odpowiedź to <span class="m"><span class="c">(−∞, −3] ∪ [3, ∞)</span></span>.</p>
+</details>
+
+<h2>Najczęstsze błędy</h2>
+<div class="uwaga"><ul class="bledy">
+<li><strong>Skreślone dobre rozwiązanie.</strong> Nie skreślaj swojego zapisu, dopóki nie masz czegoś lepszego. Mógł być wart punkt.</li>
+<li><strong>Rozwiązanie w brudnopisie.</strong> Zapisy w brudnopisie nie są oceniane, tak mówi instrukcja w arkuszu. Wszystko ważne pisz pod zadaniem.</li>
+<li><strong>Przykłady zamiast dowodu.</strong> Sprawdzenie kilku liczb to nie dowód. Potrzebny jest zapis dla dowolnej liczby.</li>
+<li><strong>Brak odpowiedzi na pytanie.</strong> Na końcu napisz jedno zdanie z wynikiem i jednostką.</li>
+<li><strong>Zaczynanie od tezy.</strong> W dowodzie nie zakładaj tego, co masz pokazać.</li>
+</ul></div>
+
+<h2>Poćwicz sam</h2>
+<p>Dziewięć krótkich zadań po 1 punkcie i jeden dowód. Każde zadanie można sprawdzić tylko raz.</p>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 1 <span class="punkty">(1 pkt)</span></h3>
+<p>Które zdanie jest dobrym początkiem dowodu o liczbie nieparzystej <span class="m"><span class="c">n</span></span>?</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li>Weźmy <span class="m"><span class="c">n = 7</span></span>.</li>
+<li>Niech <span class="m"><span class="c">n = k + 1</span></span>, gdzie <span class="m"><span class="c">k</span></span> jest całkowite.</li>
+<li data-poprawna>Niech <span class="m"><span class="c">n = 2k + 1</span></span>, gdzie <span class="m"><span class="c">k</span></span> jest całkowite.</li>
+<li>Niech <span class="m"><span class="c">n = 2k</span></span>, gdzie <span class="m"><span class="c">k</span></span> jest całkowite.</li>
+</ol>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Zapis <span class="m"><span class="c">2k + 1</span></span> opisuje wszystkie liczby nieparzyste i tylko je. Odpowiedź C.</p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 2 <span class="punkty">(1 pkt)</span></h3>
+<p>Która postać pokazuje od razu, że liczba jest podzielna przez 6 (dla całkowitego <span class="m"><span class="c">k</span></span>)?</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li><span class="m"><span class="c">6k + 2</span></span></li>
+<li data-poprawna><span class="m"><span class="c">6(k<sup>2</sup> + 1)</span></span></li>
+<li><span class="m"><span class="c">3(k + 2)</span></span></li>
+<li><span class="m"><span class="c">k(k + 6)</span></span></li>
+</ol>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>6 razy liczba całkowita. Odpowiedź B.</p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 3 <span class="punkty">(1 pkt)</span></h3>
+<p>Przyprostokątne trójkąta mają 5 i 12. Zadanie: „oblicz obwód”. Ktoś zapisał <span class="m"><span class="c"><span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>25 + 144</span></span> <span class="c">= 13</span></span> i skończył. Co trzeba dopisać?</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li>Nic, to jest odpowiedź</li>
+<li>Pole: <span class="m"><span class="c"><span class="ulamek"><span>1</span><span>2</span></span> · 5 · 12</span> <span class="c">= 30</span></span></li>
+<li data-poprawna>Obwód: <span class="m"><span class="c">5 + 12 + 13</span> <span class="c">= 30</span></span></li>
+<li>Skalę podobieństwa</li>
+</ol>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Policzono dopiero przeciwprostokątną. Pytanie jest o obwód. Odpowiedź C.</p></div>
+</section>
+
+<section class="zadanie" data-typ="pf"><h3>Zadanie 4 <span class="punkty">(1 pkt)</span></h3>
+<p>Zadanie dotyczy zasad oceniania CKE opisanych w tej lekcji. Oceń prawdziwość zdań. Punkt jest za obie poprawne odpowiedzi.</p>
+<ul class="zdania">
+<li data-odp="P"><span>Rozwiązanie inną metodą niż w kluczu może dostać komplet punktów.</span></li>
+<li data-odp="F"><span>W dowodzie wystarczy sprawdzić trzy różne liczby.</span></li>
+</ul>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Pierwsze zdanie jest prawdziwe: liczy się poprawność, a nie zgodność z kluczem. Drugie jest fałszywe: za same przykłady jest 0 punktów.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 5 <span class="punkty">(1 pkt)</span></h3>
+<p>Zadanie za 4 punkty rozwiązano poprawną metodą do końca, ale z jednym błędem w mnożeniu, który niczego nie uprościł. Ile najwyżej punktów można dostać?</p>
+<p class="wiersz-pol">Najwyżej <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="3" aria-label="Największa możliwa liczba punktów"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Według uwag ogólnych CKE najwyżej <span class="m"><span class="c">n − 1</span></span>, czyli 3.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 6 <span class="punkty">(1 pkt)</span></h3>
+<p>W zadaniu z treścią: „Zosia ma o 8 zł więcej niż Kuba, a razem mają 50 zł”. Oznacz kwotę Kuby przez <span class="m"><span class="c">x</span></span>, ułóż równanie i podaj <span class="m"><span class="c">x</span></span>.</p>
+<p class="wiersz-pol"><span class="m"><span class="c">x =</span></span> <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="21" aria-label="Kwota Kuby w złotych"> zł</span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">x + (x + 8)</span> <span class="c">= 50</span></span>, czyli <span class="m"><span class="c">2x = 42</span></span> i <span class="m"><span class="c">x = 21</span></span>. W takich zadaniach samo dobre równanie często daje już pierwszy punkt.</p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 7 <span class="punkty">(1 pkt)</span></h3>
+<p>Rozwiązując równanie <span class="m"><span class="c">x<sup>2</sup> = 5x</span></span>, ktoś podzielił obie strony przez <span class="m"><span class="c">x</span></span> i dostał <span class="m"><span class="c">x = 5</span></span>. Czego brakuje?</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li>Niczego</li>
+<li>Rozwiązania <span class="m"><span class="c">x = −5</span></span></li>
+<li data-poprawna>Rozwiązania <span class="m"><span class="c">x = 0</span></span></li>
+<li>Rozwiązania <span class="m"><span class="c">x = 1</span></span></li>
+</ol>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">x<sup>2</sup> − 5x</span> <span class="c">= x(x − 5)</span> <span class="c">= 0</span></span>, więc <span class="m"><span class="c">x = 0</span></span> lub <span class="m"><span class="c">x = 5</span></span>. Odpowiedź C.</p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 8 <span class="punkty">(1 pkt)</span></h3>
+<p>Dla dowolnych liczb rzeczywistych <span class="m"><span class="c">a</span></span> i <span class="m"><span class="c">b</span></span> chcesz wykazać, że <span class="m"><span class="c">a<sup>2</sup> + b<sup>2</sup></span> <span class="c">≥ 2ab</span></span>. Najlepszy pierwszy krok to</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li>podstawić <span class="m"><span class="c">a = 1</span></span> i <span class="m"><span class="c">b = 2</span></span></li>
+<li>podzielić obie strony przez <span class="m"><span class="c">ab</span></span></li>
+<li data-poprawna>przenieść <span class="m"><span class="c">2ab</span></span> na lewą stronę i zapisać <span class="m"><span class="c">(a − b)<sup>2</sup></span> <span class="c">≥ 0</span></span></li>
+<li>spierwiastkować obie strony</li>
+</ol>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">a<sup>2</sup> − 2ab + b<sup>2</sup></span> <span class="c">= (a − b)<sup>2</sup></span></span>, a kwadrat nigdy nie jest ujemny. Dzielić przez <span class="m"><span class="c">ab</span></span> nie wolno, bo może być zerem albo liczbą ujemną. Odpowiedź C.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 9 <span class="punkty">(1 pkt)</span></h3>
+<p>W ciągu arytmetycznym <span class="m"><span class="c">a<sub>2</sub> = 7</span></span> i <span class="m"><span class="c">a<sub>5</sub> = 19</span></span>. Zapisz oba wyrazy za pomocą <span class="m"><span class="c">a<sub>1</sub></span></span> i <span class="m"><span class="c">r</span></span>, a potem podaj <span class="m"><span class="c">r</span></span>.</p>
+<p class="wiersz-pol"><span class="m"><span class="c">r =</span></span> <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="4" aria-label="Różnica ciągu"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">a<sub>1</sub> + r = 7</span></span> i <span class="m"><span class="c">a<sub>1</sub> + 4r = 19</span></span>. Po odjęciu: <span class="m"><span class="c">3r = 12</span></span>, więc <span class="m"><span class="c">r = 4</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="otwarte"><h3>Zadanie 10 <span class="punkty">(na dowodzenie, bez punktów)</span></h3>
+<p>Wykaż, że dla każdej liczby całkowitej <span class="m"><span class="c">n</span></span> liczba <span class="m"><span class="c">(n + 3)<sup>2</sup> − (n − 1)<sup>2</sup></span></span> jest podzielna przez 8.</p>
+<div class="podpowiedz"><span class="etykieta">Podpowiedź</span><p>Użyj wzorów skróconego mnożenia, a na końcu wyłącz 8 przed nawias.</p></div>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">(n + 3)<sup>2</sup> − (n − 1)<sup>2</sup></span> = n<sup>2</sup> + 6n + 9 − (n<sup>2</sup> − 2n + 1)</span> (za poprawne podniesienie do kwadratu byłby pierwszy punkt).</p><p><span class="m"><span class="c">= 8n + 8</span> <span class="c">= 8(n + 1)</span></span></p><p>Liczba <span class="m"><span class="c">n + 1</span></span> jest całkowita, więc <span class="m"><span class="c">8(n + 1)</span></span> jest podzielne przez 8, co należało wykazać.</p></div>
+</section>
+
+<section class="podsumowanie" aria-label="Wynik">
+  <h2 style="margin-top: 0">Twój wynik</h2>
+  <p id="wynik" role="status" aria-live="polite">Włącz obsługę JavaScript w przeglądarce, aby sprawdzać odpowiedzi.</p>
+  <button type="button" class="przycisk drugi" id="od-nowa">Zacznij od nowa</button>
+</section>
+
+<p><a href="../index.html">Wróć do spisu lekcji</a></p>
+</main>
+
+<footer class="stopka-strony">
+  Zakres: podstawa programowa, wszystkie działy (zakres podstawowy); przykłady punktacji z zasad oceniania CKE.
+  Treści zadań maturalnych pochodzą z arkuszy Centralnej Komisji Egzaminacyjnej (egzaminy.gov.pl);
+  rozwiązania i komentarze są własne.
+</footer>
+
+<script src="../zadania.js"></script>
+</body>
+</html>

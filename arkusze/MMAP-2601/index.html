@@ -8,15 +8,39 @@
   <style>
 .kroki-m > li > p { margin: 0; padding-top: 0.2rem; }
 .rysunek-rozw { margin: 1rem 0; text-align: center; }
-.rysunek-rozw svg { width: 100%; max-width: 30rem; height: auto; }
+.rysunek-rozw > svg { width: 100%; max-width: 30rem; height: auto; }
 .rysunek-rozw figcaption { color: var(--tekst-cichy); font-size: 0.9rem; }
-.rozw mjx-container { max-width: 100%; overflow-x: auto; overflow-y: hidden; }
+.rozw mjx-container.szeroki { display: block; max-width: 100%; overflow-x: auto; overflow-y: hidden; }
 .rozw h3 .znak { vertical-align: middle; margin-left: 0.25rem; }
 .znak { font-size: 0.75rem; font-weight: 600; padding: 0.1rem 0.5rem; border-radius: 999px; }
 .znak.ok { background: var(--dobrze-tlo); color: var(--dobrze-tekst); }
 .znak.zle { background: var(--zle-tlo); color: var(--zle-tekst); }
 .znak.czeka { background: var(--wyciszone); color: var(--tekst-cichy); }
 </style>
+  <script>
+function dopasujWzory() {
+  document.querySelectorAll(".rozw mjx-container").forEach(function (wzor) {
+    wzor.style.fontSize = wzor.dataset.rozmiar || "";
+    wzor.classList.remove("szeroki");
+    var rozmiar = parseFloat(getComputedStyle(wzor).fontSize);
+    wzor.dataset.rozmiar = wzor.dataset.rozmiar || rozmiar + "px";
+    var rodzic = wzor.parentElement;
+    while (getComputedStyle(rodzic).display === "inline") { rodzic = rodzic.parentElement; }
+    var styl = getComputedStyle(rodzic);
+    var miejsce = rodzic.clientWidth - parseFloat(styl.paddingLeft) - parseFloat(styl.paddingRight) - 6;
+    var szerokosc = wzor.querySelector("svg").getBoundingClientRect().width;
+    if (szerokosc <= miejsce) { return; }
+    wzor.style.fontSize = rozmiar * Math.max(0.65, miejsce / szerokosc) + "px";
+    if (miejsce / szerokosc < 0.65) { wzor.classList.add("szeroki"); }
+  });
+}
+window.MathJax = { startup: { pageReady: function () {
+  return MathJax.startup.defaultPageReady().then(function () {
+    dopasujWzory();
+    window.addEventListener("resize", dopasujWzory);
+  });
+} } };
+</script>
   <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js" async></script>
 </head>
 <body>

@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>8.2 Czworokąty i wielokąty foremne — matura podstawowa z matematyki</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<!-- Plik zbudowany z narzedzia/tresci/8-2.txt - poprawki rób tam. -->
+
+<header class="pasek">
+  <div class="pasek-srodek">
+    <a class="marka" href="../index.html">Matura z matematyki — poziom podstawowy</a>
+    <span class="sciezka">Moduł 8. Planimetria</span>
+  </div>
+</header>
+
+<main>
+<p class="nadtytul">Lekcja 8.2</p>
+<h1>Czworokąty i wielokąty foremne</h1>
+<p class="wstep">Pola figur są w tablicach, więc nie trzeba ich wkuwać. Trzeba za to widzieć w czworokącie trójkąt prostokątny, bo to on daje brakującą długość.</p>
+
+<h2>Pola czworokątów</h2>
+<ul class="wzory">
+<li><span class="m"><span class="c">P = a · b</span></span><small>prostokąt; przekątna <span class="m"><span class="c">d = <span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>a<sup>2</sup> + b<sup>2</sup></span></span></span></small></li>
+<li><span class="m"><span class="c">P = a<sup>2</sup></span></span><small>kwadrat; przekątna <span class="m"><span class="c">d = a<span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>2</span></span></span></small></li>
+<li><span class="m"><span class="c">P = a · h</span></span><small>równoległobok</small></li>
+<li><span class="m"><span class="c">P = <span class="ulamek"><span>1</span><span>2</span></span> e · f</span></span><small>romb, z przekątnych <span class="m"><span class="c">e</span></span> i <span class="m"><span class="c">f</span></span>; przecinają się w połowie i pod kątem prostym</small></li>
+<li><span class="m"><span class="c">P</span> <span class="c">= <span class="ulamek"><span>a + b</span><span>2</span></span> · h</span></span><small>trapez, <span class="m"><span class="c">a</span></span> i <span class="m"><span class="c">b</span></span> to podstawy</small></li>
+</ul>
+<details class="rozwin"><summary><span>Trapez równoramienny: skąd wziąć wysokość</span></summary>
+<p>Podstawy 14 i 6, ramię 5. Dwie wysokości odcinają po bokach takie same trójkąty prostokątne.</p>
+<svg class="rysunek" style="max-width: 317px" viewBox="0 0 302 106" role="img" aria-label="Trapez równoramienny o podstawach 14 i 6 i ramieniu 5 z dwiema wysokościami"><polygon points="26.0,79.6 276.0,79.6 204.6,26.0 97.4,26.0" fill="#ccfbf1" stroke="#0f766e" stroke-width="2.2" stroke-linejoin="round"/><g stroke="#0f766e" stroke-width="2.2" stroke-linecap="round"><line x1="97.4" y1="26.0" x2="97.4" y2="79.6" stroke-dasharray="5 4"/><line x1="204.6" y1="26.0" x2="204.6" y2="79.6" stroke-dasharray="5 4"/><path d="M97.4 68.6 L86.4 68.6 L86.4 79.6" fill="none" stroke="#c2410c" stroke-width="1.5"/><line x1="26.0" y1="79.6" x2="97.4" y2="26.0"/><line x1="97.4" y1="26.0" x2="204.6" y2="26.0"/><line x1="26.0" y1="79.6" x2="97.4" y2="79.6"/></g><g font-family="Cambria Math, Cambria, Times New Roman, serif" font-size="16" text-anchor="middle" stroke="#ffffff" stroke-width="3" paint-order="stroke"><text x="83.4" y="57.8" fill="#9a3412" >h</text><text x="54.0" y="47.4" fill="#9a3412" >5</text><text x="151.0" y="18.0" fill="#9a3412" >6</text><text x="61.7" y="97.6" fill="#9a3412" >4</text><text x="12.1" y="86.6" fill="#134e4a" font-style="italic">A</text><text x="289.9" y="86.6" fill="#134e4a" font-style="italic">B</text><text x="216.2" y="23.2" fill="#134e4a" font-style="italic">C</text><text x="85.8" y="23.2" fill="#134e4a" font-style="italic">D</text></g></svg>
+<div class="przyklad"><ul class="kroki">
+<li>Przyprostokątna na dole: <span class="m"><span class="c"><span class="ulamek"><span>14 − 6</span><span>2</span></span> = 4</span></span></li>
+<li><span class="m"><span class="c">h</span> <span class="c">= <span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>5<sup>2</sup> − 4<sup>2</sup></span></span> <span class="c">= 3</span></span></li>
+<li class="wynik-przykladu"><span class="m"><span class="c">P</span> <span class="c">= <span class="ulamek"><span>14 + 6</span><span>2</span></span> · 3</span> <span class="c">= 30</span></span></li>
+</ul></div>
+</details>
+
+<h2>Wielokąty foremne</h2>
+<p>Wielokąt foremny ma wszystkie boki i wszystkie kąty równe.</p>
+<ul class="wzory">
+<li><span class="m"><span class="c">(n − 2) · 180°</span></span><small>suma kątów wewnętrznych dowolnego <span class="m"><span class="c">n</span></span>-kąta wypukłego</small></li>
+<li><span class="m"><span class="c"><span class="ulamek"><span>(n − 2) · 180°</span><span>n</span></span></span></span><small>jeden kąt wielokąta foremnego</small></li>
+<li><span class="m"><span class="c"><span class="ulamek"><span>n(n − 3)</span><span>2</span></span></span></span><small>liczba przekątnych</small></li>
+</ul>
+<p><strong>Sześciokąt foremny</strong> składa się z sześciu trójkątów równobocznych. Dlatego jego bok jest równy promieniowi okręgu opisanego.</p>
+<svg class="rysunek" style="max-width: 309px" viewBox="0 0 294 262" role="img" aria-label="Sześciokąt foremny podzielony na sześć trójkątów równobocznych"><polygon points="268.5,131.0 207.9,26.0 86.6,26.0 26.0,131.0 86.6,236.0 207.9,236.0" fill="#ccfbf1" stroke="#0f766e" stroke-width="2.2" stroke-linejoin="round"/><g stroke="#0f766e" stroke-width="2.2" stroke-linecap="round"><line x1="268.5" y1="131.0" x2="26.0" y2="131.0" stroke-dasharray="5 4"/><line x1="207.9" y1="26.0" x2="86.6" y2="236.0" stroke-dasharray="5 4"/><line x1="86.6" y1="26.0" x2="207.9" y2="236.0" stroke-dasharray="5 4"/><line x1="268.5" y1="131.0" x2="207.9" y2="26.0"/></g><g font-family="Cambria Math, Cambria, Times New Roman, serif" font-size="16" text-anchor="middle" stroke="#ffffff" stroke-width="3" paint-order="stroke"><text x="250.0" y="77.0" fill="#9a3412" >a</text><text x="282.5" y="136.0" fill="#134e4a" font-style="italic">A</text><text x="214.9" y="18.9" fill="#134e4a" font-style="italic">B</text><text x="79.6" y="18.9" fill="#134e4a" font-style="italic">C</text><text x="12.0" y="136.0" fill="#134e4a" font-style="italic">D</text><text x="79.6" y="253.1" fill="#134e4a" font-style="italic">E</text><text x="214.9" y="253.1" fill="#134e4a" font-style="italic">F</text></g></svg>
+<ul class="wzory">
+<li><span class="m"><span class="c">P</span> <span class="c">= 6 · <span class="ulamek"><span>a<sup>2</sup><span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>3</span></span><span>4</span></span></span> <span class="c">= <span class="ulamek"><span>3a<sup>2</sup><span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>3</span></span><span>2</span></span></span></span><small>pole sześciokąta foremnego</small></li>
+</ul>
+
+<h2>Zadanie z matury — krok po kroku</h2>
+<p>Najpierw spróbuj rozwiązać zadanie samodzielnie, a potem porównaj z rozwiązaniem.</p>
+
+<article class="matura"><div class="matura-naglowek"><span>Matura próbna, marzec 2026 · zadanie 22</span><span class="ile-pkt">1 pkt</span></div>
+<figure class="wycinek-ramka"><img class="wycinek" src="obrazy/MMAP-2601-zadanie-22.png" width="968" height="813" alt="Zadanie 22. Sześciokąt foremny wpisano w koło o promieniu 1. Zacieniowana jest część koła poza sześciokątem. Jej pole jest równe: A. pi minus pierwiastek z 3 przez 4, B. pi minus 3 pierwiastki z 3 przez 2, C. ułamek pi minus pierwiastek z 3 przez 4, D. ułamek pi minus 3 pierwiastki z 3 przez 2."><figcaption>Treść zadania: Centralna Komisja Egzaminacyjna, arkusz MMAP-P0-100-2601.</figcaption></figure>
+<div class="rozw"><h3>Rozwiązanie</h3>
+<p class="pomysl"><strong>Pomysł:</strong> pole zacieniowane to koło bez sześciokąta.</p>
+<ol class="kroki-m">
+<li><h4>Pole koła</h4>
+<div class="rachunek">
+<span class="m"><span class="c">π · 1<sup>2</sup> = π</span></span>
+</div>
+</li>
+<li><h4>Pole sześciokąta</h4>
+<p>Bok jest równy promieniowi, czyli 1. Sześć trójkątów równobocznych:</p>
+<div class="rachunek">
+<span class="m"><span class="c">6 · <span class="ulamek"><span>1<sup>2</sup><span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>3</span></span><span>4</span></span></span> <span class="c">= <span class="ulamek"><span>3<span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>3</span></span><span>2</span></span></span></span>
+</div>
+</li>
+<li><h4>Odejmij</h4>
+<div class="rachunek">
+<span class="m"><span class="c">P = π − <span class="ulamek"><span>3<span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>3</span></span><span>2</span></span></span></span>
+</div>
+</li>
+</ol>
+<p class="odp">Odpowiedź: B</p>
+<p class="blad-typowy"><strong>Uwaga na błąd.</strong> W odpowiedzi D całe <span class="m"><span class="c">π − 3<span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>3</span></span></span> jest nad kreską ułamkową. To inna liczba, w dodatku ujemna.</p>
+</div></article>
+
+<h2>Teraz Ty</h2>
+<p>Zadanie ułożone na wzór maturalnych.</p>
+<details class="rozwin"><summary><span>Romb ma bok 10, a jedna z jego przekątnych ma długość 12. Oblicz pole rombu i jego wysokość.</span></summary>
+<div class="przyklad"><ul class="kroki">
+<li>Przekątne dzielą się na połowy pod kątem prostym, więc powstaje trójkąt o bokach 6, <span class="m"><span class="c"><span class="ulamek"><span>f</span><span>2</span></span></span></span> i 10.</li>
+<li><span class="m"><span class="c"><span class="ulamek"><span>f</span><span>2</span></span></span> <span class="c">= <span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>100 − 36</span></span> <span class="c">= 8</span></span>, czyli <span class="m"><span class="c">f = 16</span></span></li>
+<li><span class="m"><span class="c">P</span> <span class="c">= <span class="ulamek"><span>1</span><span>2</span></span> · 12 · 16</span> <span class="c">= 96</span></span></li>
+<li>Romb to też równoległobok: <span class="m"><span class="c">10 · h = 96</span></span></li>
+<li class="wynik-przykladu"><span class="m"><span class="c">P = 96</span></span>, <span class="m"><span class="c">h = 9,6</span></span></li>
+</ul></div>
+</details>
+
+<h2>Najczęstsze błędy</h2>
+<div class="uwaga"><ul class="bledy">
+<li><strong>Całe przekątne w Pitagorasie.</strong> W rombie do trójkąta prostokątnego bierze się <strong>połowy</strong> przekątnych.</li>
+<li><strong>Ramię zamiast wysokości.</strong> W trapezie i równoległoboku pole liczy się z wysokością prostopadłą do podstawy.</li>
+<li><strong>Zgubione <span class="m"><span class="c"><span class="ulamek"><span>1</span><span>2</span></span></span></span>.</strong> Jest we wzorze na romb z przekątnych i na trapez.</li>
+<li><strong>Romb jako kwadrat.</strong> Równe boki to za mało: kwadrat musi mieć jeszcze kąty proste.</li>
+</ul></div>
+
+<h2>Poćwicz sam</h2>
+<p>Dziewięć krótkich zadań po 1 punkcie i jedno zadanie na dowodzenie. Każde zadanie można sprawdzić tylko raz — najpierw policz na kartce.</p>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 1 <span class="punkty">(1 pkt)</span></h3>
+<p>Podaj miarę kąta wewnętrznego ośmiokąta foremnego w stopniach.</p>
+<p class="wiersz-pol">Miara: <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="135" aria-label="Miara kąta"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c"><span class="ulamek"><span>6 · 180°</span><span>8</span></span></span> <span class="c">= 135°</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 2 <span class="punkty">(1 pkt)</span></h3>
+<p>Przekątne rombu mają długości 10 i 24. Podaj długość boku.</p>
+<p class="wiersz-pol">Bok: <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="13" aria-label="Bok rombu"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Połowy przekątnych: 5 i 12. Bok: <span class="m"><span class="c"><span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>25 + 144</span></span> <span class="c">= 13</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 3 <span class="punkty">(1 pkt)</span></h3>
+<p>Przekątna kwadratu ma długość 6. Jego pole jest równe</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li>36</li>
+<li data-poprawna>18</li>
+<li>12</li>
+<li><span class="m"><span class="c">36<span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>2</span></span></span></li>
+</ol>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Kwadrat jest rombem: <span class="m"><span class="c"><span class="ulamek"><span>1</span><span>2</span></span> · 6 · 6</span> <span class="c">= 18</span></span>. Odpowiedź B.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 4 <span class="punkty">(1 pkt)</span></h3>
+<p>Ile przekątnych ma siedmiokąt?</p>
+<p class="wiersz-pol">Liczba przekątnych: <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="14" aria-label="Liczba przekątnych"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c"><span class="ulamek"><span>7 · 4</span><span>2</span></span> = 14</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 5 <span class="punkty">(1 pkt)</span></h3>
+<p>Trapez równoramienny ma podstawy 20 i 8 oraz ramię 10. Oblicz jego pole.</p>
+<p class="wiersz-pol">Pole: <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="112" aria-label="Pole trapezu"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Przyprostokątna na dole: <span class="m"><span class="c"><span class="ulamek"><span>20 − 8</span><span>2</span></span> = 6</span></span>, więc <span class="m"><span class="c">h = 8</span></span>. Pole: <span class="m"><span class="c">14 · 8 = 112</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 6 <span class="punkty">(1 pkt)</span></h3>
+<p>Sześciokąt foremny ma obwód 24. Jego pole jest równe</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li><span class="m"><span class="c">16<span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>3</span></span></span></li>
+<li><span class="m"><span class="c">96<span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>3</span></span></span></li>
+<li data-poprawna><span class="m"><span class="c">24<span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>3</span></span></span></li>
+<li><span class="m"><span class="c">144</span></span></li>
+</ol>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Bok: 4. Pole: <span class="m"><span class="c"><span class="ulamek"><span>3 · 16<span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>3</span></span><span>2</span></span></span> <span class="c">= 24<span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>3</span></span></span>. Odpowiedź C.</p></div>
+</section>
+
+<section class="zadanie" data-typ="pf"><h3>Zadanie 7 <span class="punkty">(1 pkt)</span></h3>
+<p>Oceń prawdziwość zdań. Punkt jest za obie poprawne odpowiedzi.</p>
+<ul class="zdania">
+<li data-odp="P"><span>Każdy kwadrat jest rombem.</span></li>
+<li data-odp="F"><span>Przekątne każdego prostokąta przecinają się pod kątem prostym.</span></li>
+</ul>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Pierwsze zdanie jest prawdziwe: kwadrat ma cztery równe boki. Drugie jest fałszywe: tak jest tylko w kwadracie.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 8 <span class="punkty">(1 pkt)</span></h3>
+<p>Prostokąt ma przekątną 17 i jeden bok 8. Oblicz jego pole.</p>
+<p class="wiersz-pol">Pole: <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="120" aria-label="Pole prostokąta"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Drugi bok: <span class="m"><span class="c"><span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>289 − 64</span></span> <span class="c">= 15</span></span>. Pole: <span class="m"><span class="c">8 · 15 = 120</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 9 <span class="punkty">(1 pkt)</span></h3>
+<p>Suma kątów wewnętrznych pewnego wielokąta wypukłego to 1080°. Ten wielokąt ma</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li>6 boków</li>
+<li>7 boków</li>
+<li data-poprawna>8 boków</li>
+<li>10 boków</li>
+</ol>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">(n − 2) · 180</span> <span class="c">= 1080</span></span>, więc <span class="m"><span class="c">n − 2 = 6</span></span> i <span class="m"><span class="c">n = 8</span></span>. Odpowiedź C.</p></div>
+</section>
+
+<section class="zadanie" data-typ="otwarte"><h3>Zadanie 10 <span class="punkty">(na dowodzenie, bez punktów)</span></h3>
+<p>W trapezie <span class="m"><span class="c">ABCD</span></span> o podstawach <span class="m"><span class="c">AB</span></span> i <span class="m"><span class="c">CD</span></span> przekątne przecinają się w punkcie <span class="m"><span class="c">S</span></span>. Wykaż, że trójkąty <span class="m"><span class="c">ASD</span></span> i <span class="m"><span class="c">BSC</span></span> mają równe pola.</p>
+<svg class="rysunek" style="max-width: 317px" viewBox="0 0 302 163" role="img" aria-label="Trapez ABCD z przekątnymi przecinającymi się w punkcie S"><polygon points="26.0,137.1 276.0,137.1 220.4,26.0 81.6,26.0" fill="#ccfbf1" stroke="#0f766e" stroke-width="2.2" stroke-linejoin="round"/><g stroke="#0f766e" stroke-width="2.2" stroke-linecap="round"><line x1="26.0" y1="137.1" x2="220.4" y2="26.0"/><line x1="276.0" y1="137.1" x2="81.6" y2="26.0"/></g><g font-family="Cambria Math, Cambria, Times New Roman, serif" font-size="16" text-anchor="middle" stroke="#ffffff" stroke-width="3" paint-order="stroke"><text x="13.3" y="148.1" fill="#134e4a" font-style="italic">A</text><text x="288.7" y="148.1" fill="#134e4a" font-style="italic">B</text><text x="231.6" y="22.6" fill="#134e4a" font-style="italic">C</text><text x="70.4" y="22.6" fill="#134e4a" font-style="italic">D</text><text x="151.0" y="56.7" fill="#134e4a" font-style="italic">S</text></g></svg>
+<div class="podpowiedz"><span class="etykieta">Podpowiedź</span><p>Porównaj najpierw pola trójkątów <span class="m"><span class="c">ABD</span></span> i <span class="m"><span class="c">ABC</span></span>.</p></div>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Trójkąty <span class="m"><span class="c">ABD</span></span> i <span class="m"><span class="c">ABC</span></span> mają wspólną podstawę <span class="m"><span class="c">AB</span></span> i taką samą wysokość, bo <span class="m"><span class="c">D</span></span> i <span class="m"><span class="c">C</span></span> leżą na prostej równoległej do <span class="m"><span class="c">AB</span></span>. Mają więc równe pola.</p><p>Trójkąt <span class="m"><span class="c">ABD</span></span> składa się z trójkątów <span class="m"><span class="c">ABS</span></span> i <span class="m"><span class="c">ASD</span></span>, a trójkąt <span class="m"><span class="c">ABC</span></span> z trójkątów <span class="m"><span class="c">ABS</span></span> i <span class="m"><span class="c">BSC</span></span>.</p><p>Od równych pól odejmujemy to samo pole trójkąta <span class="m"><span class="c">ABS</span></span>. Zostają równe pola trójkątów <span class="m"><span class="c">ASD</span></span> i <span class="m"><span class="c">BSC</span></span>, co należało wykazać.</p></div>
+</section>
+
+<section class="podsumowanie" aria-label="Wynik">
+  <h2 style="margin-top: 0">Twój wynik</h2>
+  <p id="wynik" role="status" aria-live="polite">Włącz obsługę JavaScript w przeglądarce, aby sprawdzać odpowiedzi.</p>
+  <button type="button" class="przycisk drugi" id="od-nowa">Zacznij od nowa</button>
+</section>
+
+<p><a href="../index.html">Wróć do spisu lekcji</a></p>
+</main>
+
+<footer class="stopka-strony">
+  Zakres: podstawa programowa, dział VIII „Planimetria”, punkty 3 i 4.
+  Treści zadań maturalnych pochodzą z arkuszy Centralnej Komisji Egzaminacyjnej (egzaminy.gov.pl);
+  rozwiązania i komentarze są własne.
+</footer>
+
+<script src="../zadania.js"></script>
+</body>
+</html>

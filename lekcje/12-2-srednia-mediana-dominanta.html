@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>12.2 Średnia, mediana i dominanta — matura podstawowa z matematyki</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<!-- Plik zbudowany z narzedzia/tresci/12-2.txt - poprawki rób tam. -->
+
+<header class="pasek">
+  <div class="pasek-srodek">
+    <a class="marka" href="../index.html">Matura z matematyki — poziom podstawowy</a>
+    <span class="sciezka">Moduł 12. Rachunek prawdopodobieństwa i statystyka</span>
+  </div>
+</header>
+
+<main>
+<p class="nadtytul">Lekcja 12.2</p>
+<h1>Średnia, mediana i dominanta</h1>
+<p class="wstep">To jedne z najpewniejszych punktów na maturze. W czterech ostatnich arkuszach było ich od 2 do 3 w każdym. Trzeba tylko dokładnie liczyć i nie pomylić nazw.</p>
+
+<h2>Cztery pojęcia</h2>
+<ul class="wzory">
+<li>średnia arytmetyczna<small>suma wszystkich liczb podzielona przez ich liczbę</small></li>
+<li>średnia ważona<small>każdą liczbę mnożysz przez jej wagę, a na dole jest suma wag</small></li>
+<li>mediana<small>liczba w środku, gdy ustawisz wszystkie <strong>od najmniejszej do największej</strong></small></li>
+<li>dominanta<small>liczba, która występuje najczęściej</small></li>
+</ul>
+
+<h2>Jak znaleźć medianę</h2>
+<ul class="wzory">
+<li>nieparzysta liczba danych<small>mediana to środkowa liczba. Dla 7 liczb jest to czwarta</small></li>
+<li>parzysta liczba danych<small>mediana to średnia dwóch środkowych. Dla 8 liczb są to czwarta i piąta</small></li>
+</ul>
+<p>Weźmy liczby 5, 1, 4, 2, 9, 4. Najpierw porządek:</p>
+<div class="przyklad"><ul class="kroki">
+<li><span class="m"><span class="c">1, 2, <span class="w">4, 4</span>, 5, 9</span></span></li>
+<li class="wynik-przykladu">mediana: <span class="m"><span class="c"><span class="ulamek"><span>4 + 4</span><span>2</span></span> = 4</span></span></li>
+</ul></div>
+<p>Średnia tych liczb to <span class="m"><span class="c"><span class="ulamek"><span>25</span><span>6</span></span> ≈ 4,17</span></span>, a dominanta to 4.</p>
+
+<h2>Dane w tabeli</h2>
+<p>W zadaniach często jest napisane, ile osób dostało daną ocenę. Każdą ocenę liczysz wtedy tyle razy, ile razy wystąpiła.</p>
+<table class="tabela"><tr><th scope="row">ocena</th><td>2</td><td>3</td><td>4</td><td>5</td></tr><tr><th scope="row">liczba osób</th><td>3</td><td>5</td><td>8</td><td>4</td></tr></table>
+<div class="przyklad"><ul class="kroki">
+<li>Liczba osób: <span class="m"><span class="c">3 + 5 + 8 + 4</span> <span class="c">= 20</span></span></li>
+<li>Suma ocen: <span class="m">2 · 3 + 3 · 5 + 4 · 8 + 5 · 4 <span class="c">= 73</span></span></li>
+<li class="wynik-przykladu">Średnia: <span class="m"><span class="c"><span class="ulamek"><span>73</span><span>20</span></span> = 3,65</span></span></li>
+</ul></div>
+<p>Mediana to średnia 10. i 11. oceny. Pierwsze 8 ocen to dwójki i trójki, a dalej są czwórki. Obie środkowe to 4, więc mediana wynosi 4. Dominanta to też 4, bo ma największą liczbę osób.</p>
+<details class="rozwin"><summary><span>Średnia ważona krok po kroku</span></summary>
+<p>Sprawdzian ma wagę 3, a kartkówka wagę 1. Oceny: sprawdzian 4, kartkówki 5 i 2.</p>
+<div class="przyklad"><ul class="kroki">
+<li>Góra: <span class="m"><span class="c">4 · 3 + 5 · 1 + 2 · 1</span> <span class="c">= 19</span></span></li>
+<li>Dół: <span class="m"><span class="c">3 + 1 + 1</span> <span class="c">= 5</span></span></li>
+<li class="wynik-przykladu"><span class="m"><span class="c"><span class="ulamek"><span>19</span><span>5</span></span> = 3,8</span></span></li>
+</ul></div>
+<p>Na dole jest suma wag, a nie liczba ocen.</p>
+</details>
+<details class="rozwin"><summary><span>Trik: suma zamiast średniej</span></summary>
+<p>Gdy w zadaniu jest podana średnia, od razu zamień ją na sumę: średnia razy liczba danych.</p>
+<p>Średnia czterech liczb to 7. Trzy z nich to 5, 6 i 9. Jaka jest czwarta?</p>
+<div class="przyklad"><ul class="kroki">
+<li>Suma: <span class="m"><span class="c">4 · 7 = 28</span></span></li>
+<li class="wynik-przykladu">Czwarta liczba: <span class="m"><span class="c">28 − 5 − 6 − 9</span> <span class="c">= 8</span></span></li>
+</ul></div>
+</details>
+
+<h2>Zadania z matury — krok po kroku</h2>
+<p>Najpierw spróbuj rozwiązać zadanie samodzielnie, a potem porównaj z rozwiązaniem.</p>
+
+<article class="matura"><div class="matura-naglowek"><span>Matura, maj 2025 · zadanie 29</span><span class="ile-pkt">1 pkt</span></div>
+<figure class="wycinek-ramka"><img class="wycinek" src="obrazy/MMAP-2505-zadanie-29.png" width="968" height="290" alt="Zadanie 29. Średnia arytmetyczna siedmiu liczb: 1, 2, 3, 4, 5, x, y jest równa 3. Zadanie o sumie x + y."><figcaption>Treść zadania: Centralna Komisja Egzaminacyjna, arkusz MMAP-P0-100-A-2505.</figcaption></figure>
+<div class="rozw"><h3>Rozwiązanie</h3>
+<p class="pomysl"><strong>Pomysł:</strong> zamień średnią na sumę.</p>
+<ol class="kroki-m">
+<li><h4>Policz sumę wszystkich siedmiu liczb</h4>
+<div class="rachunek">
+<span class="m"><span class="c">7 · 3 = 21</span></span>
+</div>
+</li>
+<li><h4>Odejmij znane liczby</h4>
+<div class="rachunek">
+<span class="m"><span class="c">1 + 2 + 3 + 4 + 5</span> <span class="c">= 15</span></span>
+<span class="m"><span class="c">x + y</span> <span class="c">= 21 − 15</span> <span class="c">= 6</span></span>
+</div>
+</li>
+</ol>
+<p class="odp">Odpowiedź: C</p>
+</div></article>
+
+<article class="matura"><div class="matura-naglowek"><span>Matura, maj 2026 · zadanie 32</span><span class="ile-pkt">1 pkt</span></div>
+<figure class="wycinek-ramka"><img class="wycinek" src="obrazy/MMAP-2605-zadanie-32.png" width="968" height="328" alt="Zadanie 32. Zadanie o średniej arytmetycznej siedmiu liczb, gdy średnia trzech z nich jest równa 2, a średnia czterech pozostałych 5,5."><figcaption>Treść zadania: Centralna Komisja Egzaminacyjna, arkusz MMAP-P0-100-A-2605.</figcaption></figure>
+<div class="rozw"><h3>Rozwiązanie</h3>
+<p class="pomysl"><strong>Pomysł:</strong> dwóch średnich nie wolno po prostu uśrednić. Policz sumy.</p>
+<ol class="kroki-m">
+<li><h4>Zamień średnie na sumy</h4>
+<div class="rachunek">
+<span class="m"><span class="c">3 · 2 = 6</span></span>
+<span class="m"><span class="c">4 · 5,5 = 22</span></span>
+</div>
+</li>
+<li><h4>Podziel całą sumę przez liczbę danych</h4>
+<div class="rachunek">
+<span class="m"><span class="c"><span class="ulamek"><span>6 + 22</span><span>7</span></span></span> <span class="c">= <span class="ulamek"><span>28</span><span>7</span></span></span> <span class="c">= 4</span></span>
+</div>
+</li>
+</ol>
+<p class="odp">Odpowiedź: C</p>
+</div></article>
+
+<article class="matura"><div class="matura-naglowek"><span>Matura próbna, marzec 2026 · zadanie 30</span><span class="ile-pkt">1 pkt</span></div>
+<figure class="wycinek-ramka"><img class="wycinek" src="obrazy/MMAP-2601-zadanie-30.png" width="968" height="574" alt="Zadanie 30. Średnia ważona ocen. Kartkówki mają wagę 2 i oceny 4, 4, 3. Projekty mają wagę 3 i oceny 2, 5. Aktywność ma wagę 4 i oceny 5, 4."><figcaption>Treść zadania: Centralna Komisja Egzaminacyjna, arkusz MMAP-P0-100-2601.</figcaption></figure>
+<div class="rozw"><h3>Rozwiązanie</h3>
+<p class="pomysl"><strong>Pomysł:</strong> waga należy do każdej oceny osobno.</p>
+<ol class="kroki-m">
+<li><h4>Policz górę ułamka</h4>
+<div class="rachunek">
+<span class="m"><span class="c">2 · (4 + 4 + 3)</span> <span class="c">= 22</span></span>
+<span class="m"><span class="c">3 · (2 + 5)</span> <span class="c">= 21</span></span>
+<span class="m"><span class="c">4 · (5 + 4)</span> <span class="c">= 36</span></span>
+<span class="m"><span class="c">22 + 21 + 36</span> <span class="c">= 79</span></span>
+</div>
+</li>
+<li><h4>Policz sumę wag</h4>
+<p>Są 3 kartkówki, 2 projekty i 2 oceny za aktywność.</p>
+<div class="rachunek">
+<span class="m"><span class="c">3 · 2 + 2 · 3 + 2 · 4</span> <span class="c">= 20</span></span>
+</div>
+</li>
+<li><h4>Podziel</h4>
+<div class="rachunek">
+<span class="m"><span class="c"><span class="ulamek"><span>79</span><span>20</span></span> = 3,95</span></span>
+</div>
+</li>
+</ol>
+<p class="odp">Odpowiedź: C</p>
+</div></article>
+
+<article class="matura"><div class="matura-naglowek"><span>Matura próbna, marzec 2026 · zadanie 31</span><span class="ile-pkt">1 pkt</span></div>
+<figure class="wycinek-ramka"><img class="wycinek" src="obrazy/MMAP-2601-zadanie-31.png" width="968" height="795" alt="Zadanie 31. Diagram kołowy liczby goli w 50 meczach: 0 goli w 8% meczów, 1 gol w 42%, 2 gole w 32%, 3 gole w 12%, 4 gole w 6%. Zadanie o medianie liczby goli."><figcaption>Treść zadania: Centralna Komisja Egzaminacyjna, arkusz MMAP-P0-100-2601.</figcaption></figure>
+<div class="rozw"><h3>Rozwiązanie</h3>
+<p class="pomysl"><strong>Pomysł:</strong> dodawaj procenty, zaczynając od najmniejszej liczby goli, aż dojdziesz do połowy.</p>
+<ol class="kroki-m">
+<li><h4>Dodaj mecze z 0 goli i z 1 golem</h4>
+<div class="rachunek">
+<div class="wiersz"><span class="m"><span class="c">8 + 42 = 50</span></span>%</div>
+</div>
+<p>To dokładnie połowa, czyli 25 meczów.</p>
+</li>
+<li><h4>Znajdź dwa środkowe mecze</h4>
+<p>Dla 50 meczów środkowe są 25. i 26. Mecz 25. ma jeszcze 1 gol, a 26. ma już 2 gole.</p>
+<div class="rachunek">
+<span class="m"><span class="c"><span class="ulamek"><span>1 + 2</span><span>2</span></span> = 1,5</span></span>
+</div>
+</li>
+</ol>
+<p class="odp">Odpowiedź: B</p>
+</div></article>
+
+<article class="matura"><div class="matura-naglowek"><span>Matura, maj 2026 · zadanie 31</span><span class="ile-pkt">1 pkt</span></div>
+<figure class="wycinek-ramka"><img class="wycinek" src="obrazy/MMAP-2605-zadanie-31.png" width="968" height="1008" alt="Zadanie 31. Dwa diagramy ocen w klasach IV A i IV B, po 20 osób. IV A: jedynka 1, dwójki 6, trójki 3, czwórki 3, piątki 6, szóstka 1. IV B: jedynka 1, dwójki 3, trójki 6, czwórki 6, piątki 3, szóstka 1. Oceń prawdziwość zdań: średnie w obu klasach są równe; mediany w obu klasach są równe."><figcaption>Treść zadania: Centralna Komisja Egzaminacyjna, arkusz MMAP-P0-100-A-2605.</figcaption></figure>
+<div class="rozw"><h3>Rozwiązanie</h3>
+<p class="pomysl"><strong>Pomysł:</strong> oba diagramy są symetryczne, a ich środek leży między 3 a 4.</p>
+<ol class="kroki-m">
+<li><h4>Porównaj średnie</h4>
+<p>Przy symetrycznym diagramie średnia leży na osi symetrii.</p>
+<div class="rachunek">
+<div class="wiersz">Obie średnie: <span class="m"><span class="c">3,5</span></span></div>
+</div>
+</li>
+<li><h4>Porównaj mediany</h4>
+<p>W każdej klasie jest 20 osób, więc patrzymy na 10. i 11. ocenę. Pierwszych 10 ocen to jedynki, dwójki i trójki.</p>
+<div class="rachunek">
+<div class="wiersz">Obie mediany: <span class="m"><span class="c"><span class="ulamek"><span>3 + 4</span><span>2</span></span> = 3,5</span></span></div>
+</div>
+</li>
+</ol>
+<p class="odp">Odpowiedź: PP</p>
+</div></article>
+
+<h2>Teraz Ty</h2>
+<p>Dwa zadania po 2 punkty. Pierwsze jest z diagramem, drugie z niewiadomą.</p>
+
+<article class="matura"><div class="matura-naglowek"><span>Matura, maj 2025 · zadanie 30</span><span class="ile-pkt">2 pkt</span></div>
+<figure class="wycinek-ramka"><img class="wycinek" src="obrazy/MMAP-2505-zadanie-30.png" width="968" height="972" alt="Zadanie 30. Diagram ocen 24 osób: jedynka 1, dwójki 3, trójki 4, czwórki 4, piątki 5, szóstki 7. Uzupełnij zdania: mediana ocen jest równa, dominanta ocen jest równa."><figcaption>Treść zadania: Centralna Komisja Egzaminacyjna, arkusz MMAP-P0-100-A-2505.</figcaption></figure>
+<div class="rozw"><h3>Rozwiązanie</h3>
+<details class="rozwin"><summary>Pokaż rozwiązanie</summary>
+<ol class="kroki-m">
+<li><h4>Znajdź miejsce mediany</h4>
+<p>Jest 24 osób, więc środkowe oceny to 12. i 13.</p>
+</li>
+<li><h4>Dodawaj słupki od lewej</h4>
+<div class="rachunek">
+<span class="m"><span class="c">1 + 3 + 4 + 4</span> <span class="c">= 12</span></span>
+</div>
+<p>Dwunasta ocena to 4, a trzynasta to już 5.</p>
+<div class="rachunek">
+<span class="m"><span class="c"><span class="ulamek"><span>4 + 5</span><span>2</span></span> = 4,5</span></span>
+</div>
+</li>
+<li><h4>Znajdź dominantę</h4>
+<p>Najwyższy słupek jest nad szóstką.</p>
+<div class="rachunek">
+<div class="wiersz">dominanta: 6</div>
+</div>
+</li>
+</ol>
+<p class="odp">Odpowiedź: mediana 4,5; dominanta 6</p>
+</details>
+</div></article>
+
+<article class="matura"><div class="matura-naglowek"><span>Matura próbna, grudzień 2026 · zadanie 33</span><span class="ile-pkt">2 pkt</span></div>
+<figure class="wycinek-ramka"><img class="wycinek" src="obrazy/MMAP-2612-zadanie-33.png" width="968" height="220" alt="Zadanie 33. Sześć liczb −11, 0, x, 2x + 1, 3x, 100 jest ustawionych od najmniejszej do największej. Mediana tych liczb jest równa 5. Oblicz średnią arytmetyczną tych liczb. Zapisz obliczenia."><figcaption>Treść zadania: Centralna Komisja Egzaminacyjna, arkusz MMAP-P0-100-2612.</figcaption></figure>
+<div class="rozw"><h3>Rozwiązanie</h3>
+<details class="rozwin"><summary>Pokaż rozwiązanie</summary>
+<ol class="kroki-m">
+<li><h4>Zapisz medianę</h4>
+<p>Liczb jest sześć, więc mediana to średnia trzeciej i czwartej.</p>
+<div class="rachunek">
+<span class="m"><span class="c"><span class="ulamek"><span>x + 2x + 1</span><span>2</span></span></span> <span class="c">= 5</span></span>
+</div>
+</li>
+<li><h4>Rozwiąż równanie</h4>
+<div class="rachunek">
+<span class="m"><span class="c">3x + 1 = 10</span></span>
+<span class="m"><span class="c">x = 3</span></span>
+</div>
+</li>
+<li><h4>Zapisz wszystkie liczby</h4>
+<div class="rachunek">
+<span class="m"><span class="c">−11, 0, 3, 7, 9, 100</span></span>
+</div>
+<p>Kolejność się zgadza.</p>
+</li>
+<li><h4>Policz średnią</h4>
+<div class="rachunek">
+<span class="m"><span class="c"><span class="ulamek"><span>−11 + 0 + 3 + 7 + 9 + 100</span><span>6</span></span></span> <span class="c">= <span class="ulamek"><span>108</span><span>6</span></span></span> <span class="c">= 18</span></span>
+</div>
+</li>
+</ol>
+<p class="odp">Odpowiedź: 18</p>
+</details>
+</div></article>
+
+<h2>Najczęstsze błędy</h2>
+<div class="uwaga"><ul class="bledy">
+<li><strong>Mediana bez porządkowania.</strong> Najpierw ustaw liczby od najmniejszej, dopiero potem szukaj środka.</li>
+<li><strong>Dominanta to nie liczba osób.</strong> Jeśli szóstkę dostało najwięcej, bo 7 osób, dominantą jest 6, a nie 7.</li>
+<li><strong>Średnia średnich.</strong> Gdy grupy mają różną wielkość, trzeba wrócić do sum.</li>
+<li><strong>Dzielenie przez liczbę słupków.</strong> W tabeli dzielisz przez liczbę osób, a nie przez liczbę różnych ocen.</li>
+</ul></div>
+
+<h2>Poćwicz sam</h2>
+<p>Dziewięć krótkich zadań po 1 punkcie i jedno zadanie na dowodzenie. Każde zadanie można sprawdzić tylko raz — najpierw policz na kartce.</p>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 1 <span class="punkty">(1 pkt)</span></h3>
+<p>Oblicz medianę liczb: 7, 3, 9, 1, 4.</p>
+<p class="wiersz-pol">Mediana: <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="4" aria-label="Mediana"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Po uporządkowaniu: 1, 3, 4, 7, 9. W środku jest 4.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 2 <span class="punkty">(1 pkt)</span></h3>
+<p>Oblicz medianę liczb: 8, 2, 5, 10, 6, 3.</p>
+<p class="wiersz-pol">Mediana: <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="5.5" aria-label="Mediana"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Po uporządkowaniu: 2, 3, 5, 6, 8, 10. <span class="m"><span class="c"><span class="ulamek"><span>5 + 6</span><span>2</span></span> = 5,5</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 3 <span class="punkty">(1 pkt)</span></h3>
+<p>Średnia arytmetyczna liczb 4, 9, 11 i <span class="m"><span class="c">x</span></span> jest równa 8. Oblicz <span class="m"><span class="c">x</span></span>.</p>
+<p class="wiersz-pol"><span class="m"><span class="c">x =</span></span> <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="8" aria-label="Wartość x"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Suma: <span class="m"><span class="c">4 · 8 = 32</span></span>. <span class="m"><span class="c">x</span> <span class="c">= 32 − 24</span> <span class="c">= 8</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 4 <span class="punkty">(1 pkt)</span></h3>
+<p>Kolokwium ma wagę 5, a zadanie domowe wagę 1. Z kolokwium jest ocena 3, a z trzech zadań domowych oceny 5, 5 i 3. Oblicz średnią ważoną.</p>
+<p class="wiersz-pol">Średnia: <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="3.5" aria-label="Średnia ważona"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Góra: <span class="m"><span class="c">3 · 5 + 5 + 5 + 3</span> <span class="c">= 28</span></span>. Dół: <span class="m"><span class="c">5 + 1 + 1 + 1</span> <span class="c">= 8</span></span>. <span class="m"><span class="c"><span class="ulamek"><span>28</span><span>8</span></span> = 3,5</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 5 <span class="punkty">(1 pkt)</span></h3>
+<p>Liczba goli w 10 meczach: 0, 0, 1, 1, 1, 2, 2, 3, 4, 6. Dominanta jest równa</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li>0</li>
+<li data-poprawna>1</li>
+<li>2</li>
+<li>6</li>
+</ol>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Jedynka występuje trzy razy, najczęściej. Odpowiedź B.</p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 6 <span class="punkty">(1 pkt)</span></h3>
+<p>Średnia wzrostu 10 osób to 170 cm. Dołączyła osoba o wzroście 181 cm. Średnia wzrostu 11 osób jest równa</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li data-poprawna>171 cm</li>
+<li>175,5 cm</li>
+<li>170,5 cm</li>
+<li>172 cm</li>
+</ol>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c"><span class="ulamek"><span>1700 + 181</span><span>11</span></span></span> <span class="c">= <span class="ulamek"><span>1881</span><span>11</span></span></span> <span class="c">= 171</span></span>. Odpowiedź A.</p></div>
+</section>
+
+<section class="zadanie" data-typ="pf"><h3>Zadanie 7 <span class="punkty">(1 pkt)</span></h3>
+<p>Oceń prawdziwość zdań. Punkt jest za obie poprawne odpowiedzi.</p>
+<ul class="zdania">
+<li data-odp="P"><span>Jeśli każdą z danych liczb zwiększymy o 5, to mediana też wzrośnie o 5.</span></li>
+<li data-odp="F"><span>Średnia arytmetyczna zawsze jest jedną z danych liczb.</span></li>
+</ul>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Pierwsze zdanie jest prawdziwe: kolejność się nie zmieni, a środek przesunie się o 5. Drugie jest fałszywe: średnia liczb 1 i 2 to 1,5.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 8 <span class="punkty">(1 pkt)</span></h3>
+<p>Oceny w grupie: dwójka 4 razy, trójka 6 razy, czwórka 7 razy, piątka 3 razy. Oblicz średnią ocen.</p>
+<p class="wiersz-pol">Średnia: <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="3.45" aria-label="Średnia ocen"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c"><span class="ulamek"><span>8 + 18 + 28 + 15</span><span>20</span></span></span> <span class="c">= <span class="ulamek"><span>69</span><span>20</span></span></span> <span class="c">= 3,45</span></span></p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 9 <span class="punkty">(1 pkt)</span></h3>
+<p>Mediana ocen z poprzedniego zadania (dwójka 4 razy, trójka 6 razy, czwórka 7 razy, piątka 3 razy) jest równa</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li>3</li>
+<li data-poprawna>3,5</li>
+<li>4</li>
+<li>3,45</li>
+</ol>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Ocen jest 20. Dziesiąta to 3 (<span class="m"><span class="c">4 + 6 = 10</span></span>), jedenasta to 4. Mediana: 3,5. Odpowiedź B.</p></div>
+</section>
+
+<section class="zadanie" data-typ="otwarte"><h3>Zadanie 10 <span class="punkty">(na dowodzenie, bez punktów)</span></h3>
+<p>Wykaż, że średnia arytmetyczna trzech kolejnych liczb całkowitych jest równa ich medianie.</p>
+<div class="podpowiedz"><span class="etykieta">Podpowiedź</span><p>Oznacz najmniejszą liczbę przez <span class="m"><span class="c">n</span></span>.</p></div>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Trzy kolejne liczby całkowite to <span class="m"><span class="c">n</span></span>, <span class="m"><span class="c">n + 1</span></span>, <span class="m"><span class="c">n + 2</span></span>. Są ustawione rosnąco, więc mediana to <span class="m"><span class="c">n + 1</span></span>.</p><p>Średnia: <span class="m"><span class="c"><span class="ulamek"><span>n + (n + 1) + (n + 2)</span><span>3</span></span></span> <span class="c">= <span class="ulamek"><span>3n + 3</span><span>3</span></span></span> <span class="c">= n + 1</span></span>.</p><p>Średnia i mediana są równe, co należało wykazać.</p></div>
+</section>
+
+<section class="podsumowanie" aria-label="Wynik">
+  <h2 style="margin-top: 0">Twój wynik</h2>
+  <p id="wynik" role="status" aria-live="polite">Włącz obsługę JavaScript w przeglądarce, aby sprawdzać odpowiedzi.</p>
+  <button type="button" class="przycisk drugi" id="od-nowa">Zacznij od nowa</button>
+</section>
+
+<p><a href="../index.html">Wróć do spisu lekcji</a></p>
+</main>
+
+<footer class="stopka-strony">
+  Zakres: podstawa programowa, dział XII „Rachunek prawdopodobieństwa i statystyka”, punkt 2.
+  Treści zadań maturalnych pochodzą z arkuszy Centralnej Komisji Egzaminacyjnej (egzaminy.gov.pl);
+  rozwiązania i komentarze są własne.
+</footer>
+
+<script src="../zadania.js"></script>
+</body>
+</html>

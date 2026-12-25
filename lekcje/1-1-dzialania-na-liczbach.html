@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>1.1 Działania na liczbach rzeczywistych — matura podstawowa z matematyki</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<!-- Plik zbudowany z narzedzia/tresci/1-1.txt - poprawki rób tam. -->
+
+<header class="pasek">
+  <div class="pasek-srodek">
+    <a class="marka" href="../index.html">Matura z matematyki — poziom podstawowy</a>
+    <span class="sciezka">Moduł 1. Liczby rzeczywiste</span>
+  </div>
+</header>
+
+<main>
+<p class="nadtytul">Lekcja 1.1</p>
+<h1>Działania na liczbach rzeczywistych</h1>
+<p class="wstep">Pierwsze zadanie w arkuszu to zwykle rachunki: ułamki, pierwiastki, potęgi. To łatwy punkt, o ile pilnujesz kolejności działań i nie upraszczasz na skróty.</p>
+
+<h2>Kolejność działań</h2>
+<ul class="wzory">
+<li>1. Nawiasy<small>od najbardziej wewnętrznego</small></li>
+<li>2. Potęgi i pierwiastki<small><span class="m"><span class="c">−3<sup>2</sup> = −9</span></span>, ale <span class="m"><span class="c">(−3)<sup>2</sup> = 9</span></span></small></li>
+<li>3. Mnożenie i dzielenie<small>od lewej do prawej</small></li>
+<li>4. Dodawanie i odejmowanie<small>od lewej do prawej</small></li>
+</ul>
+<p>Kreska ułamkowa i daszek pierwiastka działają jak nawias: najpierw policz to, co jest pod nimi.</p>
+
+<h2>Działania na ułamkach</h2>
+<ul class="wzory">
+<li><span class="m"><span class="c"><span class="ulamek"><span>1</span><span>2</span></span> + <span class="ulamek"><span>1</span><span>3</span></span></span> <span class="c">= <span class="ulamek"><span>3</span><span>6</span></span> + <span class="ulamek"><span>2</span><span>6</span></span></span> <span class="c">= <span class="ulamek"><span>5</span><span>6</span></span></span></span><small>dodawanie i odejmowanie: wspólny mianownik</small></li>
+<li><span class="m"><span class="c"><span class="ulamek"><span>2</span><span>3</span></span> · <span class="ulamek"><span>5</span><span>7</span></span> = <span class="ulamek"><span>10</span><span>21</span></span></span></span><small>mnożenie: góra razy góra, dół razy dół</small></li>
+<li><span class="m"><span class="c"><span class="ulamek"><span>2</span><span>3</span></span> : <span class="ulamek"><span>5</span><span>7</span></span></span> <span class="c">= <span class="ulamek"><span>2</span><span>3</span></span> · <span class="ulamek"><span>7</span><span>5</span></span></span> <span class="c">= <span class="ulamek"><span>14</span><span>15</span></span></span></span><small>dzielenie: mnożenie przez odwrotność</small></li>
+<li><span class="m"><span class="c">2<span class="ulamek"><span>1</span><span>4</span></span> = <span class="ulamek"><span>9</span><span>4</span></span></span></span>, <span class="m"><span class="c">0,2 = <span class="ulamek"><span>1</span><span>5</span></span></span></span><small>przed mnożeniem zamień liczby mieszane i dziesiętne na zwykłe ułamki</small></li>
+<li><span class="m"><span class="c">2<sup>−1</sup> = <span class="ulamek"><span>1</span><span>2</span></span></span></span><small>potęga ujemna to odwrotność (więcej w lekcji 1.2)</small></li>
+</ul>
+<details class="rozwin"><summary><span>Przykład bez matury: ułamek piętrowy</span></summary>
+<p>Oblicz <span class="m"><span class="c"><span class="ulamek"><span>1 − <span class="ulamek"><span>1</span><span>3</span></span></span><span><span class="ulamek"><span>1</span><span>2</span></span> + <span class="ulamek"><span>1</span><span>6</span></span></span></span></span></span>.</p>
+<div class="przyklad"><ul class="kroki">
+<li>Góra: <span class="m"><span class="c">1 − <span class="ulamek"><span>1</span><span>3</span></span> = <span class="ulamek"><span>2</span><span>3</span></span></span></span></li>
+<li>Dół: <span class="m"><span class="c"><span class="ulamek"><span>1</span><span>2</span></span> + <span class="ulamek"><span>1</span><span>6</span></span></span> <span class="c">= <span class="ulamek"><span>3</span><span>6</span></span> + <span class="ulamek"><span>1</span><span>6</span></span></span> <span class="c">= <span class="ulamek"><span>4</span><span>6</span></span></span> <span class="c">= <span class="ulamek"><span>2</span><span>3</span></span></span></span></li>
+<li>Dzielimy górę przez dół: <span class="m"><span class="c"><span class="ulamek"><span>2</span><span>3</span></span> : <span class="ulamek"><span>2</span><span>3</span></span></span></span></li>
+<li class="wynik-przykladu"><span class="m"><span class="c">1</span></span></li>
+</ul></div>
+</details>
+<details class="rozwin"><summary><span>Kalkulator prosty: na co uważać</span></summary>
+<p>Kalkulator prosty wykonuje działania po kolei, tak jak je wpisujesz. Po wpisaniu <span class="m"><span class="c">2 + 3 · 4</span></span> wiele takich kalkulatorów pokaże 20, a poprawny wynik to 14. Dlatego najpierw policz iloczyn, a potem dodaj.</p>
+<p>Ułamek zamieniony na postać dziesiętną bywa zaokrąglony: <span class="m"><span class="c"><span class="ulamek"><span>1</span><span>3</span></span></span></span> to nie jest dokładnie 0,33. Do wyniku na egzaminie zostaw zwykły ułamek, a kalkulatora użyj do sprawdzenia.</p>
+</details>
+
+<h2>Zadanie z matury — krok po kroku</h2>
+<p>Najpierw spróbuj rozwiązać zadanie samodzielnie, a potem porównaj z rozwiązaniem.</p>
+
+<article class="matura"><div class="matura-naglowek"><span>Matura próbna, grudzień 2026 · zadanie 1</span><span class="ile-pkt">1 pkt</span></div>
+<figure class="wycinek-ramka"><img class="wycinek" src="obrazy/MMAP-2612-zadanie-1.png" width="968" height="281" alt="Zadanie 1. Liczba: pierwiastek z sumy jedna dziewiąta plus jedna szesnasta jest równa: A. jedna piąta, B. jedna siódma, C. pięć dwunastych, D. siedem dwunastych."><figcaption>Treść zadania: Centralna Komisja Egzaminacyjna, arkusz MMAP-P0-100-2612.</figcaption></figure>
+<div class="rozw"><h3>Rozwiązanie</h3>
+<p class="pomysl"><strong>Pomysł:</strong> pod pierwiastkiem jest suma, więc najpierw ją liczymy, a dopiero potem pierwiastkujemy.</p>
+<ol class="kroki-m">
+<li><h4>Wspólny mianownik</h4>
+<p>Najmniejsza wspólna wielokrotność 9 i 16 to 144.</p>
+<div class="rachunek">
+<span class="m"><span class="c"><span class="ulamek"><span>1</span><span>9</span></span> + <span class="ulamek"><span>1</span><span>16</span></span></span> <span class="c">= <span class="ulamek"><span>16</span><span>144</span></span> + <span class="ulamek"><span>9</span><span>144</span></span></span> <span class="c">= <span class="ulamek"><span>25</span><span>144</span></span></span></span>
+</div>
+</li>
+<li><h4>Pierwiastek z ułamka</h4>
+<p>Pierwiastkujemy osobno górę i dół.</p>
+<div class="rachunek">
+<span class="m"><span class="c"><span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span><span class="ulamek"><span>25</span><span>144</span></span></span> = <span class="ulamek"><span>5</span><span>12</span></span></span></span>
+</div>
+</li>
+</ol>
+<p class="odp">Odpowiedź: C</p>
+<p class="blad-typowy"><strong>Uwaga na błąd.</strong> Pierwiastka z sumy <strong>nie</strong> wolno rozdzielić na sumę pierwiastków. Kto tak zrobi, dostanie <span class="m"><span class="c"><span class="ulamek"><span>1</span><span>3</span></span> + <span class="ulamek"><span>1</span><span>4</span></span> = <span class="ulamek"><span>7</span><span>12</span></span></span></span>, czyli odpowiedź D. Ta odpowiedź jest tam właśnie po to.</p>
+<p class="inaczej"><strong>Sprawdzenie kalkulatorem.</strong> <span class="m"><span class="c">1 : 9 + 1 : 16</span></span> to około <span class="m"><span class="c">0,1736</span></span>, a pierwiastek z tego to około <span class="m"><span class="c">0,4167</span></span>. Tyle samo daje <span class="m"><span class="c">5 : 12</span></span>.</p>
+</div></article>
+
+<h2>Teraz Ty</h2>
+<p>Tu pod pierwiastkiem jest iloczyn, więc wolno zrobić więcej.</p>
+
+<article class="matura"><div class="matura-naglowek"><span>Matura, maj 2026 · zadanie 1</span><span class="ile-pkt">1 pkt</span></div>
+<figure class="wycinek-ramka"><img class="wycinek" src="obrazy/MMAP-2605-zadanie-1.png" width="968" height="262" alt="Zadanie 1. Liczba: pierwiastek z dwudziestu pięciu ósmych razy pierwiastek z 2 plus 2 do potęgi minus pierwszej jest równa: A. 1, B. 2, C. 3, D. 4."><figcaption>Treść zadania: Centralna Komisja Egzaminacyjna, arkusz MMAP-P0-100-A-2605.</figcaption></figure>
+<div class="rozw"><h3>Rozwiązanie</h3>
+<details class="rozwin"><summary>Pokaż rozwiązanie</summary>
+<ol class="kroki-m">
+<li><h4>Połącz pierwiastki</h4>
+<p>Iloczyn pierwiastków to pierwiastek z iloczynu.</p>
+<div class="rachunek">
+<span class="m"><span class="c"><span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span><span class="ulamek"><span>25</span><span>8</span></span></span> · <span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>2</span></span> <span class="c">= <span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span><span class="ulamek"><span>25</span><span>8</span></span> · 2</span></span> <span class="c">= <span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span><span class="ulamek"><span>25</span><span>4</span></span></span></span> <span class="c">= <span class="ulamek"><span>5</span><span>2</span></span></span></span>
+</div>
+</li>
+<li><h4>Policz potęgę</h4>
+<div class="rachunek">
+<span class="m"><span class="c">2<sup>−1</sup> = <span class="ulamek"><span>1</span><span>2</span></span></span></span>
+</div>
+</li>
+<li><h4>Dodaj</h4>
+<div class="rachunek">
+<span class="m"><span class="c"><span class="ulamek"><span>5</span><span>2</span></span> + <span class="ulamek"><span>1</span><span>2</span></span></span> <span class="c">= <span class="ulamek"><span>6</span><span>2</span></span></span> <span class="c">= 3</span></span>
+</div>
+</li>
+</ol>
+<p class="odp">Odpowiedź: C</p>
+</details>
+</div></article>
+
+<h2>Najczęstsze błędy</h2>
+<div class="uwaga"><ul class="bledy">
+<li><strong>Pierwiastek z sumy.</strong> <span class="m"><span class="c"><span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>9 + 16</span></span> <span class="c">= <span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>25</span></span> <span class="c">= 5</span></span>, a nie <span class="m zle-zapis"><span class="c">3 + 4 = 7</span></span>.</li>
+<li><strong>Minus przy potędze.</strong> <span class="m"><span class="c">−3<sup>2</sup> = −9</span></span>, bo potęga dotyczy tylko trójki. Kwadrat liczby ujemnej zapisuje się z nawiasem: <span class="m"><span class="c">(−3)<sup>2</sup> = 9</span></span>.</li>
+<li><strong>Dodawanie ułamków „góra z górą”.</strong> <span class="m"><span class="c"><span class="ulamek"><span>1</span><span>2</span></span> + <span class="ulamek"><span>1</span><span>3</span></span></span></span> to nie <span class="m zle-zapis"><span class="c"><span class="ulamek"><span>2</span><span>5</span></span></span></span>. Wynik byłby mniejszy od jednej z dodawanych liczb.</li>
+<li><strong>Minus przed nawiasem.</strong> <span class="m"><span class="c">5 − (2 − 7)</span> <span class="c">= 5 − 2 + 7</span> <span class="c">= 10</span></span>.</li>
+</ul></div>
+
+<h2>Poćwicz sam</h2>
+<p>Dziewięć krótkich zadań po 1 punkcie i jedno dłuższe na koniec. Każde zadanie można sprawdzić tylko raz — najpierw policz na kartce.</p>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 1 <span class="punkty">(1 pkt)</span></h3>
+<p>Oblicz <span class="m"><span class="c">2 + 3 · 4 − 10 : 2</span></span>.</p>
+<p class="wiersz-pol">Wynik: <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="9" aria-label="Wynik"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Najpierw mnożenie i dzielenie: <span class="m"><span class="c">2 + 12 − 5</span> <span class="c">= 9</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 2 <span class="punkty">(1 pkt)</span></h3>
+<p>Oblicz <span class="m"><span class="c">−3<sup>2</sup> + (−3)<sup>2</sup></span></span>.</p>
+<p class="wiersz-pol">Wynik: <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="0" aria-label="Wynik"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">−3<sup>2</sup> = −9</span></span>, a <span class="m"><span class="c">(−3)<sup>2</sup> = 9</span></span>. Suma jest równa 0.</p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 3 <span class="punkty">(1 pkt)</span></h3>
+<p>Suma <span class="m"><span class="c"><span class="ulamek"><span>3</span><span>4</span></span> + <span class="ulamek"><span>1</span><span>6</span></span></span></span> jest równa</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li><span class="m"><span class="c"><span class="ulamek"><span>4</span><span>10</span></span></span></span></li>
+<li><span class="m"><span class="c"><span class="ulamek"><span>3</span><span>24</span></span></span></span></li>
+<li data-poprawna><span class="m"><span class="c"><span class="ulamek"><span>11</span><span>12</span></span></span></span></li>
+<li><span class="m"><span class="c"><span class="ulamek"><span>5</span><span>6</span></span></span></span></li>
+</ol>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c"><span class="ulamek"><span>9</span><span>12</span></span> + <span class="ulamek"><span>2</span><span>12</span></span> = <span class="ulamek"><span>11</span><span>12</span></span></span></span>. Odpowiedź C.</p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 4 <span class="punkty">(1 pkt)</span></h3>
+<p>Iloraz <span class="m"><span class="c">1<span class="ulamek"><span>1</span><span>2</span></span> : <span class="ulamek"><span>3</span><span>4</span></span></span></span> jest równy</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li><span class="m"><span class="c"><span class="ulamek"><span>9</span><span>8</span></span></span></span></li>
+<li data-poprawna>2</li>
+<li><span class="m"><span class="c"><span class="ulamek"><span>1</span><span>2</span></span></span></span></li>
+<li>1</li>
+</ol>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c"><span class="ulamek"><span>3</span><span>2</span></span> · <span class="ulamek"><span>4</span><span>3</span></span></span> <span class="c">= <span class="ulamek"><span>12</span><span>6</span></span></span> <span class="c">= 2</span></span>. Odpowiedź B.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 5 <span class="punkty">(1 pkt)</span></h3>
+<p>Oblicz <span class="m"><span class="c"><span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>6<sup>2</sup> + 8<sup>2</sup></span></span></span>.</p>
+<p class="wiersz-pol">Wynik: <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="10" aria-label="Wynik"></span></p>
+<div class="podpowiedz"><span class="etykieta">Podpowiedź</span><p>Najpierw policz sumę pod pierwiastkiem.</p></div>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c"><span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>36 + 64</span></span> <span class="c">= <span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>100</span></span> <span class="c">= 10</span></span>, a nie <span class="m"><span class="c">6 + 8 = 14</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 6 <span class="punkty">(1 pkt)</span></h3>
+<p>Liczba <span class="m"><span class="c"><span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span><span class="ulamek"><span>1</span><span>4</span></span> − <span class="ulamek"><span>4</span><span>25</span></span></span></span></span> jest równa</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li><span class="m"><span class="c"><span class="ulamek"><span>1</span><span>10</span></span></span></span></li>
+<li data-poprawna><span class="m"><span class="c"><span class="ulamek"><span>3</span><span>10</span></span></span></span></li>
+<li><span class="m"><span class="c"><span class="ulamek"><span>9</span><span>100</span></span></span></span></li>
+<li><span class="m"><span class="c"><span class="ulamek"><span>7</span><span>10</span></span></span></span></li>
+</ol>
+<div class="podpowiedz"><span class="etykieta">Podpowiedź</span><p>Wspólny mianownik to 100.</p></div>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c"><span class="ulamek"><span>25</span><span>100</span></span> − <span class="ulamek"><span>16</span><span>100</span></span></span> <span class="c">= <span class="ulamek"><span>9</span><span>100</span></span></span></span>, a pierwiastek z tego to <span class="m"><span class="c"><span class="ulamek"><span>3</span><span>10</span></span></span></span>. Odpowiedź A to wynik niedozwolonego rozdzielenia pierwiastka: <span class="m"><span class="c"><span class="ulamek"><span>1</span><span>2</span></span> − <span class="ulamek"><span>2</span><span>5</span></span></span></span>. Poprawna jest odpowiedź B.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 7 <span class="punkty">(1 pkt)</span></h3>
+<p>Oblicz <span class="m"><span class="c">0,2 · 15 − 1,5 : 0,5</span></span>.</p>
+<p class="wiersz-pol">Wynik: <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="0" aria-label="Wynik"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">0,2 · 15 = 3</span></span> oraz <span class="m"><span class="c">1,5 : 0,5</span> <span class="c">= 3</span></span>. Różnica jest równa 0.</p></div>
+</section>
+
+<section class="zadanie" data-typ="pf"><h3>Zadanie 8 <span class="punkty">(1 pkt)</span></h3>
+<p>Oceń prawdziwość zdań. Punkt jest za obie poprawne odpowiedzi.</p>
+<ul class="zdania">
+<li data-odp="P"><span>Liczba <span class="m"><span class="c">4<sup>−1</sup> + 0,75</span></span> jest równa 1.</span></li>
+<li data-odp="F"><span>Liczba <span class="m"><span class="c"><span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>25 − 9</span></span></span> jest równa 2.</span></li>
+</ul>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Pierwsze zdanie jest prawdziwe: <span class="m"><span class="c">4<sup>−1</sup></span> <span class="c">= <span class="ulamek"><span>1</span><span>4</span></span></span> <span class="c">= 0,25</span></span>. Drugie jest fałszywe: <span class="m"><span class="c"><span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>25 − 9</span></span> <span class="c">= <span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>16</span></span> <span class="c">= 4</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 9 <span class="punkty">(1 pkt)</span></h3>
+<p>Oblicz wartość ułamka <span class="m"><span class="c"><span class="ulamek"><span>2 − <span class="ulamek"><span>1</span><span>2</span></span></span><span><span class="ulamek"><span>1</span><span>4</span></span> + <span class="ulamek"><span>1</span><span>2</span></span></span></span></span></span>.</p>
+<p class="wiersz-pol">Wynik: <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="2" aria-label="Wynik"></span></p>
+<div class="podpowiedz"><span class="etykieta">Podpowiedź</span><p>Policz osobno górę i dół, a potem podziel.</p></div>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Góra: <span class="m"><span class="c"><span class="ulamek"><span>3</span><span>2</span></span></span></span>. Dół: <span class="m"><span class="c"><span class="ulamek"><span>3</span><span>4</span></span></span></span>. Iloraz: <span class="m"><span class="c"><span class="ulamek"><span>3</span><span>2</span></span> · <span class="ulamek"><span>4</span><span>3</span></span> = 2</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="otwarte"><h3>Zadanie 10 <span class="punkty">(na kartce, bez punktów)</span></h3>
+<p>Oblicz bez kalkulatora wartość wyrażenia <span class="m"><span class="c"><span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span><span class="ulamek"><span>9</span><span>8</span></span></span> · <span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>2</span> − (<span class="ulamek"><span>2</span><span>3</span></span>)<sup>−1</sup> + (−1)<sup>5</sup></span></span>.</p>
+<div class="podpowiedz"><span class="etykieta">Podpowiedź</span><p>Połącz pierwiastki w jeden. Potęga <span class="m"><span class="c">−1</span></span> to odwrotność liczby.</p></div>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Pierwiastki: <span class="m"><span class="c"><span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span><span class="ulamek"><span>9</span><span>8</span></span> · 2</span></span> <span class="c">= <span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span><span class="ulamek"><span>9</span><span>4</span></span></span></span> <span class="c">= <span class="ulamek"><span>3</span><span>2</span></span></span></span>.</p><p>Odwrotność liczby <span class="m"><span class="c"><span class="ulamek"><span>2</span><span>3</span></span></span></span> to <span class="m"><span class="c"><span class="ulamek"><span>3</span><span>2</span></span></span></span>, a <span class="m"><span class="c">(−1)<sup>5</sup> = −1</span></span>, bo wykładnik jest nieparzysty.</p><p>Razem: <span class="m"><span class="c"><span class="ulamek"><span>3</span><span>2</span></span> − <span class="ulamek"><span>3</span><span>2</span></span> − 1</span> <span class="c">= −1</span></span>.</p></div>
+</section>
+
+<section class="podsumowanie" aria-label="Wynik">
+  <h2 style="margin-top: 0">Twój wynik</h2>
+  <p id="wynik" role="status" aria-live="polite">Włącz obsługę JavaScript w przeglądarce, aby sprawdzać odpowiedzi.</p>
+  <button type="button" class="przycisk drugi" id="od-nowa">Zacznij od nowa</button>
+</section>
+
+<p><a href="../index.html">Wróć do spisu lekcji</a></p>
+</main>
+
+<footer class="stopka-strony">
+  Zakres: podstawa programowa, dział I „Liczby rzeczywiste”, punkt 1.
+  Treści zadań maturalnych pochodzą z arkuszy Centralnej Komisji Egzaminacyjnej (egzaminy.gov.pl);
+  rozwiązania i komentarze są własne.
+</footer>
+
+<script src="../zadania.js"></script>
+</body>
+</html>

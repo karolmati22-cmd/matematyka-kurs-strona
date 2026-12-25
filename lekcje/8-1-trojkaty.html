@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>8.1 Trójkąty: Pitagoras i punkty szczególne — matura podstawowa z matematyki</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<!-- Plik zbudowany z narzedzia/tresci/8-1.txt - poprawki rób tam. -->
+
+<header class="pasek">
+  <div class="pasek-srodek">
+    <a class="marka" href="../index.html">Matura z matematyki — poziom podstawowy</a>
+    <span class="sciezka">Moduł 8. Planimetria</span>
+  </div>
+</header>
+
+<main>
+<p class="nadtytul">Lekcja 8.1</p>
+<h1>Trójkąty: Pitagoras i punkty szczególne</h1>
+<p class="wstep">Trójkąt to podstawa całej geometrii: prawie każdą inną figurę da się na trójkąty pociąć. Zbierzmy to, co przydaje się najczęściej.</p>
+
+<h2>Boki i kąty</h2>
+<ul class="wzory">
+<li><span class="m"><span class="c">a<sup>2</sup> + b<sup>2</sup> = c<sup>2</sup></span></span><small>twierdzenie Pitagorasa: tylko w trójkącie prostokątnym, <span class="m"><span class="c">c</span></span> to najdłuższy bok</small></li>
+<li>suma kątów to 180°<small>w każdym trójkącie</small></li>
+<li><span class="m"><span class="c">a + b &gt; c</span></span><small>dwa krótsze boki muszą być razem dłuższe od najdłuższego, inaczej trójkąt nie istnieje</small></li>
+</ul>
+<p><strong>Jaki to trójkąt?</strong> Porównaj kwadrat najdłuższego boku z sumą kwadratów pozostałych.</p>
+<ul class="wzory">
+<li><span class="m"><span class="c">c<sup>2</sup> = a<sup>2</sup> + b<sup>2</sup></span></span><small>prostokątny</small></li>
+<li><span class="m"><span class="c">c<sup>2</sup> &lt; a<sup>2</sup> + b<sup>2</sup></span></span><small>ostrokątny</small></li>
+<li><span class="m"><span class="c">c<sup>2</sup> &gt; a<sup>2</sup> + b<sup>2</sup></span></span><small>rozwartokątny</small></li>
+</ul>
+
+<h2>Trójkąt równoboczny</h2>
+<svg class="rysunek" style="max-width: 309px" viewBox="0 0 294 262" role="img" aria-label="Trójkąt równoboczny o boku a z wysokością h"><polygon points="26.0,236.0 268.5,236.0 147.2,26.0" fill="#ccfbf1" stroke="#0f766e" stroke-width="2.2" stroke-linejoin="round"/><g stroke="#0f766e" stroke-width="2.2" stroke-linecap="round"><line x1="147.2" y1="26.0" x2="147.2" y2="236.0" stroke-dasharray="5 4"/><path d="M147.2 225.0 L158.2 225.0 L158.2 236.0" fill="none" stroke="#c2410c" stroke-width="1.5"/><line x1="26.0" y1="236.0" x2="147.2" y2="26.0"/><line x1="147.2" y1="26.0" x2="268.5" y2="236.0"/></g><g font-family="Cambria Math, Cambria, Times New Roman, serif" font-size="16" text-anchor="middle" stroke="#ffffff" stroke-width="3" paint-order="stroke"><text x="161.2" y="136.0" fill="#9a3412" >h</text><text x="74.8" y="129.5" fill="#9a3412" >a</text><text x="219.6" y="129.5" fill="#9a3412" >a</text><text x="13.2" y="246.6" fill="#134e4a" font-style="italic">A</text><text x="281.3" y="246.6" fill="#134e4a" font-style="italic">B</text><text x="147.2" y="17.0" fill="#134e4a" font-style="italic">C</text></g></svg>
+<ul class="wzory">
+<li><span class="m"><span class="c">h = <span class="ulamek"><span>a<span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>3</span></span><span>2</span></span></span></span><small>wysokość</small></li>
+<li><span class="m"><span class="c">P = <span class="ulamek"><span>a<sup>2</sup><span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>3</span></span><span>4</span></span></span></span><small>pole</small></li>
+<li><span class="m"><span class="c">R = <span class="ulamek"><span>2</span><span>3</span></span>h = <span class="ulamek"><span>a<span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>3</span></span><span>3</span></span></span></span><small>promień okręgu <strong>opisanego</strong></small></li>
+<li><span class="m"><span class="c">r = <span class="ulamek"><span>1</span><span>3</span></span>h = <span class="ulamek"><span>a<span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>3</span></span><span>6</span></span></span></span><small>promień okręgu <strong>wpisanego</strong></small></li>
+</ul>
+
+<h2>Cztery punkty szczególne</h2>
+<ul class="wzory">
+<li>dwusieczne kątów<small>przecinają się w środku okręgu <strong>wpisanego</strong></small></li>
+<li>symetralne boków<small>przecinają się w środku okręgu <strong>opisanego</strong></small></li>
+<li>środkowe<small>przecinają się w środku ciężkości; dzieli on każdą środkową w stosunku 2 : 1, licząc od wierzchołka</small></li>
+<li>wysokości<small>one lub ich przedłużenia przecinają się w ortocentrum</small></li>
+</ul>
+<p>W trójkącie równobocznym wszystkie cztery punkty są w tym samym miejscu. W trójkącie prostokątnym środek okręgu opisanego leży w połowie przeciwprostokątnej, czyli <span class="m"><span class="c">R = <span class="ulamek"><span>c</span><span>2</span></span></span></span>.</p>
+<details class="rozwin"><summary><span>Jak zapamiętać dwusieczne i symetralne</span></summary>
+<p>Okrąg wpisany <strong>dotyka boków</strong>, więc jego środek musi być tak samo daleko od każdego boku. Punkty równo oddalone od ramion kąta leżą na dwusiecznej.</p>
+<p>Okrąg opisany <strong>przechodzi przez wierzchołki</strong>, więc jego środek jest tak samo daleko od każdego wierzchołka. Punkty równo oddalone od końców odcinka leżą na symetralnej.</p>
+</details>
+
+<h2>Zadanie z matury — krok po kroku</h2>
+<p>Najpierw spróbuj rozwiązać zadanie samodzielnie, a potem porównaj z rozwiązaniem.</p>
+
+<article class="matura"><div class="matura-naglowek"><span>Matura próbna, marzec 2026 · zadanie 19</span><span class="ile-pkt">1 pkt</span></div>
+<figure class="wycinek-ramka"><img class="wycinek" src="obrazy/MMAP-2601-zadanie-19.png" width="968" height="355" alt="Zadanie 19. W każdym trójkącie środek okręgu wpisanego w ten trójkąt leży w punkcie przecięcia się: A. dwusiecznych kątów, B. symetralnych boków, C. środkowych, D. wysokości tego trójkąta."><figcaption>Treść zadania: Centralna Komisja Egzaminacyjna, arkusz MMAP-P0-100-2601.</figcaption></figure>
+<div class="rozw"><h3>Rozwiązanie</h3>
+<p class="pomysl"><strong>Pomysł:</strong> okrąg wpisany dotyka wszystkich trzech boków, więc środek jest równo oddalony od boków.</p>
+<ol class="kroki-m">
+<li><h4>Co jest równo oddalone od ramion kąta</h4>
+<p>Dwusieczna. Środek okręgu wpisanego leży więc na dwusiecznej każdego z trzech kątów.</p>
+</li>
+</ol>
+<p class="odp">Odpowiedź: A</p>
+<p class="blad-typowy"><strong>Uwaga na błąd.</strong> Odpowiedź B, symetralne boków, daje środek okręgu <strong>opisanego</strong>.</p>
+</div></article>
+
+<h2>Teraz Ty</h2>
+<p>Okrąg przechodzi przez wierzchołki trójkąta, więc jest na nim opisany.</p>
+
+<article class="matura"><div class="matura-naglowek"><span>Matura, maj 2026 · zadanie 22</span><span class="ile-pkt">1 pkt</span></div>
+<figure class="wycinek-ramka"><img class="wycinek" src="obrazy/MMAP-2605-zadanie-22.png" width="968" height="264" alt="Zadanie 22. W okrąg o promieniu 9 pierwiastków z 3 wpisano trójkąt równoboczny. Bok trójkąta ma długość (uzupełnij)."><figcaption>Treść zadania: Centralna Komisja Egzaminacyjna, arkusz MMAP-P0-100-A-2605.</figcaption></figure>
+<div class="rozw"><h3>Rozwiązanie</h3>
+<details class="rozwin"><summary>Pokaż rozwiązanie</summary>
+<ol class="kroki-m">
+<li><h4>Wybierz wzór</h4>
+<div class="rachunek">
+<span class="m"><span class="c">R = <span class="ulamek"><span>a<span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>3</span></span><span>3</span></span></span></span>
+</div>
+</li>
+<li><h4>Wstaw i rozwiąż</h4>
+<div class="rachunek">
+<span class="m"><span class="c"><span class="ulamek"><span>a<span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>3</span></span><span>3</span></span> = 9<span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>3</span></span></span>
+<span class="m"><span class="c"><span class="ulamek"><span>a</span><span>3</span></span> = 9</span></span>
+<span class="m"><span class="c">a = 27</span></span>
+</div>
+</li>
+</ol>
+<p class="odp">Odpowiedź: 27</p>
+<p class="blad-typowy"><strong>Uwaga na błąd.</strong> Ze wzoru na promień okręgu <strong>wpisanego</strong> wyszłoby 54. „Trójkąt wpisany w okrąg” to okrąg <strong>opisany</strong> na trójkącie.</p>
+</details>
+</div></article>
+
+<h2>Najczęstsze błędy</h2>
+<div class="uwaga"><ul class="bledy">
+<li><strong>Pitagoras wszędzie.</strong> Wzór <span class="m"><span class="c">a<sup>2</sup> + b<sup>2</sup> = c<sup>2</sup></span></span> działa tylko przy kącie prostym.</li>
+<li><strong>Dodawanie zamiast odejmowania.</strong> Gdy szukasz przyprostokątnej, od kwadratu przeciwprostokątnej odejmij kwadrat drugiej przyprostokątnej.</li>
+<li><strong>Mylenie R i r.</strong> Promień okręgu opisanego jest większy. W trójkącie równobocznym dokładnie dwa razy.</li>
+<li><strong>Niemożliwy trójkąt.</strong> Z odcinków 2, 3, 6 nie da się zbudować trójkąta.</li>
+</ul></div>
+
+<h2>Poćwicz sam</h2>
+<p>Dziewięć krótkich zadań po 1 punkcie i jedno zadanie na dowodzenie. Każde zadanie można sprawdzić tylko raz — najpierw policz na kartce.</p>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 1 <span class="punkty">(1 pkt)</span></h3>
+<p>Przyprostokątne mają długości 9 i 12. Podaj długość przeciwprostokątnej.</p>
+<p class="wiersz-pol">Długość: <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="15" aria-label="Przeciwprostokątna"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c"><span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>81 + 144</span></span> <span class="c">= <span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>225</span></span> <span class="c">= 15</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 2 <span class="punkty">(1 pkt)</span></h3>
+<p>Trójkąt o bokach 5, 6 i 7 jest</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li>prostokątny</li>
+<li>rozwartokątny</li>
+<li data-poprawna>ostrokątny</li>
+<li>równoramienny</li>
+</ol>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">7<sup>2</sup> = 49</span></span>, a <span class="m"><span class="c">5<sup>2</sup> + 6<sup>2</sup> = 61</span></span>. Skoro <span class="m"><span class="c">49 &lt; 61</span></span>, trójkąt jest ostrokątny. Odpowiedź C.</p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 3 <span class="punkty">(1 pkt)</span></h3>
+<p>Wysokość trójkąta równobocznego o boku 8 jest równa</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li>4</li>
+<li data-poprawna><span class="m"><span class="c">4<span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>3</span></span></span></li>
+<li><span class="m"><span class="c">8<span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>3</span></span></span></li>
+<li><span class="m"><span class="c">16<span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>3</span></span></span></li>
+</ol>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">h</span> <span class="c">= <span class="ulamek"><span>8<span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>3</span></span><span>2</span></span></span> <span class="c">= 4<span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>3</span></span></span>. Odpowiedź B.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 4 <span class="punkty">(1 pkt)</span></h3>
+<p>Trójkąt prostokątny ma przyprostokątne 6 i 8. Podaj promień okręgu opisanego na tym trójkącie.</p>
+<p class="wiersz-pol"><span class="m"><span class="c">R =</span></span> <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="5" aria-label="Promień okręgu opisanego"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Przeciwprostokątna: 10. Jej połowa to <span class="m"><span class="c">R = 5</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 5 <span class="punkty">(1 pkt)</span></h3>
+<p>Trójkąt równoramienny ma podstawę 10 i ramiona 13. Oblicz jego pole.</p>
+<svg class="rysunek" style="max-width: 238px" viewBox="0 0 227 262" role="img" aria-label="Trójkąt równoramienny o podstawie 10 i ramionach 13 z wysokością"><polygon points="26.0,236.0 201.0,236.0 113.5,26.0" fill="#ccfbf1" stroke="#0f766e" stroke-width="2.2" stroke-linejoin="round"/><g stroke="#0f766e" stroke-width="2.2" stroke-linecap="round"><line x1="113.5" y1="26.0" x2="113.5" y2="236.0" stroke-dasharray="5 4"/><path d="M113.5 225.0 L124.5 225.0 L124.5 236.0" fill="none" stroke="#c2410c" stroke-width="1.5"/><line x1="26.0" y1="236.0" x2="201.0" y2="236.0"/><line x1="26.0" y1="236.0" x2="113.5" y2="26.0"/><line x1="201.0" y1="236.0" x2="113.5" y2="26.0"/></g><g font-family="Cambria Math, Cambria, Times New Roman, serif" font-size="16" text-anchor="middle" stroke="#ffffff" stroke-width="3" paint-order="stroke"><text x="113.5" y="254.0" fill="#9a3412" >10</text><text x="54.5" y="131.0" fill="#9a3412" >13</text><text x="172.5" y="131.0" fill="#9a3412" >13</text><text x="14.0" y="248.2" fill="#134e4a" font-style="italic">A</text><text x="213.0" y="248.2" fill="#134e4a" font-style="italic">B</text><text x="113.5" y="17.0" fill="#134e4a" font-style="italic">C</text></g></svg>
+<p class="wiersz-pol">Pole: <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="60" aria-label="Pole trójkąta"></span></p>
+<div class="podpowiedz"><span class="etykieta">Podpowiedź</span><p>Wysokość dzieli podstawę na dwie równe części.</p></div>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">h</span> <span class="c">= <span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>13<sup>2</sup> − 5<sup>2</sup></span></span> <span class="c">= 12</span></span>, a pole to <span class="m"><span class="c"><span class="ulamek"><span>1</span><span>2</span></span> · 10 · 12</span> <span class="c">= 60</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 6 <span class="punkty">(1 pkt)</span></h3>
+<p>Dwa boki trójkąta mają długości 4 i 9, a trzeci bok jest liczbą całkowitą. Ile jest możliwości?</p>
+<p class="wiersz-pol">Liczba możliwości: <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="7" aria-label="Liczba możliwości"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Trzeci bok jest większy od <span class="m"><span class="c">9 − 4 = 5</span></span> i mniejszy od <span class="m"><span class="c">9 + 4 = 13</span></span>. Są to liczby od 6 do 12, czyli 7.</p></div>
+</section>
+
+<section class="zadanie" data-typ="pf"><h3>Zadanie 7 <span class="punkty">(1 pkt)</span></h3>
+<p>Oceń prawdziwość zdań. Punkt jest za obie poprawne odpowiedzi.</p>
+<ul class="zdania">
+<li data-odp="F"><span>Środek okręgu opisanego na trójkącie zawsze leży wewnątrz trójkąta.</span></li>
+<li data-odp="P"><span>Środek ciężkości dzieli środkową długości 12 na odcinki 8 i 4.</span></li>
+</ul>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Pierwsze zdanie jest fałszywe: w trójkącie rozwartokątnym leży na zewnątrz. Drugie jest prawdziwe: stosunek 2 : 1.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 8 <span class="punkty">(1 pkt)</span></h3>
+<p>W trójkącie równobocznym promień okręgu wpisanego jest równy 5. Podaj wysokość trójkąta.</p>
+<p class="wiersz-pol"><span class="m"><span class="c">h =</span></span> <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="15" aria-label="Wysokość"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">r = <span class="ulamek"><span>1</span><span>3</span></span>h</span></span>, więc <span class="m"><span class="c">h</span> <span class="c">= 3 · 5</span> <span class="c">= 15</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 9 <span class="punkty">(1 pkt)</span></h3>
+<p>Miary kątów trójkąta są w stosunku 1 : 2 : 6. Największy kąt ma miarę</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li>100°</li>
+<li>108°</li>
+<li data-poprawna>120°</li>
+<li>135°</li>
+</ol>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">x + 2x + 6x</span> <span class="c">= 180°</span></span>, więc <span class="m"><span class="c">x = 20°</span></span>, a <span class="m"><span class="c">6x = 120°</span></span>. Odpowiedź C.</p></div>
+</section>
+
+<section class="zadanie" data-typ="otwarte"><h3>Zadanie 10 <span class="punkty">(na dowodzenie, bez punktów)</span></h3>
+<p>Boki trójkąta mają długości <span class="m"><span class="c">n<sup>2</sup> − 1</span></span>, <span class="m"><span class="c">2n</span></span> i <span class="m"><span class="c">n<sup>2</sup> + 1</span></span>, gdzie <span class="m"><span class="c">n</span></span> jest liczbą naturalną większą od 1. Wykaż, że trójkąt jest prostokątny.</p>
+<div class="podpowiedz"><span class="etykieta">Podpowiedź</span><p>Najdłuższy bok to <span class="m"><span class="c">n<sup>2</sup> + 1</span></span>. Sprawdź, czy spełniona jest równość z twierdzenia Pitagorasa.</p></div>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Suma kwadratów dwóch krótszych boków: <span class="m"><span class="c">(n<sup>2</sup> − 1)<sup>2</sup> + (2n)<sup>2</sup></span> <span class="c">= n<sup>4</sup> − 2n<sup>2</sup> + 1 + 4n<sup>2</sup></span> <span class="c">= n<sup>4</sup> + 2n<sup>2</sup> + 1</span></span>.</p><p>Kwadrat najdłuższego boku: <span class="m"><span class="c">(n<sup>2</sup> + 1)<sup>2</sup></span> <span class="c">= n<sup>4</sup> + 2n<sup>2</sup> + 1</span></span>.</p><p>Obie liczby są równe, więc z twierdzenia odwrotnego do twierdzenia Pitagorasa trójkąt jest prostokątny, co należało wykazać.</p></div>
+</section>
+
+<section class="podsumowanie" aria-label="Wynik">
+  <h2 style="margin-top: 0">Twój wynik</h2>
+  <p id="wynik" role="status" aria-live="polite">Włącz obsługę JavaScript w przeglądarce, aby sprawdzać odpowiedzi.</p>
+  <button type="button" class="przycisk drugi" id="od-nowa">Zacznij od nowa</button>
+</section>
+
+<p><a href="../index.html">Wróć do spisu lekcji</a></p>
+</main>
+
+<footer class="stopka-strony">
+  Zakres: podstawa programowa, dział VIII „Planimetria”, punkty 2 i 10.
+  Treści zadań maturalnych pochodzą z arkuszy Centralnej Komisji Egzaminacyjnej (egzaminy.gov.pl);
+  rozwiązania i komentarze są własne.
+</footer>
+
+<script src="../zadania.js"></script>
+</body>
+</html>

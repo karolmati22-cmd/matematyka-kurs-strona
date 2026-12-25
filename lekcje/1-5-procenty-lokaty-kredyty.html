@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>1.5 Procenty, lokaty i kredyty — matura podstawowa z matematyki</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<!-- Plik zbudowany z narzedzia/tresci/1-5.txt - poprawki rób tam. -->
+
+<header class="pasek">
+  <div class="pasek-srodek">
+    <a class="marka" href="../index.html">Matura z matematyki — poziom podstawowy</a>
+    <span class="sciezka">Moduł 1. Liczby rzeczywiste</span>
+  </div>
+</header>
+
+<main>
+<p class="nadtytul">Lekcja 1.5</p>
+<h1>Procenty, lokaty i kredyty</h1>
+<p class="wstep">Procent to setna część. Prawie każde zadanie z procentami da się zrobić jednym ruchem: pomnożyć przez odpowiednią liczbę dziesiętną.</p>
+
+<h2>Procent jako mnożenie</h2>
+<ul class="wzory">
+<li><span class="m"><span class="c">20%</span></span> z <span class="m"><span class="c">350</span></span> to <span class="m"><span class="c">0,2 · 350</span> <span class="c">= 70</span></span><small>procent danej liczby</small></li>
+<li>wzrost o <span class="m"><span class="c">20%</span></span>: razy <span class="m"><span class="c">1,2</span></span><small>bo zostaje 100% i dochodzi 20%</small></li>
+<li>spadek o <span class="m"><span class="c">20%</span></span>: razy <span class="m"><span class="c">0,8</span></span><small>bo zostaje 80%</small></li>
+<li><span class="m"><span class="c"><span class="ulamek"><span>18</span><span>24</span></span></span> <span class="c">= 0,75</span> <span class="c">= 75%</span></span><small>jakim procentem jednej liczby jest druga</small></li>
+</ul>
+<p><strong>Liczba, której procent znamy.</strong> Jeśli 30% kwoty to 60 zł, to cała kwota jest równa <span class="m"><span class="c">60 : 0,3</span> <span class="c">= 200</span></span> zł.</p>
+<p><strong>Procent a punkt procentowy.</strong> Gdy oprocentowanie rośnie z 4% do 6%, rośnie o 2 punkty procentowe, ale o 50%, bo 2 to połowa z 4.</p>
+
+<h2>Procent składany</h2>
+<ul class="wzory">
+<li><span class="m"><span class="c">K<sub>n</sub></span> <span class="c">= K · (1 + <span class="ulamek"><span>p</span><span>100</span></span>)<sup>n</sup></span></span><small><span class="m"><span class="c">K</span></span> — wpłata, <span class="m"><span class="c">p</span></span> — oprocentowanie roczne w procentach, <span class="m"><span class="c">n</span></span> — liczba lat</small></li>
+</ul>
+<p>Odsetki po roku są doliczane do kwoty i w następnym roku same też przynoszą odsetki. Dlatego mnożymy przez ten sam czynnik tyle razy, ile było lat. Wzór jest w tablicach.</p>
+<details class="rozwin"><summary><span>Gdy bank dolicza odsetki częściej niż raz w roku</span></summary>
+<p>Oprocentowanie roczne dzieli się wtedy na równe części. Przy 6% w skali roku i odsetkach doliczanych co pół roku za każde półrocze dopisuje się 3%.</p>
+<div class="przyklad"><ul class="kroki">
+<li>Lokata 2000 zł na rok, 6% rocznie, odsetki co pół roku:</li>
+<li><span class="m"><span class="c">2000 · 1,03<sup>2</sup></span> <span class="c">= 2000 · 1,0609</span></span></li>
+<li class="wynik-przykladu">2121,80 zł</li>
+</ul></div>
+</details>
+<details class="rozwin"><summary><span>Ile kosztuje kredyt</span></summary>
+<p>Koszt kredytu to różnica między tym, co oddajesz, a tym, co dostałeś lub dostałaś.</p>
+<div class="przyklad"><ul class="kroki">
+<li>Pożyczka 3000 zł, spłata w 12 ratach po 280 zł.</li>
+<li>Razem do oddania: <span class="m"><span class="c">12 · 280</span> <span class="c">= 3360</span></span> zł.</li>
+<li>Koszt: <span class="m"><span class="c">3360 − 3000</span> <span class="c">= 360</span></span> zł, czyli <span class="m"><span class="c"><span class="ulamek"><span>360</span><span>3000</span></span> = 12%</span></span> pożyczonej kwoty.</li>
+</ul></div>
+</details>
+
+<h2>Zadanie z matury — krok po kroku</h2>
+<p>Najpierw spróbuj rozwiązać zadanie samodzielnie, a potem porównaj z rozwiązaniem.</p>
+
+<article class="matura"><div class="matura-naglowek"><span>Matura, maj 2026 · zadanie 2</span><span class="ile-pkt">1 pkt</span></div>
+<figure class="wycinek-ramka"><img class="wycinek" src="obrazy/MMAP-2605-zadanie-2.png" width="968" height="385" alt="Zadanie 2. Klient wpłacił do banku 10 000 zł na lokatę dwuletnią. Po każdym roku bank dolicza odsetki 6% od bieżącego kapitału, zgodnie z procentem składanym. Po dwóch latach łączna wartość doliczonych odsetek (bez podatków) jest równa: A. 1200 zł, B. 1236 zł, C. 1836 zł, D. 3600 zł."><figcaption>Treść zadania: Centralna Komisja Egzaminacyjna, arkusz MMAP-P0-100-A-2605.</figcaption></figure>
+<div class="rozw"><h3>Rozwiązanie</h3>
+<p class="pomysl"><strong>Pomysł:</strong> liczymy, ile jest na lokacie po dwóch latach, i odejmujemy wpłatę, bo pytają o same odsetki.</p>
+<ol class="kroki-m">
+<li><h4>Policz kwotę po dwóch latach</h4>
+<p>Wzrost o 6% to mnożenie przez <span class="m"><span class="c">1,06</span></span>, dwa razy.</p>
+<div class="rachunek">
+<span class="m"><span class="c">10 000 · 1,06<sup>2</sup></span> <span class="c">= 10 000 · 1,1236</span> <span class="c">= 11 236</span></span>
+</div>
+</li>
+<li><h4>Odejmij wpłatę</h4>
+<div class="rachunek">
+<span class="m"><span class="c">11 236 − 10 000</span> <span class="c">= 1236</span></span>
+</div>
+</li>
+</ol>
+<p class="odp">Odpowiedź: B</p>
+<p class="blad-typowy"><strong>Uwaga na błąd.</strong> <span class="m"><span class="c">2 · 600</span> <span class="c">= 1200</span></span> zł to odsetki bez doliczania ich do kapitału, czyli odpowiedź A. W drugim roku 6% liczy się już od <span class="m"><span class="c">10 600</span></span> zł, stąd dodatkowe 36 zł.</p>
+<p class="inaczej"><strong>Rok po roku.</strong> Pierwszy rok: <span class="m"><span class="c">0,06 · 10 000</span> <span class="c">= 600</span></span> zł. Drugi rok: <span class="m"><span class="c">0,06 · 10 600</span> <span class="c">= 636</span></span> zł. Razem 1236 zł.</p>
+</div></article>
+
+<h2>Najczęstsze błędy</h2>
+<div class="uwaga"><ul class="bledy">
+<li><strong>Dodawanie procentów.</strong> Podwyżka o 10%, a potem o 20% to razem 32%, a nie <span class="m zle-zapis"><span class="c">30%</span></span>, bo <span class="m"><span class="c">1,1 · 1,2</span> <span class="c">= 1,32</span></span>.</li>
+<li><strong>„Obniżka cofnie podwyżkę”.</strong> Po wzroście o 20% i spadku o 20% zostaje <span class="m"><span class="c">1,2 · 0,8</span> <span class="c">= 0,96</span></span>, czyli 96% ceny.</li>
+<li><strong>Kwota zamiast odsetek.</strong> Przeczytaj, czy pytają o stan konta, czy o same odsetki.</li>
+<li><strong>Cofanie procentu.</strong> Cena po obniżce o 20% to 80 zł. Cena początkowa to <span class="m"><span class="c">80 : 0,8</span> <span class="c">= 100</span></span> zł, a nie <span class="m zle-zapis"><span class="c">80 · 1,2</span> <span class="c">= 96</span></span> zł.</li>
+</ul></div>
+
+<h2>Poćwicz sam</h2>
+<p>Dziewięć krótkich zadań po 1 punkcie i jedno dłuższe na koniec. Każde zadanie można sprawdzić tylko raz — najpierw policz na kartce. Kalkulator jest dozwolony, tak jak na egzaminie.</p>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 1 <span class="punkty">(1 pkt)</span></h3>
+<p>Oblicz 35% liczby 240.</p>
+<p class="wiersz-pol">Wynik: <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="84" aria-label="Wynik"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">0,35 · 240</span> <span class="c">= 84</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 2 <span class="punkty">(1 pkt)</span></h3>
+<p>Buty kosztowały 250 zł. Cenę obniżono o 30%. Ile kosztują teraz?</p>
+<p class="wiersz-pol">Cena w złotych: <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="175" aria-label="Cena po obniżce"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Zostaje 70% ceny: <span class="m"><span class="c">0,7 · 250</span> <span class="c">= 175</span></span> zł.</p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 3 <span class="punkty">(1 pkt)</span></h3>
+<p>Liczba 12 stanowi 15% liczby</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li>1,8</li>
+<li>18</li>
+<li data-poprawna>80</li>
+<li>180</li>
+</ol>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">12 : 0,15</span> <span class="c">= 80</span></span>. Odpowiedź C.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 4 <span class="punkty">(1 pkt)</span></h3>
+<p>Cenę 200 zł podniesiono o 10%, a potem obniżono o 10%. Ile wynosi teraz?</p>
+<p class="wiersz-pol">Cena w złotych: <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="198" aria-label="Cena końcowa"></span></p>
+<div class="podpowiedz"><span class="etykieta">Podpowiedź</span><p>Druga zmiana liczy się od nowej, wyższej ceny.</p></div>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">200 · 1,1 · 0,9</span> <span class="c">= 220 · 0,9</span> <span class="c">= 198</span></span> zł.</p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 5 <span class="punkty">(1 pkt)</span></h3>
+<p>Na lokatę wpłacono 5000 zł. Oprocentowanie jest równe 4% rocznie, a odsetki dolicza się co rok. Po trzech latach na lokacie jest</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li><span class="m"><span class="c">5000 · 1,04 · 3</span></span></li>
+<li><span class="m"><span class="c">5000 · 1,4<sup>3</sup></span></span></li>
+<li><span class="m"><span class="c">5000 · 1,12</span></span></li>
+<li data-poprawna><span class="m"><span class="c">5000 · 1,04<sup>3</sup></span></span></li>
+</ol>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Co rok kwota jest mnożona przez <span class="m"><span class="c">1,04</span></span>, więc po trzech latach przez <span class="m"><span class="c">1,04<sup>3</sup></span></span>. Odpowiedź D.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 6 <span class="punkty">(1 pkt)</span></h3>
+<p>Na lokatę wpłacono 8000 zł na 2 lata, oprocentowanie 5% rocznie, odsetki doliczane co rok. Ile wyniosą same odsetki (bez podatku)?</p>
+<p class="wiersz-pol">Odsetki w złotych: <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="820" aria-label="Odsetki"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">8000 · 1,05<sup>2</sup></span> <span class="c">= 8000 · 1,1025</span> <span class="c">= 8820</span></span> zł, więc odsetki to 820 zł.</p></div>
+</section>
+
+<section class="zadanie" data-typ="pf"><h3>Zadanie 7 <span class="punkty">(1 pkt)</span></h3>
+<p>Oceń prawdziwość zdań. Punkt jest za obie poprawne odpowiedzi.</p>
+<ul class="zdania">
+<li data-odp="P"><span>Jeśli oprocentowanie zmieniło się z 5% na 8%, to wzrosło o 3 punkty procentowe.</span></li>
+<li data-odp="F"><span>Dwie kolejne podwyżki o 50% to razem podwyżka o 100%.</span></li>
+</ul>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Pierwsze zdanie jest prawdziwe. Drugie jest fałszywe: <span class="m"><span class="c">1,5 · 1,5</span> <span class="c">= 2,25</span></span>, czyli wzrost o 125%.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 8 <span class="punkty">(1 pkt)</span></h3>
+<p>Laptop kupiono na 10 rat po 330 zł. Cena przy zapłacie od razu to 3000 zł. O ile procent drożej wyszedł zakup na raty?</p>
+<p class="wiersz-pol">O <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="10" aria-label="Procent"> %</span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Raty: <span class="m"><span class="c">10 · 330</span> <span class="c">= 3300</span></span> zł. Różnica to 300 zł, a <span class="m"><span class="c"><span class="ulamek"><span>300</span><span>3000</span></span></span> <span class="c">= 0,1</span> <span class="c">= 10%</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 9 <span class="punkty">(1 pkt)</span></h3>
+<p>Po podwyżce o 25% bilet kosztuje 60 zł. Ile kosztował przed podwyżką?</p>
+<p class="wiersz-pol">Cena w złotych: <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="48" aria-label="Cena przed podwyżką"></span></p>
+<div class="podpowiedz"><span class="etykieta">Podpowiedź</span><p>Cena po podwyżce to 125% starej ceny.</p></div>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">60 : 1,25</span> <span class="c">= 48</span></span> zł. Odjęcie 25% od 60 zł dałoby 45 zł, a to błąd.</p></div>
+</section>
+
+<section class="zadanie" data-typ="otwarte"><h3>Zadanie 10 <span class="punkty">(na kartce, bez punktów)</span></h3>
+<p>Na lokatę o rocznym procencie składanym wpłacono 10 000 zł. Po dwóch latach było na niej 10 816 zł. Oblicz oprocentowanie roczne tej lokaty.</p>
+<div class="podpowiedz"><span class="etykieta">Podpowiedź</span><p>Oznacz przez <span class="m"><span class="c">q</span></span> liczbę, przez którą kwota mnoży się co roku.</p></div>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">10 000 · q<sup>2</sup></span> <span class="c">= 10 816</span></span>, więc <span class="m"><span class="c">q<sup>2</sup> = 1,0816</span></span>.</p><p>Liczba <span class="m"><span class="c">q</span></span> jest dodatnia, zatem <span class="m"><span class="c">q</span> <span class="c">= <span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>1,0816</span></span> <span class="c">= 1,04</span></span>.</p><p>Kwota rosła co roku o 4%, więc oprocentowanie jest równe 4% w skali roku.</p></div>
+</section>
+
+<section class="podsumowanie" aria-label="Wynik">
+  <h2 style="margin-top: 0">Twój wynik</h2>
+  <p id="wynik" role="status" aria-live="polite">Włącz obsługę JavaScript w przeglądarce, aby sprawdzać odpowiedzi.</p>
+  <button type="button" class="przycisk drugi" id="od-nowa">Zacznij od nowa</button>
+</section>
+
+<p><a href="../index.html">Wróć do spisu lekcji</a></p>
+</main>
+
+<footer class="stopka-strony">
+  Zakres: podstawa programowa, dział I „Liczby rzeczywiste”, punkt 8.
+  Treści zadań maturalnych pochodzą z arkuszy Centralnej Komisji Egzaminacyjnej (egzaminy.gov.pl);
+  rozwiązania i komentarze są własne.
+</footer>
+
+<script src="../zadania.js"></script>
+</body>
+</html>

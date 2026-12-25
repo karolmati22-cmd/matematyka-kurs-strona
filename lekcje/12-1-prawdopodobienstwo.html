@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>12.1 Prawdopodobieństwo klasyczne — matura podstawowa z matematyki</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<!-- Plik zbudowany z narzedzia/tresci/12-1.txt - poprawki rób tam. -->
+
+<header class="pasek">
+  <div class="pasek-srodek">
+    <a class="marka" href="../index.html">Matura z matematyki — poziom podstawowy</a>
+    <span class="sciezka">Moduł 12. Rachunek prawdopodobieństwa i statystyka</span>
+  </div>
+</header>
+
+<main>
+<p class="nadtytul">Lekcja 12.1</p>
+<h1>Prawdopodobieństwo klasyczne</h1>
+<p class="wstep">Prawdopodobieństwo to ułamek. Na dole jest liczba wszystkich wyników, na górze liczba tych, które nas interesują. Całe zadanie to dwa liczenia.</p>
+
+<h2>Jeden wzór</h2>
+<ul class="wzory">
+<li><span class="m"><span class="c">P(A) = <span class="ulamek"><span>|A|</span><span>|Ω|</span></span></span></span><small><span class="m"><span class="c">|Ω|</span></span> to liczba wszystkich wyników, <span class="m"><span class="c">|A|</span></span> to liczba wyników sprzyjających</small></li>
+</ul>
+<p>Literę <span class="m"><span class="c">Ω</span></span> czyta się „omega”. Wzór działa, gdy każdy wynik jest <strong>jednakowo prawdopodobny</strong>, na przykład przy rzucie symetryczną kostką albo losowaniu „na ślepo”.</p>
+<ul class="wzory">
+<li><span class="m"><span class="c">0</span> <span class="c">≤ P(A)</span> <span class="c">≤ 1</span></span><small>0 to zdarzenie niemożliwe, 1 to pewne. Wynik większy od 1 to na pewno błąd</small></li>
+<li><span class="m"><span class="c">P(A')</span> <span class="c">= 1 − P(A)</span></span><small><span class="m"><span class="c">A'</span></span> to zdarzenie przeciwne, czyli „nie A”</small></li>
+</ul>
+
+<h2>Ile jest wszystkich wyników</h2>
+<ul class="wzory">
+<li>rzut kostką: 6<small>dwa rzuty: <span class="m"><span class="c">6 · 6 = 36</span></span>, trzy: <span class="m"><span class="c">6<sup>3</sup> = 216</span></span></small></li>
+<li>rzut monetą: 2<small>trzy rzuty: <span class="m"><span class="c">2<sup>3</sup> = 8</span></span></small></li>
+<li>losowanie dwa razy <strong>ze zwracaniem</strong>: <span class="m"><span class="c">n · n</span></span><small>druga losowana rzecz może być taka sama</small></li>
+<li>losowanie dwa razy <strong>bez zwracania</strong>: <span class="m"><span class="c">n · (n − 1)</span></span><small>za drugim razem jest o jedną mniej</small></li>
+</ul>
+
+<h2>Dwie kostki najlepiej w tabeli</h2>
+<p>Dla dwóch rzutów kostką narysuj tabelę 6 na 6 i wpisz sumy. Tu zaznaczono sumę 9.</p>
+<table class="tabela"><tr><th scope="row">+</th><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td></tr><tr><th scope="row">1</th><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td></tr><tr><th scope="row">2</th><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td></tr><tr><th scope="row">3</th><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td><span class="m"><span class="c"><span class="w">9</span></span></span></td></tr><tr><th scope="row">4</th><td>5</td><td>6</td><td>7</td><td>8</td><td><span class="m"><span class="c"><span class="w">9</span></span></span></td><td>10</td></tr><tr><th scope="row">5</th><td>6</td><td>7</td><td>8</td><td><span class="m"><span class="c"><span class="w">9</span></span></span></td><td>10</td><td>11</td></tr><tr><th scope="row">6</th><td>7</td><td>8</td><td><span class="m"><span class="c"><span class="w">9</span></span></span></td><td>10</td><td>11</td><td>12</td></tr></table>
+<div class="przyklad"><ul class="kroki">
+<li><span class="m"><span class="c">|Ω| = 36</span></span>, a suma 9 występuje 4 razy</li>
+<li class="wynik-przykladu"><span class="m"><span class="c">P = <span class="ulamek"><span>4</span><span>36</span></span> = <span class="ulamek"><span>1</span><span>9</span></span></span></span></li>
+</ul></div>
+<details class="rozwin"><summary><span>Przykład: „co najmniej jeden” i zdarzenie przeciwne</span></summary>
+<p>Rzucamy trzy razy monetą. Jakie jest prawdopodobieństwo, że wypadnie co najmniej jeden orzeł?</p>
+<p>Przeciwieństwem jest „ani jednego orła”, a to tylko jeden wynik: trzy reszki.</p>
+<div class="przyklad"><ul class="kroki">
+<li><span class="m"><span class="c">P(A') = <span class="ulamek"><span>1</span><span>8</span></span></span></span></li>
+<li class="wynik-przykladu"><span class="m"><span class="c">P(A)</span> <span class="c">= 1 − <span class="ulamek"><span>1</span><span>8</span></span></span> <span class="c">= <span class="ulamek"><span>7</span><span>8</span></span></span></span></li>
+</ul></div>
+<p>Gdy widzisz „co najmniej jeden”, prawie zawsze szybciej jest policzyć zdarzenie przeciwne.</p>
+</details>
+<details class="rozwin"><summary><span>Przykład: dwie kule bez zwracania</span></summary>
+<p>W pudełku są 3 kule białe i 5 czarnych. Losujemy kolejno dwie, bez zwracania. Oblicz prawdopodobieństwo, że obie są białe.</p>
+<div class="przyklad"><ul class="kroki">
+<li><span class="m"><span class="c">|Ω|</span> <span class="c">= 8 · 7</span> <span class="c">= 56</span></span></li>
+<li><span class="m"><span class="c">|A|</span> <span class="c">= 3 · 2</span> <span class="c">= 6</span></span></li>
+<li class="wynik-przykladu"><span class="m"><span class="c">P(A)</span> <span class="c">= <span class="ulamek"><span>6</span><span>56</span></span></span> <span class="c">= <span class="ulamek"><span>3</span><span>28</span></span></span></span></li>
+</ul></div>
+</details>
+
+<h2>Zadania z matury — krok po kroku</h2>
+<p>Najpierw spróbuj rozwiązać zadanie samodzielnie, a potem porównaj z rozwiązaniem.</p>
+
+<article class="matura"><div class="matura-naglowek"><span>Matura, maj 2025 · zadanie 28</span><span class="ile-pkt">1 pkt</span></div>
+<figure class="wycinek-ramka"><img class="wycinek" src="obrazy/MMAP-2505-zadanie-28.png" width="968" height="373" alt="Zadanie 28. Zadanie o prawdopodobieństwie, że w dwóch rzutach symetryczną sześcienną kostką do gry suma liczb oczek będzie równa 11."><figcaption>Treść zadania: Centralna Komisja Egzaminacyjna, arkusz MMAP-P0-100-A-2505.</figcaption></figure>
+<div class="rozw"><h3>Rozwiązanie</h3>
+<p class="pomysl"><strong>Pomysł:</strong> wypisz pary, które dają 11.</p>
+<ol class="kroki-m">
+<li><h4>Policz wszystkie wyniki</h4>
+<div class="rachunek">
+<span class="m"><span class="c">|Ω|</span> <span class="c">= 6 · 6</span> <span class="c">= 36</span></span>
+</div>
+</li>
+<li><h4>Policz wyniki sprzyjające</h4>
+<div class="rachunek">
+<div class="wiersz"><span class="m"><span class="c">(5, 6)</span></span> i <span class="m"><span class="c">(6, 5)</span></span>, czyli <span class="m"><span class="c">|A| = 2</span></span></div>
+</div>
+</li>
+<li><h4>Podziel</h4>
+<div class="rachunek">
+<span class="m"><span class="c">P(A) = <span class="ulamek"><span>2</span><span>36</span></span></span></span>
+</div>
+</li>
+</ol>
+<p class="odp">Odpowiedź: D</p>
+<p class="blad-typowy"><strong>Uwaga na kolejność.</strong> <span class="m"><span class="c">(5, 6)</span></span> i <span class="m"><span class="c">(6, 5)</span></span> to dwa różne wyniki: raz piątka wypada najpierw, raz później.</p>
+</div></article>
+
+<article class="matura"><div class="matura-naglowek"><span>Matura próbna, marzec 2026 · zadanie 29</span><span class="ile-pkt">1 pkt</span></div>
+<figure class="wycinek-ramka"><img class="wycinek" src="obrazy/MMAP-2601-zadanie-29.png" width="968" height="343" alt="Zadanie 29. Zadanie o prawdopodobieństwie, że losowo wybrana liczba naturalna dwucyfrowa jest podzielna przez 34."><figcaption>Treść zadania: Centralna Komisja Egzaminacyjna, arkusz MMAP-P0-100-2601.</figcaption></figure>
+<div class="rozw"><h3>Rozwiązanie</h3>
+<p class="pomysl"><strong>Pomysł:</strong> takich liczb jest mało, więc je wypisz.</p>
+<ol class="kroki-m">
+<li><h4>Policz wszystkie liczby dwucyfrowe</h4>
+<div class="rachunek">
+<span class="m"><span class="c">|Ω|</span> <span class="c">= 99 − 10 + 1</span> <span class="c">= 90</span></span>
+</div>
+</li>
+<li><h4>Wypisz wielokrotności 34</h4>
+<div class="rachunek">
+<div class="wiersz">34 i 68, czyli <span class="m"><span class="c">|A| = 2</span></span></div>
+</div>
+<p>Następna to 102, a ona ma już trzy cyfry.</p>
+</li>
+<li><h4>Podziel</h4>
+<div class="rachunek">
+<span class="m"><span class="c">P(A) = <span class="ulamek"><span>2</span><span>90</span></span></span></span>
+</div>
+</li>
+</ol>
+<p class="odp">Odpowiedź: D</p>
+</div></article>
+
+<article class="matura"><div class="matura-naglowek"><span>Matura próbna, grudzień 2026 · zadanie 23</span><span class="ile-pkt">1 pkt</span></div>
+<figure class="wycinek-ramka"><img class="wycinek" src="obrazy/MMAP-2612-zadanie-23.png" width="968" height="372" alt="Zadanie 23. Zadanie o prawdopodobieństwie, że w trzykrotnym rzucie symetryczną sześcienną kostką do gry w trzecim rzucie wypadnie parzysta liczba oczek."><figcaption>Treść zadania: Centralna Komisja Egzaminacyjna, arkusz MMAP-P0-100-2612.</figcaption></figure>
+<div class="rozw"><h3>Rozwiązanie</h3>
+<p class="pomysl"><strong>Pomysł:</strong> dwa pierwsze rzuty nie mają wpływu na trzeci.</p>
+<ol class="kroki-m">
+<li><h4>Policz wszystkie wyniki</h4>
+<div class="rachunek">
+<span class="m"><span class="c">|Ω|</span> <span class="c">= 6 · 6 · 6</span></span>
+</div>
+</li>
+<li><h4>Policz wyniki sprzyjające</h4>
+<p>Pierwszy i drugi rzut dowolny, trzeci: 2, 4 albo 6.</p>
+<div class="rachunek">
+<span class="m"><span class="c">|A|</span> <span class="c">= 6 · 6 · 3</span></span>
+</div>
+</li>
+<li><h4>Podziel</h4>
+<div class="rachunek">
+<span class="m"><span class="c">P(A)</span> <span class="c">= <span class="ulamek"><span>6 · 6 · 3</span><span>6 · 6 · 6</span></span></span> <span class="c">= <span class="ulamek"><span>1</span><span>2</span></span></span></span>
+</div>
+</li>
+</ol>
+<p class="odp">Odpowiedź: A</p>
+</div></article>
+
+<h2>Teraz Ty</h2>
+
+<article class="matura"><div class="matura-naglowek"><span>Matura, maj 2026 · zadanie 30</span><span class="ile-pkt">2 pkt</span></div>
+<figure class="wycinek-ramka"><img class="wycinek" src="obrazy/MMAP-2605-zadanie-30.png" width="968" height="335" alt="Zadanie 30. Z dwóch zbiorów cyfr losuje się po jednej cyfrze i tworzy z nich liczbę dwucyfrową: cyfra dziesiątek jest ze zbioru 1, 3, 5, 7, 9, a cyfra jedności ze zbioru 0, 2, 4, 6, 8. Oblicz prawdopodobieństwo, że utworzona liczba jest podzielna przez 6. Zapisz obliczenia."><figcaption>Treść zadania: Centralna Komisja Egzaminacyjna, arkusz MMAP-P0-100-A-2605.</figcaption></figure>
+<div class="rozw"><h3>Rozwiązanie</h3>
+<details class="rozwin"><summary>Pokaż rozwiązanie</summary>
+<ol class="kroki-m">
+<li><h4>Policz wszystkie liczby</h4>
+<div class="rachunek">
+<span class="m"><span class="c">|Ω|</span> <span class="c">= 5 · 5</span> <span class="c">= 25</span></span>
+</div>
+</li>
+<li><h4>Zamień warunek na prostszy</h4>
+<p>Każda z tych liczb jest parzysta. Wystarczy więc, żeby dzieliła się przez 3, czyli żeby suma cyfr dzieliła się przez 3.</p>
+</li>
+<li><h4>Wypisz pasujące liczby</h4>
+<div class="rachunek">
+<div class="wiersz">12, 18, 30, 36, 54, 72, 78, 90, 96</div>
+<span class="m"><span class="c">|A| = 9</span></span>
+</div>
+</li>
+<li><h4>Podziel</h4>
+<div class="rachunek">
+<span class="m"><span class="c">P(A) = <span class="ulamek"><span>9</span><span>25</span></span></span></span>
+</div>
+</li>
+</ol>
+<p class="odp">Odpowiedź: 9/25</p>
+</details>
+</div></article>
+
+<h2>Najczęstsze błędy</h2>
+<div class="uwaga"><ul class="bledy">
+<li><strong>Pominięta kolejność.</strong> Przy dwóch rzutach <span class="m"><span class="c">(2, 5)</span></span> i <span class="m"><span class="c">(5, 2)</span></span> liczysz osobno.</li>
+<li><strong>Zwracanie.</strong> „Bez zwracania” zmniejsza drugą liczbę o jeden, na górze i na dole ułamka.</li>
+<li><strong>Za mała omega.</strong> Liczb dwucyfrowych jest 90, a nie 99 ani 100.</li>
+<li><strong>Sam wynik na końcu.</strong> W zadaniu otwartym zapisz osobno <span class="m"><span class="c">|Ω|</span></span> i <span class="m"><span class="c">|A|</span></span>. Za to też są punkty.</li>
+</ul></div>
+
+<h2>Poćwicz sam</h2>
+<p>Dziewięć krótkich zadań po 1 punkcie i jedno zadanie na dowodzenie. Każde zadanie można sprawdzić tylko raz — najpierw policz na kartce.</p>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 1 <span class="punkty">(1 pkt)</span></h3>
+<p>Rzucamy raz symetryczną sześcienną kostką. Prawdopodobieństwo, że wypadnie liczba większa od 4, jest równe</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li><span class="m"><span class="c"><span class="ulamek"><span>1</span><span>6</span></span></span></span></li>
+<li data-poprawna><span class="m"><span class="c"><span class="ulamek"><span>1</span><span>3</span></span></span></span></li>
+<li><span class="m"><span class="c"><span class="ulamek"><span>1</span><span>2</span></span></span></span></li>
+<li><span class="m"><span class="c"><span class="ulamek"><span>2</span><span>3</span></span></span></span></li>
+</ol>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Pasują 5 i 6: <span class="m"><span class="c"><span class="ulamek"><span>2</span><span>6</span></span> = <span class="ulamek"><span>1</span><span>3</span></span></span></span>. Odpowiedź B.</p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 2 <span class="punkty">(1 pkt)</span></h3>
+<p>Rzucamy dwa razy kostką. Prawdopodobieństwo, że suma oczek jest równa 7, wynosi</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li><span class="m"><span class="c"><span class="ulamek"><span>7</span><span>36</span></span></span></span></li>
+<li><span class="m"><span class="c"><span class="ulamek"><span>1</span><span>12</span></span></span></span></li>
+<li data-poprawna><span class="m"><span class="c"><span class="ulamek"><span>1</span><span>6</span></span></span></span></li>
+<li><span class="m"><span class="c"><span class="ulamek"><span>1</span><span>7</span></span></span></span></li>
+</ol>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Pasuje 6 par: <span class="m"><span class="c">(1, 6)</span></span>, <span class="m"><span class="c">(2, 5)</span></span>, <span class="m"><span class="c">(3, 4)</span></span> i odwrotnie. <span class="m"><span class="c"><span class="ulamek"><span>6</span><span>36</span></span> = <span class="ulamek"><span>1</span><span>6</span></span></span></span>. Odpowiedź C.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 3 <span class="punkty">(1 pkt)</span></h3>
+<p>W urnie jest 6 kul białych i 14 czarnych. Losujemy jedną. Podaj prawdopodobieństwo wylosowania białej w postaci ułamka dziesiętnego.</p>
+<p class="wiersz-pol"><span class="m"><span class="c">P =</span></span> <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="0.3" aria-label="Prawdopodobieństwo"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c"><span class="ulamek"><span>6</span><span>20</span></span> = 0,3</span></span></p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 4 <span class="punkty">(1 pkt)</span></h3>
+<p>Prawdopodobieństwo wygranej w pewnej grze to 0,15. Podaj prawdopodobieństwo przegranej (nie ma remisów).</p>
+<p class="wiersz-pol"><span class="m"><span class="c">P =</span></span> <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="0.85" aria-label="Prawdopodobieństwo przegranej"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">1 − 0,15</span> <span class="c">= 0,85</span></span></p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 5 <span class="punkty">(1 pkt)</span></h3>
+<p>Ze zbioru liczb dwucyfrowych losujemy jedną. Prawdopodobieństwo, że jest podzielna przez 15, jest równe</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li data-poprawna><span class="m"><span class="c"><span class="ulamek"><span>6</span><span>90</span></span></span></span></li>
+<li><span class="m"><span class="c"><span class="ulamek"><span>6</span><span>99</span></span></span></span></li>
+<li><span class="m"><span class="c"><span class="ulamek"><span>7</span><span>90</span></span></span></span></li>
+<li><span class="m"><span class="c"><span class="ulamek"><span>5</span><span>90</span></span></span></span></li>
+</ol>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>15, 30, 45, 60, 75, 90, czyli 6 liczb. Odpowiedź A.</p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 6 <span class="punkty">(1 pkt)</span></h3>
+<p>Rzucamy trzy razy monetą. Prawdopodobieństwo, że wypadną dokładnie dwa orły, jest równe</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li><span class="m"><span class="c"><span class="ulamek"><span>1</span><span>4</span></span></span></span></li>
+<li data-poprawna><span class="m"><span class="c"><span class="ulamek"><span>3</span><span>8</span></span></span></span></li>
+<li><span class="m"><span class="c"><span class="ulamek"><span>1</span><span>2</span></span></span></span></li>
+<li><span class="m"><span class="c"><span class="ulamek"><span>2</span><span>3</span></span></span></span></li>
+</ol>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Pasują: OOR, ORO, ROO. <span class="m"><span class="c"><span class="ulamek"><span>3</span><span>8</span></span></span></span>. Odpowiedź B.</p></div>
+</section>
+
+<section class="zadanie" data-typ="pf"><h3>Zadanie 7 <span class="punkty">(1 pkt)</span></h3>
+<p>W pudełku jest 5 kul ponumerowanych od 1 do 5. Losujemy kolejno dwie bez zwracania. Oceń prawdziwość zdań. Punkt jest za obie poprawne odpowiedzi.</p>
+<ul class="zdania">
+<li data-odp="P"><span>Wszystkich możliwych wyników jest 20.</span></li>
+<li data-odp="F"><span>Prawdopodobieństwo, że obie liczby są nieparzyste, jest równe <span class="m"><span class="c"><span class="ulamek"><span>9</span><span>25</span></span></span></span>.</span></li>
+</ul>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Pierwsze zdanie jest prawdziwe: <span class="m"><span class="c">5 · 4 = 20</span></span>. Drugie jest fałszywe: <span class="m"><span class="c"><span class="ulamek"><span>3 · 2</span><span>20</span></span> = <span class="ulamek"><span>3</span><span>10</span></span></span></span>. Ułamek <span class="m"><span class="c"><span class="ulamek"><span>9</span><span>25</span></span></span></span> wyszedłby przy losowaniu ze zwracaniem.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 8 <span class="punkty">(1 pkt)</span></h3>
+<p>Rzucamy dwa razy kostką. Ile jest wyników, w których iloczyn oczek jest <strong>nieparzysty</strong>?</p>
+<p class="wiersz-pol">Liczba wyników: <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="9" aria-label="Liczba wyników sprzyjających"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Obie liczby muszą być nieparzyste: <span class="m"><span class="c">3 · 3 = 9</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 9 <span class="punkty">(1 pkt)</span></h3>
+<p>W klasie jest 12 dziewcząt i pewna liczba chłopców. Prawdopodobieństwo, że losowo wybrana osoba jest dziewczyną, wynosi 0,4. Ilu chłopców jest w tej klasie?</p>
+<p class="wiersz-pol">Liczba chłopców: <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="18" aria-label="Liczba chłopców"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c"><span class="ulamek"><span>12</span><span>n</span></span> = 0,4</span></span>, więc <span class="m"><span class="c">n = 30</span></span>. Chłopców jest <span class="m"><span class="c">30 − 12 = 18</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="otwarte"><h3>Zadanie 10 <span class="punkty">(na dowodzenie, bez punktów)</span></h3>
+<p>Rzucamy dwa razy symetryczną sześcienną kostką. Wykaż, że prawdopodobieństwo otrzymania dwóch różnych liczb oczek jest pięć razy większe niż prawdopodobieństwo otrzymania dwóch jednakowych.</p>
+<div class="podpowiedz"><span class="etykieta">Podpowiedź</span><p>Policz osobno wyniki jednakowe i różne. Wszystkich jest 36.</p></div>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Wszystkich wyników jest <span class="m"><span class="c">|Ω|</span> <span class="c">= 6 · 6</span> <span class="c">= 36</span></span>.</p><p>Jednakowe liczby dają pary <span class="m"><span class="c">(1, 1)</span></span>, <span class="m"><span class="c">(2, 2)</span></span>, …, <span class="m"><span class="c">(6, 6)</span></span>, czyli 6 wyników. Prawdopodobieństwo: <span class="m"><span class="c"><span class="ulamek"><span>6</span><span>36</span></span></span></span>.</p><p>Różne liczby daje <span class="m"><span class="c">36 − 6 = 30</span></span> wyników. Prawdopodobieństwo: <span class="m"><span class="c"><span class="ulamek"><span>30</span><span>36</span></span> = 5 · <span class="ulamek"><span>6</span><span>36</span></span></span></span>, co należało wykazać.</p></div>
+</section>
+
+<section class="podsumowanie" aria-label="Wynik">
+  <h2 style="margin-top: 0">Twój wynik</h2>
+  <p id="wynik" role="status" aria-live="polite">Włącz obsługę JavaScript w przeglądarce, aby sprawdzać odpowiedzi.</p>
+  <button type="button" class="przycisk drugi" id="od-nowa">Zacznij od nowa</button>
+</section>
+
+<p><a href="../index.html">Wróć do spisu lekcji</a></p>
+</main>
+
+<footer class="stopka-strony">
+  Zakres: podstawa programowa, dział XII „Rachunek prawdopodobieństwa i statystyka”, punkt 1.
+  Treści zadań maturalnych pochodzą z arkuszy Centralnej Komisji Egzaminacyjnej (egzaminy.gov.pl);
+  rozwiązania i komentarze są własne.
+</footer>
+
+<script src="../zadania.js"></script>
+</body>
+</html>

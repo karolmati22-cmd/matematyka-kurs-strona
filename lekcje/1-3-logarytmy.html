@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>1.3 Logarytmy — matura podstawowa z matematyki</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<!-- Plik zbudowany z narzedzia/tresci/1-3.txt - poprawki rób tam. -->
+
+<header class="pasek">
+  <div class="pasek-srodek">
+    <a class="marka" href="../index.html">Matura z matematyki — poziom podstawowy</a>
+    <span class="sciezka">Moduł 1. Liczby rzeczywiste</span>
+  </div>
+</header>
+
+<main>
+<p class="nadtytul">Lekcja 1.3</p>
+<h1>Logarytmy</h1>
+<p class="wstep">Logarytm brzmi groźnie, a jest tylko pytaniem o wykładnik. Zadanie z logarytmem za 1 punkt było w maju 2025, w marcu 2026, w maju 2026 i w grudniu 2026.</p>
+
+<h2>Co to jest logarytm</h2>
+<ul class="wzory">
+<li><span class="m"><span class="c">log<sub>a</sub> b = c</span></span>, gdy <span class="m"><span class="c">a<sup>c</sup> = b</span></span><small>„do jakiej potęgi trzeba podnieść <span class="m"><span class="c">a</span></span>, żeby dostać <span class="m"><span class="c">b</span></span>?”</small></li>
+<li><span class="m"><span class="c">log<sub>2</sub> 8 = 3</span></span>, bo <span class="m"><span class="c">2<sup>3</sup> = 8</span></span><small>podstawa stoi na dole</small></li>
+<li><span class="m"><span class="c">log<sub>5</sub> <span class="ulamek"><span>1</span><span>25</span></span> = −2</span></span>, bo <span class="m"><span class="c">5<sup>−2</sup> = <span class="ulamek"><span>1</span><span>25</span></span></span></span><small>wynik może być ujemny</small></li>
+<li><span class="m"><span class="c">log<sub>a</sub> 1 = 0</span></span>, <span class="m"><span class="c">log<sub>a</sub> a = 1</span></span><small>bo <span class="m"><span class="c">a<sup>0</sup> = 1</span></span> oraz <span class="m"><span class="c">a<sup>1</sup> = a</span></span></small></li>
+</ul>
+<p>Podstawa <span class="m"><span class="c">a</span></span> jest dodatnia i różna od 1, a liczba logarytmowana <span class="m"><span class="c">b</span></span> jest dodatnia. Zapis <span class="m"><span class="c">log 100</span></span> bez podstawy oznacza podstawę 10, więc <span class="m"><span class="c">log 100 = 2</span></span>.</p>
+
+<h2>Trzy wzory</h2>
+<ul class="wzory">
+<li><span class="m"><span class="c">log<sub>a</sub> x + log<sub>a</sub> y</span> <span class="c">= log<sub>a</sub> (x · y)</span></span><small>suma logarytmów to logarytm iloczynu</small></li>
+<li><span class="m"><span class="c">log<sub>a</sub> x − log<sub>a</sub> y</span> <span class="c">= log<sub>a</sub> <span class="ulamek"><span>x</span><span>y</span></span></span></span><small>różnica logarytmów to logarytm ilorazu</small></li>
+<li><span class="m"><span class="c">n · log<sub>a</sub> x</span> <span class="c">= log<sub>a</sub> x<sup>n</sup></span></span><small>liczbę sprzed logarytmu można wciągnąć jako potęgę</small></li>
+</ul>
+<p>Wszystkie działają tylko przy <strong>tej samej podstawie</strong>. Są też w tablicach.</p>
+<details class="rozwin"><summary><span>Skąd bierze się pierwszy wzór</span></summary>
+<p>Logarytm to wykładnik, a przy mnożeniu potęg wykładniki się dodaje.</p>
+<div class="przyklad"><ul class="kroki">
+<li><span class="m"><span class="c">log<sub>2</sub> 4 + log<sub>2</sub> 8</span> <span class="c">= 2 + 3</span> <span class="c">= 5</span></span></li>
+<li><span class="m"><span class="c">log<sub>2</sub> (4 · 8)</span> <span class="c">= log<sub>2</sub> 32</span> <span class="c">= 5</span></span></li>
+<li>To samo co <span class="m"><span class="c">2<sup>2</sup> · 2<sup>3</sup> = 2<sup>5</sup></span></span>, tylko zapisane inaczej.</li>
+</ul></div>
+</details>
+
+<h2>Zadania z matury — krok po kroku</h2>
+<p>Najpierw spróbuj rozwiązać zadanie samodzielnie, a potem porównaj z rozwiązaniem.</p>
+
+<article class="matura"><div class="matura-naglowek"><span>Matura, maj 2025 · zadanie 3</span><span class="ile-pkt">1 pkt</span></div>
+<figure class="wycinek-ramka"><img class="wycinek" src="obrazy/MMAP-2505-zadanie-3.png" width="968" height="231" alt="Zadanie 3. Liczba: logarytm o podstawie 3 ze 108 minus 2 razy logarytm o podstawie 3 z 2 jest równa: A. 3, B. 9, C. logarytm o podstawie 3 ze 104, D. 2 razy logarytm o podstawie 3 z 54."><figcaption>Treść zadania: Centralna Komisja Egzaminacyjna, arkusz MMAP-P0-100-A-2505.</figcaption></figure>
+<div class="rozw"><h3>Rozwiązanie</h3>
+<p class="pomysl"><strong>Pomysł:</strong> podstawy są takie same, więc zwijamy wszystko do jednego logarytmu. Najpierw trzeba pozbyć się dwójki przed logarytmem.</p>
+<ol class="kroki-m">
+<li><h4>Wciągnij dwójkę do potęgi</h4>
+<div class="rachunek">
+<span class="m"><span class="c">2 log<sub>3</sub> 2</span> <span class="c">= log<sub>3</sub> 2<sup>2</sup></span> <span class="c">= log<sub>3</sub> 4</span></span>
+</div>
+</li>
+<li><h4>Zamień różnicę na iloraz</h4>
+<div class="rachunek">
+<span class="m"><span class="c">log<sub>3</sub> 108 − log<sub>3</sub> 4</span> <span class="c">= log<sub>3</sub> <span class="ulamek"><span>108</span><span>4</span></span></span> <span class="c">= log<sub>3</sub> 27</span></span>
+</div>
+</li>
+<li><h4>Policz logarytm</h4>
+<div class="rachunek">
+<div class="wiersz"><span class="m"><span class="c">log<sub>3</sub> 27 = 3</span></span>, bo <span class="m"><span class="c">3<sup>3</sup> = 27</span></span></div>
+</div>
+</li>
+</ol>
+<p class="odp">Odpowiedź: A</p>
+<p class="blad-typowy"><strong>Uwaga na błąd.</strong> Różnica logarytmów to logarytm <strong>ilorazu</strong>, a nie różnicy. Odpowiedź C, czyli <span class="m"><span class="c">log<sub>3</sub> 104</span></span>, bierze się z odjęcia <span class="m"><span class="c">108 − 4</span></span>.</p>
+</div></article>
+
+<article class="matura"><div class="matura-naglowek"><span>Matura próbna, marzec 2026 · zadanie 4</span><span class="ile-pkt">1 pkt</span></div>
+<figure class="wycinek-ramka"><img class="wycinek" src="obrazy/MMAP-2601-zadanie-4.png" width="968" height="252" alt="Zadanie 4. Liczba: logarytm o podstawie 8 z pierwiastka piątego stopnia z 2 jest równa: A. jedna piętnasta, B. −15, C. trzy piąte, D. pięć trzecich."><figcaption>Treść zadania: Centralna Komisja Egzaminacyjna, arkusz MMAP-P0-100-2601.</figcaption></figure>
+<div class="rozw"><h3>Rozwiązanie</h3>
+<p class="pomysl"><strong>Pomysł:</strong> szukamy wykładnika, więc zapisujemy 8 i pierwiastek jako potęgi dwójki.</p>
+<ol class="kroki-m">
+<li><h4>Oznacz wynik i użyj definicji</h4>
+<div class="rachunek">
+<div class="wiersz"><span class="m"><span class="c">log<sub>8</sub> <sup>5</sup><span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>2</span> = c</span></span>, czyli <span class="m"><span class="c">8<sup>c</sup> = <sup>5</sup><span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>2</span></span></span></div>
+</div>
+</li>
+<li><h4>Zapisz wszystko jako potęgi dwójki</h4>
+<div class="rachunek">
+<span class="m"><span class="c">(2<sup>3</sup>)<sup>c</sup> = 2<sup><span class="ulamek"><span>1</span><span>5</span></span></sup></span></span>
+<span class="m"><span class="c">2<sup>3c</sup> = 2<sup><span class="ulamek"><span>1</span><span>5</span></span></sup></span></span>
+</div>
+</li>
+<li><h4>Porównaj wykładniki</h4>
+<div class="rachunek">
+<span class="m"><span class="c">3c = <span class="ulamek"><span>1</span><span>5</span></span></span></span>
+<span class="m"><span class="c">c = <span class="ulamek"><span>1</span><span>15</span></span></span></span>
+</div>
+</li>
+</ol>
+<p class="odp">Odpowiedź: A</p>
+<p class="inaczej"><strong>Wykluczanie odpowiedzi.</strong> <span class="m"><span class="c"><sup>5</sup><span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>2</span></span></span> jest trochę większe od 1, a znacznie mniejsze od 8. Wykładnik musi więc być małą liczbą dodatnią. Pasuje tylko <span class="m"><span class="c"><span class="ulamek"><span>1</span><span>15</span></span></span></span>, bo już <span class="m"><span class="c">8<sup><span class="ulamek"><span>3</span><span>5</span></span></sup></span></span> to około 3,5.</p>
+</div></article>
+
+<h2>Teraz Ty</h2>
+<p>Dwa zadania po jednym punkcie. W drugim przydaje się rozkład liczby 12 na czynniki.</p>
+
+<article class="matura"><div class="matura-naglowek"><span>Matura, maj 2026 · zadanie 4</span><span class="ile-pkt">1 pkt</span></div>
+<figure class="wycinek-ramka"><img class="wycinek" src="obrazy/MMAP-2605-zadanie-4.png" width="968" height="230" alt="Zadanie 4. Liczba: logarytm o podstawie 8 z 4 minus logarytm o podstawie 8 z 32 jest równa: A. −2, B. −1, C. 1, D. 2."><figcaption>Treść zadania: Centralna Komisja Egzaminacyjna, arkusz MMAP-P0-100-A-2605.</figcaption></figure>
+<div class="rozw"><h3>Rozwiązanie</h3>
+<details class="rozwin"><summary>Pokaż rozwiązanie</summary>
+<ol class="kroki-m">
+<li><h4>Zamień różnicę na iloraz</h4>
+<div class="rachunek">
+<span class="m"><span class="c">log<sub>8</sub> 4 − log<sub>8</sub> 32</span> <span class="c">= log<sub>8</sub> <span class="ulamek"><span>4</span><span>32</span></span></span> <span class="c">= log<sub>8</sub> <span class="ulamek"><span>1</span><span>8</span></span></span></span>
+</div>
+</li>
+<li><h4>Policz logarytm</h4>
+<div class="rachunek">
+<div class="wiersz"><span class="m"><span class="c">log<sub>8</sub> <span class="ulamek"><span>1</span><span>8</span></span> = −1</span></span>, bo <span class="m"><span class="c">8<sup>−1</sup> = <span class="ulamek"><span>1</span><span>8</span></span></span></span></div>
+</div>
+</li>
+</ol>
+<p class="odp">Odpowiedź: B</p>
+</details>
+</div></article>
+
+<article class="matura"><div class="matura-naglowek"><span>Matura próbna, grudzień 2026 · zadanie 4</span><span class="ile-pkt">1 pkt</span></div>
+<figure class="wycinek-ramka"><img class="wycinek" src="obrazy/MMAP-2612-zadanie-4.png" width="968" height="230" alt="Zadanie 4. Jeżeli logarytm o podstawie 2 z 3 jest równy m, to logarytm o podstawie 2 z 12 jest równy: A. 3m, B. 4m, C. m + 2, D. m + 4."><figcaption>Treść zadania: Centralna Komisja Egzaminacyjna, arkusz MMAP-P0-100-2612.</figcaption></figure>
+<div class="rozw"><h3>Rozwiązanie</h3>
+<details class="rozwin"><summary>Pokaż rozwiązanie</summary>
+<ol class="kroki-m">
+<li><h4>Rozłóż 12 na czynniki</h4>
+<p>Jednym z czynników ma być 3, bo jego logarytm znamy.</p>
+<div class="rachunek">
+<span class="m"><span class="c">log<sub>2</sub> 12</span> <span class="c">= log<sub>2</sub> (3 · 4)</span></span>
+</div>
+</li>
+<li><h4>Rozdziel na sumę</h4>
+<div class="rachunek">
+<span class="m"><span class="c">log<sub>2</sub> 3 + log<sub>2</sub> 4</span> <span class="c">= m + 2</span></span>
+</div>
+</li>
+</ol>
+<p class="odp">Odpowiedź: C</p>
+<p class="blad-typowy"><strong>Uwaga na błąd.</strong> Iloczyn pod logarytmem zamienia się na <strong>sumę</strong>, więc <span class="m zle-zapis"><span class="c">4m</span></span> to pułapka. Trzeba jeszcze policzyć <span class="m"><span class="c">log<sub>2</sub> 4 = 2</span></span>, a nie wpisać 4.</p>
+</details>
+</div></article>
+
+<h2>Najczęstsze błędy</h2>
+<div class="uwaga"><ul class="bledy">
+<li><strong>Dzielenie zamiast szukania wykładnika.</strong> <span class="m"><span class="c">log<sub>2</sub> 8 = 3</span></span>, a nie <span class="m zle-zapis"><span class="c">8 : 2 = 4</span></span>.</li>
+<li><strong>Logarytm sumy.</strong> <span class="m"><span class="c">log<sub>2</sub> (4 + 4)</span> <span class="c">= log<sub>2</sub> 8</span> <span class="c">= 3</span></span>. Nie ma wzoru, który rozdziela logarytm sumy.</li>
+<li><strong>Iloraz logarytmów.</strong> <span class="m"><span class="c"><span class="ulamek"><span>log<sub>2</sub> 16</span><span>log<sub>2</sub> 4</span></span></span> <span class="c">= <span class="ulamek"><span>4</span><span>2</span></span></span> <span class="c">= 2</span></span>. To <strong>nie</strong> jest <span class="m"><span class="c">log<sub>2</sub> 4</span></span> z powodu dzielenia <span class="m"><span class="c">16 : 4</span></span> — wzór dotyczy różnicy logarytmów, a nie ich ilorazu.</li>
+<li><strong>Zamienione miejsca.</strong> W <span class="m"><span class="c">log<sub>2</sub> 8 = 3</span></span> podstawą potęgi jest 2, a wynikiem potęgowania 8.</li>
+</ul></div>
+
+<h2>Poćwicz sam</h2>
+<p>Dziewięć krótkich zadań po 1 punkcie i jedno zadanie na dowodzenie. Każde zadanie można sprawdzić tylko raz — najpierw policz na kartce.</p>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 1 <span class="punkty">(1 pkt)</span></h3>
+<p>Oblicz <span class="m"><span class="c">log<sub>2</sub> 32</span></span>.</p>
+<p class="wiersz-pol">Wynik: <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="5" aria-label="Wynik"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">2<sup>5</sup> = 32</span></span>, więc wynik to 5.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 2 <span class="punkty">(1 pkt)</span></h3>
+<p>Oblicz <span class="m"><span class="c">log<sub>3</sub> <span class="ulamek"><span>1</span><span>9</span></span></span></span>.</p>
+<p class="wiersz-pol">Wynik: <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="-2" aria-label="Wynik"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">3<sup>−2</sup> = <span class="ulamek"><span>1</span><span>9</span></span></span></span>, więc wynik to <span class="m"><span class="c">−2</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 3 <span class="punkty">(1 pkt)</span></h3>
+<p>Liczba <span class="m"><span class="c">log<sub>6</sub> 4 + log<sub>6</sub> 9</span></span> jest równa</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li><span class="m"><span class="c">log<sub>6</sub> 13</span></span></li>
+<li>6</li>
+<li data-poprawna>2</li>
+<li>36</li>
+</ol>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">log<sub>6</sub> (4 · 9)</span> <span class="c">= log<sub>6</sub> 36</span> <span class="c">= 2</span></span>. Odpowiedź C.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 4 <span class="punkty">(1 pkt)</span></h3>
+<p>Oblicz <span class="m"><span class="c">log<sub>5</sub> 50 − log<sub>5</sub> 2</span></span>.</p>
+<p class="wiersz-pol">Wynik: <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="2" aria-label="Wynik"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">log<sub>5</sub> <span class="ulamek"><span>50</span><span>2</span></span></span> <span class="c">= log<sub>5</sub> 25</span> <span class="c">= 2</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 5 <span class="punkty">(1 pkt)</span></h3>
+<p>Liczba <span class="m"><span class="c">log<sub>4</sub> 2</span></span> jest równa</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li data-poprawna><span class="m"><span class="c"><span class="ulamek"><span>1</span><span>2</span></span></span></span></li>
+<li>2</li>
+<li><span class="m"><span class="c">−2</span></span></li>
+<li><span class="m"><span class="c">−<span class="ulamek"><span>1</span><span>2</span></span></span></span></li>
+</ol>
+<div class="podpowiedz"><span class="etykieta">Podpowiedź</span><p>Do jakiej potęgi podnieść 4, żeby dostać 2? Pomyśl o pierwiastku.</p></div>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">4<sup><span class="ulamek"><span>1</span><span>2</span></span></sup> = <span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>4</span> = 2</span></span>. Odpowiedź A.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 6 <span class="punkty">(1 pkt)</span></h3>
+<p>Oblicz <span class="m"><span class="c">2 log 5 + log 4</span></span>. Brak podstawy oznacza podstawę 10.</p>
+<p class="wiersz-pol">Wynik: <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="2" aria-label="Wynik"></span></p>
+<div class="podpowiedz"><span class="etykieta">Podpowiedź</span><p>Zacznij od wciągnięcia dwójki: <span class="m"><span class="c">2 log 5</span> <span class="c">= log 5<sup>2</sup></span></span>.</p></div>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">log 25 + log 4</span> <span class="c">= log 100</span> <span class="c">= 2</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 7 <span class="punkty">(1 pkt)</span></h3>
+<p>Jeżeli <span class="m"><span class="c">log<sub>3</sub> 2 = k</span></span>, to liczba <span class="m"><span class="c">log<sub>3</sub> 18</span></span> jest równa</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li><span class="m"><span class="c">9k</span></span></li>
+<li><span class="m"><span class="c">k + 9</span></span></li>
+<li><span class="m"><span class="c">2k</span></span></li>
+<li data-poprawna><span class="m"><span class="c">k + 2</span></span></li>
+</ol>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">log<sub>3</sub> (2 · 9)</span> <span class="c">= log<sub>3</sub> 2 + log<sub>3</sub> 9</span> <span class="c">= k + 2</span></span>. Odpowiedź D.</p></div>
+</section>
+
+<section class="zadanie" data-typ="pf"><h3>Zadanie 8 <span class="punkty">(1 pkt)</span></h3>
+<p>Oceń prawdziwość zdań. Punkt jest za obie poprawne odpowiedzi.</p>
+<ul class="zdania">
+<li data-odp="P"><span>Liczba <span class="m"><span class="c">log<sub>7</sub> 1</span></span> jest równa 0.</span></li>
+<li data-odp="F"><span><span class="m"><span class="c">log<sub>2</sub> (8 + 8)</span> <span class="c">= log<sub>2</sub> 8 + log<sub>2</sub> 8</span></span></span></li>
+</ul>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Pierwsze zdanie jest prawdziwe, bo <span class="m"><span class="c">7<sup>0</sup> = 1</span></span>. Drugie jest fałszywe: lewa strona to <span class="m"><span class="c">log<sub>2</sub> 16 = 4</span></span>, a prawa to <span class="m"><span class="c">3 + 3 = 6</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 9 <span class="punkty">(1 pkt)</span></h3>
+<p>Liczba <span class="m"><span class="c">x</span></span> spełnia warunek <span class="m"><span class="c">log<sub>2</sub> x = 6</span></span>. Podaj <span class="m"><span class="c">x</span></span>.</p>
+<p class="wiersz-pol"><span class="m"><span class="c">x =</span></span> <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="64" aria-label="Wartość x"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Z definicji <span class="m"><span class="c">x = 2<sup>6</sup> = 64</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="otwarte"><h3>Zadanie 10 <span class="punkty">(na dowodzenie, bez punktów)</span></h3>
+<p>Wykaż, że <span class="m">log<sub>2</sub> 12 + log<sub>2</sub> 6 − 2 log<sub>2</sub> 3 <span class="c">= 3</span></span>.</p>
+<div class="podpowiedz"><span class="etykieta">Podpowiedź</span><p>Zwiń lewą stronę do jednego logarytmu.</p></div>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">2 log<sub>2</sub> 3</span> <span class="c">= log<sub>2</sub> 3<sup>2</sup></span> <span class="c">= log<sub>2</sub> 9</span></span>.</p><p><span class="m"><span class="c">log<sub>2</sub> 12 + log<sub>2</sub> 6</span> <span class="c">= log<sub>2</sub> 72</span></span>, a <span class="m"><span class="c">log<sub>2</sub> 72 − log<sub>2</sub> 9</span> <span class="c">= log<sub>2</sub> <span class="ulamek"><span>72</span><span>9</span></span></span> <span class="c">= log<sub>2</sub> 8</span></span>.</p><p><span class="m"><span class="c">log<sub>2</sub> 8 = 3</span></span>, bo <span class="m"><span class="c">2<sup>3</sup> = 8</span></span>. Lewa strona jest więc równa prawej, co należało wykazać.</p></div>
+</section>
+
+<section class="podsumowanie" aria-label="Wynik">
+  <h2 style="margin-top: 0">Twój wynik</h2>
+  <p id="wynik" role="status" aria-live="polite">Włącz obsługę JavaScript w przeglądarce, aby sprawdzać odpowiedzi.</p>
+  <button type="button" class="przycisk drugi" id="od-nowa">Zacznij od nowa</button>
+</section>
+
+<p><a href="../index.html">Wróć do spisu lekcji</a></p>
+</main>
+
+<footer class="stopka-strony">
+  Zakres: podstawa programowa, dział I „Liczby rzeczywiste”, punkt 9.
+  Treści zadań maturalnych pochodzą z arkuszy Centralnej Komisji Egzaminacyjnej (egzaminy.gov.pl);
+  rozwiązania i komentarze są własne.
+</footer>
+
+<script src="../zadania.js"></script>
+</body>
+</html>

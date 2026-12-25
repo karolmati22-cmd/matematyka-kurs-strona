@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>1.6 Podzielność i reszty z dzielenia — dowody — matura podstawowa z matematyki</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<!-- Plik zbudowany z narzedzia/tresci/1-6.txt - poprawki rób tam. -->
+
+<header class="pasek">
+  <div class="pasek-srodek">
+    <a class="marka" href="../index.html">Matura z matematyki — poziom podstawowy</a>
+    <span class="sciezka">Moduł 1. Liczby rzeczywiste</span>
+  </div>
+</header>
+
+<main>
+<p class="nadtytul">Lekcja 1.6</p>
+<h1>Podzielność i reszty z dzielenia — dowody</h1>
+<p class="wstep">Dowód z podzielności to zwykle 2 punkty i zawsze ten sam pomysł: zapisać liczbę jako iloczyn, w którym widać dzielnik. Tu poznasz zapis, który do tego wystarcza.</p>
+
+<h2>Jak zapisać liczbę</h2>
+<ul class="wzory">
+<li><span class="m"><span class="c">2n</span></span><small>liczba parzysta (<span class="m"><span class="c">n</span></span> to dowolna liczba całkowita)</small></li>
+<li><span class="m"><span class="c">2n + 1</span></span><small>liczba nieparzysta</small></li>
+<li><span class="m"><span class="c">n</span></span>, <span class="m"><span class="c">n + 1</span></span>, <span class="m"><span class="c">n + 2</span></span><small>kolejne liczby całkowite</small></li>
+<li><span class="m"><span class="c">5m + 4</span></span><small>liczba, która przy dzieleniu przez 5 daje resztę 4</small></li>
+<li><span class="m"><span class="c">x</span> <span class="c">= y · q + r</span></span><small>dzielenie z resztą: <span class="m"><span class="c">q</span></span> to iloraz, <span class="m"><span class="c">r</span></span> to reszta, <span class="m"><span class="c">0 ≤ r &lt; y</span></span></small></li>
+</ul>
+<p><strong>Liczba jest podzielna przez 10</strong>, gdy da się ją zapisać jako <span class="m"><span class="c">10 · k</span></span>, gdzie <span class="m"><span class="c">k</span></span> jest liczbą <strong>całkowitą</strong>. To zdanie jest sercem każdego dowodu.</p>
+
+<h2>Dwie obserwacje, które skracają dowody</h2>
+<ul class="wzory">
+<li><span class="m"><span class="c">n(n + 1)</span></span> jest parzyste<small>z dwóch kolejnych liczb jedna jest parzysta</small></li>
+<li><span class="m"><span class="c">n(n + 1)(n + 2)</span></span> dzieli się przez 6<small>z trzech kolejnych jedna dzieli się przez 3 i co najmniej jedna przez 2</small></li>
+</ul>
+
+<h2>Zadania z matury — krok po kroku</h2>
+<p>Najpierw spróbuj rozwiązać zadanie samodzielnie, a potem porównaj z rozwiązaniem.</p>
+
+<article class="matura"><div class="matura-naglowek"><span>Matura próbna, grudzień 2026 · zadanie 25</span><span class="ile-pkt">2 pkt</span></div>
+<figure class="wycinek-ramka"><img class="wycinek" src="obrazy/MMAP-2612-zadanie-25.png" width="968" height="131" alt="Zadanie 25. Wykaż, że dla każdej liczby całkowitej k, która przy dzieleniu przez 5 daje resztę 4, liczba 2k² + 8 jest podzielna przez 10."><figcaption>Treść zadania: Centralna Komisja Egzaminacyjna, arkusz MMAP-P0-100-2612.</figcaption></figure>
+<div class="rozw"><h3>Rozwiązanie</h3>
+<p class="pomysl"><strong>Pomysł:</strong> zapisujemy <span class="m"><span class="c">k</span></span> jako <span class="m"><span class="c">5m + 4</span></span>, wstawiamy i wyłączamy 10 przed nawias.</p>
+<ol class="kroki-m">
+<li><h4>Zapisz założenie wzorem</h4>
+<p>Reszta 4 przy dzieleniu przez 5 oznacza, że dla pewnej liczby całkowitej <span class="m"><span class="c">m</span></span>:</p>
+<div class="rachunek">
+<span class="m"><span class="c">k = 5m + 4</span></span>
+</div>
+</li>
+<li><h4>Wstaw do wyrażenia</h4>
+<div class="rachunek">
+<span class="m"><span class="c">2k<sup>2</sup> + 8</span> <span class="c">= 2(5m + 4)<sup>2</sup> + 8</span></span>
+</div>
+</li>
+<li><h4>Podnieś do kwadratu i uporządkuj</h4>
+<div class="rachunek">
+<span class="m"><span class="c">2(25m<sup>2</sup> + 40m + 16) + 8</span></span>
+<span class="m"><span class="c">50m<sup>2</sup> + 80m + 40</span></span>
+</div>
+</li>
+<li><h4>Wyłącz 10 przed nawias</h4>
+<div class="rachunek">
+<span class="m"><span class="c">10(5m<sup>2</sup> + 8m + 4)</span></span>
+</div>
+</li>
+<li><h4>Napisz wniosek</h4>
+<p>Liczba <span class="m"><span class="c">5m<sup>2</sup> + 8m + 4</span></span> jest całkowita, bo <span class="m"><span class="c">m</span></span> jest całkowite. Zatem <span class="m"><span class="c">2k<sup>2</sup> + 8</span></span> jest iloczynem liczby 10 i liczby całkowitej, czyli jest podzielna przez 10. To kończy dowód.</p>
+</li>
+</ol>
+<p class="blad-typowy"><strong>Uwaga na błąd.</strong> Sprawdzenie kilku liczb, np. <span class="m"><span class="c">k = 4</span></span>, <span class="m"><span class="c">k = 9</span></span>, <span class="m"><span class="c">k = 14</span></span>, <strong>nie jest dowodem</strong>. Pokazuje tylko, że twierdzenie działa dla tych trzech.</p>
+</div></article>
+
+<article class="matura"><div class="matura-naglowek"><span>Matura próbna, marzec 2026 · zadanie 1</span><span class="ile-pkt">1 pkt</span></div>
+<figure class="wycinek-ramka"><img class="wycinek" src="obrazy/MMAP-2601-zadanie-1.png" width="968" height="367" alt="Zadanie 1. Liczby x oraz y są całkowite i dodatnie. W wyniku dzielenia x przez y otrzymano iloraz 20 i resztę 26. Liczba x przez y jest równa: A. 26 plus 20 przez x, B. 26 plus 20 przez y, C. 20 plus 26 przez x, D. 20 plus 26 przez y."><figcaption>Treść zadania: Centralna Komisja Egzaminacyjna, arkusz MMAP-P0-100-2601.</figcaption></figure>
+<div class="rozw"><h3>Rozwiązanie</h3>
+<p class="pomysl"><strong>Pomysł:</strong> zapisujemy dzielenie z resztą wzorem i dzielimy obie strony przez <span class="m"><span class="c">y</span></span>.</p>
+<ol class="kroki-m">
+<li><h4>Zapisz dzielenie z resztą</h4>
+<div class="rachunek">
+<span class="m"><span class="c">x</span> <span class="c">= 20 · y + 26</span></span>
+</div>
+</li>
+<li><h4>Podziel przez y</h4>
+<div class="rachunek">
+<span class="m"><span class="c"><span class="ulamek"><span>x</span><span>y</span></span></span> <span class="c">= <span class="ulamek"><span>20y + 26</span><span>y</span></span></span> <span class="c">= 20 + <span class="ulamek"><span>26</span><span>y</span></span></span></span>
+</div>
+</li>
+</ol>
+<p class="odp">Odpowiedź: D</p>
+<p class="inaczej"><strong>Na liczbach.</strong> Weź <span class="m"><span class="c">y = 30</span></span>. Wtedy <span class="m"><span class="c">x</span> <span class="c">= 600 + 26</span> <span class="c">= 626</span></span> i <span class="m"><span class="c"><span class="ulamek"><span>626</span><span>30</span></span></span> <span class="c">= 20 + <span class="ulamek"><span>26</span><span>30</span></span></span></span>.</p>
+</div></article>
+
+<h2>Teraz Ty</h2>
+<p>W tym zadaniu nie wolno liczyć całej liczby — ma ponad 20 cyfr. Połącz potęgi tak, żeby powstała dziesiątka.</p>
+
+<article class="matura"><div class="matura-naglowek"><span>Matura, maj 2026 · zadanie 5</span><span class="ile-pkt">1 pkt</span></div>
+<figure class="wycinek-ramka"><img class="wycinek" src="obrazy/MMAP-2605-zadanie-5.png" width="968" height="312" alt="Zadanie 5. Oceń: liczba naturalna 4 do dwunastej razy 5 do dwudziestej czwartej jest podzielna przez 20; ta liczba jest w zapisie dziesiętnym liczbą 25-cyfrową."><figcaption>Treść zadania: Centralna Komisja Egzaminacyjna, arkusz MMAP-P0-100-A-2605.</figcaption></figure>
+<div class="rozw"><h3>Rozwiązanie</h3>
+<details class="rozwin"><summary>Pokaż rozwiązanie</summary>
+<ol class="kroki-m">
+<li><h4>Zapisz jako potęgę dziesiątki</h4>
+<div class="rachunek">
+<span class="m"><span class="c">4<sup>12</sup> · 5<sup>24</sup></span> <span class="c">= (2<sup>2</sup>)<sup>12</sup> · 5<sup>24</sup></span> <span class="c">= 2<sup>24</sup> · 5<sup>24</sup></span> <span class="c">= 10<sup>24</sup></span></span>
+</div>
+</li>
+<li><h4>Pierwsze zdanie</h4>
+<div class="rachunek">
+<span class="m"><span class="c">10<sup>24</sup></span> <span class="c">= 100 · 10<sup>22</sup></span> <span class="c">= 20 · 5 · 10<sup>22</sup></span></span>
+</div>
+<p>Liczba dzieli się przez 20, więc zdanie jest <strong>prawdziwe</strong>.</p>
+</li>
+<li><h4>Drugie zdanie</h4>
+<p><span class="m"><span class="c">10<sup>24</sup></span></span> to jedynka i 24 zera, czyli razem 25 cyfr. Zdanie jest <strong>prawdziwe</strong>.</p>
+</li>
+</ol>
+<p class="odp">Odpowiedź: P, P</p>
+<p class="blad-typowy"><strong>Uwaga na błąd.</strong> <span class="m"><span class="c">10<sup>2</sup> = 100</span></span> ma trzy cyfry, a nie dwie. Liczba <span class="m"><span class="c">10<sup>n</sup></span></span> ma <span class="m"><span class="c">n + 1</span></span> cyfr.</p>
+</details>
+</div></article>
+<p>Dowody z maja 2025 i maja 2026, w których wyłącza się przed nawias, są w lekcji 2.2.</p>
+<details class="rozwin"><summary><span>Dłuższy przykład z podstawy programowej: kwadrat nie daje reszty 3</span></summary>
+<p>Wykaż, że kwadrat liczby całkowitej przy dzieleniu przez 4 nigdy nie daje reszty 3.</p>
+<div class="przyklad"><ul class="kroki">
+<li>Liczba całkowita jest parzysta albo nieparzysta. Sprawdzamy oba przypadki.</li>
+<li>Parzysta: <span class="m"><span class="c">(2n)<sup>2</sup> = 4n<sup>2</sup></span></span>, reszta 0.</li>
+<li>Nieparzysta: <span class="m"><span class="c">(2n + 1)<sup>2</sup></span> <span class="c">= 4n<sup>2</sup> + 4n + 1</span> <span class="c">= 4(n<sup>2</sup> + n) + 1</span></span>, reszta 1.</li>
+<li class="wynik-przykladu">Reszta jest równa 0 albo 1, więc nigdy 3.</li>
+</ul></div>
+</details>
+
+<h2>Najczęstsze błędy</h2>
+<div class="uwaga"><ul class="bledy">
+<li><strong>Dowód na przykładach.</strong> Podstawienie kilku liczb nie zastępuje rachunku na literach.</li>
+<li><strong>Ta sama litera w dwóch rolach.</strong> Gdy <span class="m"><span class="c">k = 5m + 4</span></span>, nie pisz <span class="m zle-zapis"><span class="c">k = 5k + 4</span></span>. Wprowadź nową literę.</li>
+<li><strong>Brak zdania o liczbie całkowitej.</strong> Samo <span class="m"><span class="c">10(5m<sup>2</sup> + 8m + 4)</span></span> to jeszcze nie koniec. Dopisz, że w nawiasie jest liczba całkowita.</li>
+<li><strong>Dwie różne liczby nieparzyste.</strong> Zapis <span class="m"><span class="c">2n + 1</span></span> i <span class="m"><span class="c">2n + 1</span></span> oznacza dwa razy tę samą liczbę. Dla dwóch dowolnych użyj <span class="m"><span class="c">2n + 1</span></span> i <span class="m"><span class="c">2m + 1</span></span>.</li>
+</ul></div>
+
+<h2>Poćwicz sam</h2>
+<p>Dziewięć krótkich zadań po 1 punkcie i jedno zadanie na dowodzenie. Każde zadanie można sprawdzić tylko raz — najpierw policz na kartce.</p>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 1 <span class="punkty">(1 pkt)</span></h3>
+<p>Podaj resztę z dzielenia liczby 47 przez 6.</p>
+<p class="wiersz-pol">Reszta: <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="5" aria-label="Reszta"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">47</span> <span class="c">= 6 · 7 + 5</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 2 <span class="punkty">(1 pkt)</span></h3>
+<p>Liczbę, która przy dzieleniu przez 7 daje resztę 3, można zapisać jako</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li><span class="m"><span class="c">3m + 7</span></span></li>
+<li><span class="m"><span class="c">7m − 3</span></span></li>
+<li data-poprawna><span class="m"><span class="c">7m + 3</span></span></li>
+<li><span class="m"><span class="c"><span class="ulamek"><span>m</span><span>7</span></span> + 3</span></span></li>
+</ol>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Wielokrotność siódemki i jeszcze 3. Odpowiedź C.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 3 <span class="punkty">(1 pkt)</span></h3>
+<p>Przy dzieleniu pewnej liczby przez 9 otrzymano iloraz 12 i resztę 4. Jaka to liczba?</p>
+<p class="wiersz-pol">Liczba: <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="112" aria-label="Szukana liczba"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">9 · 12 + 4</span> <span class="c">= 112</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 4 <span class="punkty">(1 pkt)</span></h3>
+<p>Suma trzech kolejnych liczb całkowitych <span class="m"><span class="c">n</span></span>, <span class="m"><span class="c">n + 1</span></span>, <span class="m"><span class="c">n + 2</span></span> jest zawsze podzielna przez</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li data-poprawna>3</li>
+<li>2</li>
+<li>6</li>
+<li>9</li>
+</ol>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">n + n + 1 + n + 2</span> <span class="c">= 3n + 3</span> <span class="c">= 3(n + 1)</span></span>. Odpowiedź A.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 5 <span class="punkty">(1 pkt)</span></h3>
+<p>Liczba <span class="m"><span class="c">a</span></span> przy dzieleniu przez 5 daje resztę 2. Jaką resztę z dzielenia przez 5 daje liczba <span class="m"><span class="c">3a</span></span>?</p>
+<p class="wiersz-pol">Reszta: <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="1" aria-label="Reszta"></span></p>
+<div class="podpowiedz"><span class="etykieta">Podpowiedź</span><p>Zapisz <span class="m"><span class="c">a = 5m + 2</span></span> i pomnóż przez 3.</p></div>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">3(5m + 2)</span> <span class="c">= 15m + 6</span> <span class="c">= 5(3m + 1) + 1</span></span>, więc reszta jest równa 1.</p></div>
+</section>
+
+<section class="zadanie" data-typ="pf"><h3>Zadanie 6 <span class="punkty">(1 pkt)</span></h3>
+<p>Oceń prawdziwość zdań dla każdej liczby całkowitej <span class="m"><span class="c">n</span></span>. Punkt jest za obie poprawne odpowiedzi.</p>
+<ul class="zdania">
+<li data-odp="P"><span>Liczba <span class="m"><span class="c">n<sup>2</sup> + n</span></span> jest parzysta.</span></li>
+<li data-odp="F"><span>Liczba <span class="m"><span class="c">4n + 2</span></span> jest podzielna przez 4.</span></li>
+</ul>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Pierwsze zdanie jest prawdziwe: <span class="m"><span class="c">n<sup>2</sup> + n</span> <span class="c">= n(n + 1)</span></span> to iloczyn dwóch kolejnych liczb. Drugie jest fałszywe: <span class="m"><span class="c">4n + 2</span></span> daje przy dzieleniu przez 4 resztę 2.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 7 <span class="punkty">(1 pkt)</span></h3>
+<p>Ile zer ma na końcu liczba <span class="m"><span class="c">2<sup>7</sup> · 5<sup>9</sup></span></span>?</p>
+<p class="wiersz-pol">Zer: <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="7" aria-label="Liczba zer"></span></p>
+<div class="podpowiedz"><span class="etykieta">Podpowiedź</span><p>Każda para <span class="m"><span class="c">2 · 5</span></span> daje jedno zero.</p></div>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">2<sup>7</sup> · 5<sup>7</sup> · 5<sup>2</sup></span> <span class="c">= 25 · 10<sup>7</sup></span></span>, więc zer jest 7.</p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 8 <span class="punkty">(1 pkt)</span></h3>
+<p>Dla każdej liczby całkowitej <span class="m"><span class="c">n</span></span> liczba <span class="m"><span class="c">(n + 3)<sup>2</sup> − n<sup>2</sup></span></span> jest podzielna przez</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li>2</li>
+<li data-poprawna>3</li>
+<li>6</li>
+<li>9</li>
+</ol>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">n<sup>2</sup> + 6n + 9 − n<sup>2</sup></span> <span class="c">= 6n + 9</span> <span class="c">= 3(2n + 3)</span></span>. Dla <span class="m"><span class="c">n = 0</span></span> jest to 9, więc nie dzieli się przez 2 ani 6, a dla <span class="m"><span class="c">n = 1</span></span> jest to 15, które nie dzieli się przez 9. Odpowiedź B.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 9 <span class="punkty">(1 pkt)</span></h3>
+<p>Dzisiaj jest środa. Jaki dzień tygodnia będzie za 100 dni? Wpisz numer dnia (poniedziałek to 1, niedziela to 7).</p>
+<p class="wiersz-pol">Numer dnia: <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="5" aria-label="Numer dnia tygodnia"></span></p>
+<div class="podpowiedz"><span class="etykieta">Podpowiedź</span><p>Ważna jest tylko reszta z dzielenia 100 przez 7.</p></div>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">100</span> <span class="c">= 7 · 14 + 2</span></span>, więc po pełnych tygodniach zostają 2 dni. Środa i dwa dni to piątek, czyli 5.</p></div>
+</section>
+
+<section class="zadanie" data-typ="otwarte"><h3>Zadanie 10 <span class="punkty">(na dowodzenie, bez punktów)</span></h3>
+<p>Wykaż, że różnica kwadratów dwóch kolejnych liczb nieparzystych jest podzielna przez 8.</p>
+<div class="podpowiedz"><span class="etykieta">Podpowiedź</span><p>Dwie kolejne liczby nieparzyste to <span class="m"><span class="c">2n + 1</span></span> oraz <span class="m"><span class="c">2n + 3</span></span>.</p></div>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">(2n + 3)<sup>2</sup> − (2n + 1)<sup>2</sup></span> = 4n<sup>2</sup> + 12n + 9 − (4n<sup>2</sup> + 4n + 1)</span>.</p><p>Po uporządkowaniu: <span class="m"><span class="c">8n + 8</span> <span class="c">= 8(n + 1)</span></span>.</p><p>Liczba <span class="m"><span class="c">n + 1</span></span> jest całkowita, więc różnica jest wielokrotnością ósemki. W odwrotnej kolejności odejmowania zmienia się tylko znak. To kończy dowód.</p></div>
+</section>
+
+<section class="podsumowanie" aria-label="Wynik">
+  <h2 style="margin-top: 0">Twój wynik</h2>
+  <p id="wynik" role="status" aria-live="polite">Włącz obsługę JavaScript w przeglądarce, aby sprawdzać odpowiedzi.</p>
+  <button type="button" class="przycisk drugi" id="od-nowa">Zacznij od nowa</button>
+</section>
+
+<p><a href="../index.html">Wróć do spisu lekcji</a></p>
+</main>
+
+<footer class="stopka-strony">
+  Zakres: podstawa programowa, dział I „Liczby rzeczywiste”, punkt 2.
+  Treści zadań maturalnych pochodzą z arkuszy Centralnej Komisji Egzaminacyjnej (egzaminy.gov.pl);
+  rozwiązania i komentarze są własne.
+</footer>
+
+<script src="../zadania.js"></script>
+</body>
+</html>

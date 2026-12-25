@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>8.5 Trygonometria w figurach płaskich — matura podstawowa z matematyki</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<!-- Plik zbudowany z narzedzia/tresci/8-5.txt - poprawki rób tam. -->
+
+<header class="pasek">
+  <div class="pasek-srodek">
+    <a class="marka" href="../index.html">Matura z matematyki — poziom podstawowy</a>
+    <span class="sciezka">Moduł 8. Planimetria</span>
+  </div>
+</header>
+
+<main>
+<p class="nadtytul">Lekcja 8.5</p>
+<h1>Trygonometria w figurach płaskich</h1>
+<p class="wstep">Gdy w zadaniu jest figura i kąt, prawie zawsze pomaga ten sam ruch: dorysuj wysokość, żeby powstał trójkąt prostokątny, i użyj sinusa, cosinusa albo tangensa.</p>
+
+<h2>Trzy kroki</h2>
+<ul class="wzory">
+<li>1. Dorysuj wysokość<small>powstaje trójkąt prostokątny ze znanym kątem</small></li>
+<li>2. Wybierz funkcję<small>taką, w której jest bok znany i bok szukany</small></li>
+<li>3. Policz resztę<small>pole, obwód albo drugi odcinek</small></li>
+</ul>
+<p>Jeżeli znasz przeciwprostokątną, użyj sinusa albo cosinusa. Jeżeli masz same przyprostokątne, użyj tangensa.</p>
+
+<h2>Przykład 1: trapez z kątem</h2>
+<p>Trapez równoramienny ma krótszą podstawę 5, ramię 8 i kąt ostry 60°. Oblicz pole.</p>
+<svg class="rysunek" style="max-width: 317px" viewBox="0 0 302 185" role="img" aria-label="Trapez równoramienny o krótszej podstawie 5, ramieniu 8 i kącie ostrym 60 stopni"><polygon points="26.0,159.2 276.0,159.2 199.1,26.0 102.9,26.0" fill="#ccfbf1" stroke="#0f766e" stroke-width="2.2" stroke-linejoin="round"/><g stroke="#0f766e" stroke-width="2.2" stroke-linecap="round"><line x1="102.9" y1="26.0" x2="102.9" y2="159.2" stroke-dasharray="5 4"/><path d="M102.9 148.2 L113.9 148.2 L113.9 159.2" fill="none" stroke="#c2410c" stroke-width="1.5"/><path d="M50.0 159.2 A24 24 0 0 0 38.0 138.4" fill="none" stroke="#c2410c" stroke-width="1.8"/><line x1="26.0" y1="159.2" x2="102.9" y2="26.0"/><line x1="102.9" y1="26.0" x2="199.1" y2="26.0"/></g><g font-family="Cambria Math, Cambria, Times New Roman, serif" font-size="16" text-anchor="middle" stroke="#ffffff" stroke-width="3" paint-order="stroke"><text x="88.9" y="97.6" fill="#9a3412" >h</text><text x="59.8" y="144.7" fill="#9a3412" >60°</text><text x="52.7" y="91.1" fill="#9a3412" >8</text><text x="151.0" y="18.0" fill="#9a3412" >5</text><text x="13.3" y="170.1" fill="#134e4a" font-style="italic">A</text><text x="289.0" y="169.4" fill="#134e4a" font-style="italic">B</text><text x="207.3" y="19.6" fill="#134e4a" font-style="italic">C</text><text x="96.9" y="18.4" fill="#134e4a" font-style="italic">D</text></g></svg>
+<div class="przyklad"><ul class="kroki">
+<li><span class="m"><span class="c">h</span> <span class="c">= 8 · sin 60°</span> <span class="c">= 4<span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>3</span></span></span></li>
+<li>Odcinek obok wysokości: <span class="m"><span class="c">8 · cos 60°</span> <span class="c">= 4</span></span></li>
+<li>Dłuższa podstawa: <span class="m"><span class="c">4 + 5 + 4</span> <span class="c">= 13</span></span></li>
+<li class="wynik-przykladu"><span class="m"><span class="c">P</span> <span class="c">= <span class="ulamek"><span>13 + 5</span><span>2</span></span> · 4<span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>3</span></span> <span class="c">= 36<span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>3</span></span></span></li>
+</ul></div>
+
+<h2>Przykład 2: romb z kątem</h2>
+<p>Romb ma bok 6 i kąt ostry 30°.</p>
+<div class="przyklad"><ul class="kroki">
+<li><span class="m"><span class="c">h</span> <span class="c">= 6 · sin 30°</span> <span class="c">= 3</span></span></li>
+<li class="wynik-przykladu"><span class="m"><span class="c">P</span> <span class="c">= 6 · 3</span> <span class="c">= 18</span></span></li>
+</ul></div>
+<p>Ogólnie pole równoległoboku i rombu to</p>
+<ul class="wzory">
+<li><span class="m"><span class="c">P</span> <span class="c">= a · b · sin α</span></span><small><span class="m"><span class="c">a</span></span> i <span class="m"><span class="c">b</span></span> to sąsiednie boki, <span class="m"><span class="c">α</span></span> to kąt między nimi</small></li>
+</ul>
+<details class="rozwin"><summary><span>Przykład 3: kąt w prostokącie</span></summary>
+<p>Prostokąt ma boki 5 i 12. Pod jakim kątem przekątna jest nachylona do dłuższego boku?</p>
+<div class="przyklad"><ul class="kroki">
+<li><span class="m"><span class="c">tg α</span> <span class="c">= <span class="ulamek"><span>5</span><span>12</span></span> ≈ 0,4167</span></span></li>
+</ul></div>
+<p>W tablicach maturalnych szukamy najbliższej wartości w kolumnie tangensa.</p>
+<div class="przyklad"><ul class="kroki">
+<li class="wynik-przykladu"><span class="m"><span class="c">α ≈ 23°</span></span></li>
+</ul></div>
+</details>
+
+<h2>Zadanie na wzór maturalnych — krok po kroku</h2>
+<p>W ostatnich arkuszach CKE takie zadania pojawiały się głównie z trójkątem (lekcje 7.1 i 7.3). To ćwiczenie jest ułożone na ich wzór.</p>
+<details class="rozwin"><summary><span>Trójkąt <span class="m"><span class="c">ABC</span></span> ma bok <span class="m"><span class="c">|AC| = 10</span></span>, kąt przy <span class="m"><span class="c">A</span></span> równy 30° i kąt przy <span class="m"><span class="c">B</span></span> równy 45°. Oblicz długość boku <span class="m"><span class="c">AB</span></span>.</span></summary>
+<svg class="rysunek" style="max-width: 317px" viewBox="0 0 302 144" role="img" aria-label="Trójkąt ABC z wysokością CD, kąt przy A 30 stopni, kąt przy B 45 stopni, bok AC równy 10"><polygon points="26.0,117.5 276.0,117.5 184.5,26.0" fill="#ccfbf1" stroke="#0f766e" stroke-width="2.2" stroke-linejoin="round"/><g stroke="#0f766e" stroke-width="2.2" stroke-linecap="round"><line x1="184.5" y1="26.0" x2="184.5" y2="117.5" stroke-dasharray="5 4"/><path d="M184.5 106.5 L195.5 106.5 L195.5 117.5" fill="none" stroke="#c2410c" stroke-width="1.5"/><path d="M50.0 117.5 A24 24 0 0 0 46.8 105.5" fill="none" stroke="#c2410c" stroke-width="1.8"/><path d="M259.0 100.5 A24 24 0 0 0 252.0 117.5" fill="none" stroke="#c2410c" stroke-width="1.8"/><line x1="26.0" y1="117.5" x2="184.5" y2="26.0"/></g><g font-family="Cambria Math, Cambria, Times New Roman, serif" font-size="16" text-anchor="middle" stroke="#ffffff" stroke-width="3" paint-order="stroke"><text x="63.7" y="112.4" fill="#9a3412" >30°</text><text x="240.0" y="107.6" fill="#9a3412" >45°</text><text x="98.2" y="65.5" fill="#9a3412" >10</text><text x="12.2" y="124.7" fill="#134e4a" font-style="italic">A</text><text x="289.7" y="125.4" fill="#134e4a" font-style="italic">B</text><text x="187.8" y="17.4" fill="#134e4a" font-style="italic">C</text><text x="192.8" y="133.8" fill="#134e4a" font-style="italic">D</text></g></svg>
+<p>Wysokość <span class="m"><span class="c">CD</span></span> dzieli trójkąt na dwa prostokątne.</p>
+<div class="przyklad"><ul class="kroki">
+<li><span class="m"><span class="c">|CD|</span> <span class="c">= 10 · sin 30°</span> <span class="c">= 5</span></span></li>
+<li><span class="m"><span class="c">|AD|</span> <span class="c">= 10 · cos 30°</span> <span class="c">= 5<span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>3</span></span></span></li>
+<li><span class="m"><span class="c">tg 45°</span> <span class="c">= <span class="ulamek"><span>|CD|</span><span>|DB|</span></span></span> <span class="c">= 1</span></span>, więc <span class="m"><span class="c">|DB| = 5</span></span></li>
+<li class="wynik-przykladu"><span class="m"><span class="c">|AB|</span> <span class="c">= 5<span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>3</span> + 5</span></span></li>
+</ul></div>
+</details>
+
+<h2>Teraz Ty</h2>
+<details class="rozwin"><summary><span>Równoległobok ma boki 8 i 5, a jego pole jest równe 20. Wyznacz miarę kąta ostrego.</span></summary>
+<div class="przyklad"><ul class="kroki">
+<li><span class="m"><span class="c">8 · 5 · sin α</span> <span class="c">= 20</span></span></li>
+<li><span class="m"><span class="c">sin α = <span class="ulamek"><span>1</span><span>2</span></span></span></span></li>
+<li class="wynik-przykladu"><span class="m"><span class="c">α = 30°</span></span></li>
+</ul></div>
+<p>Kąt rozwarty tego równoległoboku ma 150° i ten sam sinus.</p>
+</details>
+
+<h2>Najczęstsze błędy</h2>
+<div class="uwaga"><ul class="bledy">
+<li><strong>Sinus przy złym boku.</strong> Wysokość leży naprzeciw kąta przy podstawie, więc to sinus. Odcinek podstawy leży przy kącie, więc to cosinus.</li>
+<li><strong>Jeden trójkąt zamiast dwóch.</strong> W trapezie równoramiennym odcinek z boku pojawia się po obu stronach.</li>
+<li><strong>Kąt przepisany w złe miejsce.</strong> Wysokość z wierzchołka dzieli też kąt przy tym wierzchołku. Policz nowe kąty od nowa.</li>
+<li><strong>Zaokrąglanie w trakcie.</strong> Zostaw <span class="m"><span class="c"><span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>3</span></span></span> do końca. Przybliżaj tylko wtedy, gdy każą.</li>
+</ul></div>
+
+<h2>Poćwicz sam</h2>
+<p>Dziewięć krótkich zadań po 1 punkcie i jedno dłuższe na koniec. Każde zadanie można sprawdzić tylko raz — najpierw policz na kartce.</p>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 1 <span class="punkty">(1 pkt)</span></h3>
+<p>Romb ma bok 10 i kąt ostry 30°. Oblicz jego pole.</p>
+<p class="wiersz-pol">Pole: <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="50" aria-label="Pole rombu"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">10 · 10 · sin 30°</span> <span class="c">= 50</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 2 <span class="punkty">(1 pkt)</span></h3>
+<p>Równoległobok ma boki 6 i 4 i kąt 60°. Jego pole jest równe</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li>24</li>
+<li>12</li>
+<li data-poprawna><span class="m"><span class="c">12<span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>3</span></span></span></li>
+<li><span class="m"><span class="c">24<span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>3</span></span></span></li>
+</ol>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">6 · 4 · <span class="ulamek"><span><span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>3</span></span><span>2</span></span></span> <span class="c">= 12<span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>3</span></span></span>. Odpowiedź C.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 3 <span class="punkty">(1 pkt)</span></h3>
+<p>Przekątna prostokąta ma długość 12 i tworzy z dłuższym bokiem kąt 30°. Podaj długość krótszego boku.</p>
+<svg class="rysunek" style="max-width: 317px" viewBox="0 0 302 196" role="img" aria-label="Prostokąt ABCD z przekątną AC o długości 12 nachyloną pod kątem 30 stopni do boku AB"><polygon points="26.0,170.4 276.0,170.4 276.0,26.0 26.0,26.0" fill="#ccfbf1" stroke="#0f766e" stroke-width="2.2" stroke-linejoin="round"/><g stroke="#0f766e" stroke-width="2.2" stroke-linecap="round"><line x1="26.0" y1="170.4" x2="276.0" y2="26.0"/><path d="M50.0 170.4 A24 24 0 0 0 46.8 158.4" fill="none" stroke="#c2410c" stroke-width="1.8"/></g><g font-family="Cambria Math, Cambria, Times New Roman, serif" font-size="16" text-anchor="middle" stroke="#ffffff" stroke-width="3" paint-order="stroke"><text x="63.7" y="165.3" fill="#9a3412" >30°</text><text x="131.9" y="91.2" fill="#9a3412" >12</text><text x="13.9" y="182.4" fill="#134e4a" font-style="italic">A</text><text x="288.1" y="182.4" fill="#134e4a" font-style="italic">B</text><text x="288.1" y="24.0" fill="#134e4a" font-style="italic">C</text><text x="13.9" y="24.0" fill="#134e4a" font-style="italic">D</text></g></svg>
+<p class="wiersz-pol">Długość: <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="6" aria-label="Krótszy bok"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Krótszy bok leży naprzeciw kąta 30°: <span class="m"><span class="c">12 · sin 30°</span> <span class="c">= 6</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 4 <span class="punkty">(1 pkt)</span></h3>
+<p>Trójkąt równoramienny ma ramię 8 i kąt przy podstawie 30°. Jego podstawa ma długość</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li>8</li>
+<li><span class="m"><span class="c">4<span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>3</span></span></span></li>
+<li data-poprawna><span class="m"><span class="c">8<span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>3</span></span></span></li>
+<li>16</li>
+</ol>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Połowa podstawy: <span class="m"><span class="c">8 · cos 30°</span> <span class="c">= 4<span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>3</span></span></span>. Cała: <span class="m"><span class="c">8<span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>3</span></span></span>. Odpowiedź C.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 5 <span class="punkty">(1 pkt)</span></h3>
+<p>Trapez prostokątny ma podstawy 12 i 7, a kąt ostry 45°. Podaj jego wysokość.</p>
+<svg class="rysunek" style="max-width: 317px" viewBox="0 0 302 156" role="img" aria-label="Trapez prostokątny o podstawach 12 i 7 i kącie ostrym 45 stopni"><polygon points="26.0,130.2 276.0,130.2 171.8,26.0 26.0,26.0" fill="#ccfbf1" stroke="#0f766e" stroke-width="2.2" stroke-linejoin="round"/><g stroke="#0f766e" stroke-width="2.2" stroke-linecap="round"><line x1="171.8" y1="26.0" x2="171.8" y2="130.2" stroke-dasharray="5 4"/><path d="M26.0 119.2 L37.0 119.2 L37.0 130.2" fill="none" stroke="#c2410c" stroke-width="1.5"/><path d="M259.0 113.2 A24 24 0 0 0 252.0 130.2" fill="none" stroke="#c2410c" stroke-width="1.8"/><line x1="26.0" y1="130.2" x2="276.0" y2="130.2"/><line x1="26.0" y1="26.0" x2="171.8" y2="26.0"/></g><g font-family="Cambria Math, Cambria, Times New Roman, serif" font-size="16" text-anchor="middle" stroke="#ffffff" stroke-width="3" paint-order="stroke"><text x="185.8" y="83.1" fill="#9a3412" >h</text><text x="240.0" y="120.2" fill="#9a3412" >45°</text><text x="151.0" y="148.2" fill="#9a3412" >12</text><text x="98.9" y="18.0" fill="#9a3412" >7</text><text x="12.9" y="140.2" fill="#134e4a" font-style="italic">A</text><text x="289.4" y="139.1" fill="#134e4a" font-style="italic">B</text><text x="179.0" y="19.0" fill="#134e4a" font-style="italic">C</text><text x="13.9" y="24.0" fill="#134e4a" font-style="italic">D</text></g></svg>
+<p class="wiersz-pol"><span class="m"><span class="c">h =</span></span> <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="5" aria-label="Wysokość"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Odcinek podstawy pod skośnym ramieniem: <span class="m"><span class="c">12 − 7 = 5</span></span>. <span class="m"><span class="c">tg 45°</span> <span class="c">= <span class="ulamek"><span>h</span><span>5</span></span></span> <span class="c">= 1</span></span>, więc <span class="m"><span class="c">h = 5</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 6 <span class="punkty">(1 pkt)</span></h3>
+<p>Trójkąt ma boki 12 i 15, a sinus kąta między nimi jest równy 0,4. Oblicz pole.</p>
+<p class="wiersz-pol">Pole: <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="36" aria-label="Pole trójkąta"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c"><span class="ulamek"><span>1</span><span>2</span></span> · 12 · 15 · 0,4</span> <span class="c">= 36</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="pf"><h3>Zadanie 7 <span class="punkty">(1 pkt)</span></h3>
+<p>Oceń prawdziwość zdań. Punkt jest za obie poprawne odpowiedzi.</p>
+<ul class="zdania">
+<li data-odp="P"><span>Ze wszystkich rombów o boku 5 największe pole ma kwadrat.</span></li>
+<li data-odp="F"><span>Romb o boku 5 i kącie 60° ma pole 25.</span></li>
+</ul>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Pierwsze zdanie jest prawdziwe: pole to <span class="m"><span class="c">25 sin α</span></span>, a sinus jest największy dla 90°. Drugie jest fałszywe: <span class="m"><span class="c">25 · <span class="ulamek"><span><span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>3</span></span><span>2</span></span></span></span> to około 21,7.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 8 <span class="punkty">(1 pkt)</span></h3>
+<p>Latawiec jest na sznurku o długości 50 m, który tworzy z ziemią kąt 37°. Przyjmij <span class="m"><span class="c">sin 37°</span> <span class="c">= 0,6</span></span>. Na jakiej wysokości jest latawiec?</p>
+<p class="wiersz-pol">Wysokość w metrach: <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="30" aria-label="Wysokość latawca"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">50 · 0,6</span> <span class="c">= 30</span></span> m.</p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 9 <span class="punkty">(1 pkt)</span></h3>
+<p>Trójkąt równoboczny ma pole <span class="m"><span class="c">9<span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>3</span></span></span>. Jego bok ma długość</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li>3</li>
+<li data-poprawna>6</li>
+<li>9</li>
+<li>36</li>
+</ol>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c"><span class="ulamek"><span>a<sup>2</sup><span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>3</span></span><span>4</span></span> = 9<span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>3</span></span></span>, więc <span class="m"><span class="c">a<sup>2</sup> = 36</span></span> i <span class="m"><span class="c">a = 6</span></span>. Odpowiedź B.</p></div>
+</section>
+
+<section class="zadanie" data-typ="otwarte"><h3>Zadanie 10 <span class="punkty">(na kartce, bez punktów)</span></h3>
+<p>Z punktu <span class="m"><span class="c">A</span></span> widać szczyt wieży pod kątem 30°, a z punktu <span class="m"><span class="c">B</span></span>, położonego o 40 m bliżej, pod kątem 60°. Oblicz wysokość wieży.</p>
+<svg class="rysunek" style="max-width: 317px" viewBox="0 0 302 196" role="img" aria-label="Wieża CD widziana z punktów A i B pod kątami 30 i 60 stopni, odległość AB to 40 metrów"><g stroke="#0f766e" stroke-width="2.2" stroke-linecap="round"><line x1="26.0" y1="170.3" x2="276.0" y2="170.3"/><line x1="276.0" y1="170.3" x2="276.0" y2="26.0"/><line x1="26.0" y1="170.3" x2="276.0" y2="26.0"/><line x1="192.7" y1="170.3" x2="276.0" y2="26.0"/><path d="M276.0 159.3 L265.0 159.3 L265.0 170.3" fill="none" stroke="#c2410c" stroke-width="1.5"/><path d="M50.0 170.3 A24 24 0 0 0 46.8 158.3" fill="none" stroke="#c2410c" stroke-width="1.8"/><path d="M216.7 170.3 A24 24 0 0 0 204.7 149.5" fill="none" stroke="#c2410c" stroke-width="1.8"/><line x1="26.0" y1="170.3" x2="192.7" y2="170.3"/></g><g font-family="Cambria Math, Cambria, Times New Roman, serif" font-size="16" text-anchor="middle" stroke="#ffffff" stroke-width="3" paint-order="stroke"><text x="290.0" y="103.2" fill="#9a3412" >h</text><text x="63.7" y="165.2" fill="#9a3412" >30°</text><text x="226.4" y="155.8" fill="#9a3412" >60°</text><text x="109.3" y="188.3" fill="#9a3412" >40</text><text x="12.3" y="178.3" fill="#134e4a" font-style="italic">A</text><text x="192.7" y="189.3" fill="#134e4a" font-style="italic">B</text><text x="288.8" y="180.9" fill="#134e4a" font-style="italic">C</text><text x="284.5" y="19.9" fill="#134e4a" font-style="italic">D</text></g></svg>
+<div class="podpowiedz"><span class="etykieta">Podpowiedź</span><p>Oznacz odległość punktu <span class="m"><span class="c">B</span></span> od wieży przez <span class="m"><span class="c">x</span></span> i zapisz dwa tangensy.</p></div>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Z punktu <span class="m"><span class="c">B</span></span>: <span class="m"><span class="c">tg 60° = <span class="ulamek"><span>h</span><span>x</span></span></span></span>, więc <span class="m"><span class="c">h = x<span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>3</span></span></span>.</p><p>Z punktu <span class="m"><span class="c">A</span></span>: <span class="m"><span class="c">tg 30°</span> <span class="c">= <span class="ulamek"><span>h</span><span>x + 40</span></span></span> <span class="c">= <span class="ulamek"><span><span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>3</span></span><span>3</span></span></span></span>, więc <span class="m"><span class="c">3h</span> <span class="c">= <span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>3</span>(x + 40)</span></span>.</p><p>Podstawiamy: <span class="m"><span class="c">3x<span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>3</span></span> <span class="c">= <span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>3</span>(x + 40)</span></span>, czyli <span class="m"><span class="c">3x = x + 40</span></span> i <span class="m"><span class="c">x = 20</span></span>.</p><p><span class="m"><span class="c">h = 20<span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>3</span></span></span>, czyli około 34,6 m.</p></div>
+</section>
+
+<section class="podsumowanie" aria-label="Wynik">
+  <h2 style="margin-top: 0">Twój wynik</h2>
+  <p id="wynik" role="status" aria-live="polite">Włącz obsługę JavaScript w przeglądarce, aby sprawdzać odpowiedzi.</p>
+  <button type="button" class="przycisk drugi" id="od-nowa">Zacznij od nowa</button>
+</section>
+
+<p><a href="../index.html">Wróć do spisu lekcji</a></p>
+</main>
+
+<footer class="stopka-strony">
+  Zakres: podstawa programowa, dział VIII „Planimetria”, punkt 12.
+  Treści zadań maturalnych pochodzą z arkuszy Centralnej Komisji Egzaminacyjnej (egzaminy.gov.pl);
+  rozwiązania i komentarze są własne.
+</footer>
+
+<script src="../zadania.js"></script>
+</body>
+</html>

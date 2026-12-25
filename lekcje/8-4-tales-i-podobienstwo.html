@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>8.4 Twierdzenie Talesa i podobieństwo — matura podstawowa z matematyki</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<!-- Plik zbudowany z narzedzia/tresci/8-4.txt - poprawki rób tam. -->
+
+<header class="pasek">
+  <div class="pasek-srodek">
+    <a class="marka" href="../index.html">Matura z matematyki — poziom podstawowy</a>
+    <span class="sciezka">Moduł 8. Planimetria</span>
+  </div>
+</header>
+
+<main>
+<p class="nadtytul">Lekcja 8.4</p>
+<h1>Twierdzenie Talesa i podobieństwo</h1>
+<p class="wstep">Figury podobne mają ten sam kształt, tylko inny rozmiar, jak zdjęcie i jego powiększenie. Wszystkie długości zmieniają się wtedy tyle samo razy. Najważniejsze: dobrze dobrać boki w pary.</p>
+
+<h2>Twierdzenie Talesa</h2>
+<svg class="rysunek" style="max-width: 317px" viewBox="0 0 302 202" role="img" aria-label="Kąt o wierzchołku O przecięty dwiema prostymi równoległymi AC i BD"><g stroke="#0f766e" stroke-width="2.2" stroke-linecap="round"><line x1="26.0" y1="176.0" x2="276.0" y2="176.0"/><line x1="26.0" y1="176.0" x2="213.5" y2="26.0"/><line x1="168.9" y1="176.0" x2="133.1" y2="90.3"/><line x1="276.0" y1="176.0" x2="213.5" y2="26.0"/></g><g font-family="Cambria Math, Cambria, Times New Roman, serif" font-size="16" text-anchor="middle" stroke="#ffffff" stroke-width="3" paint-order="stroke"><text x="12.8" y="185.5" fill="#134e4a" font-style="italic">O</text><text x="170.4" y="194.9" fill="#134e4a" font-style="italic">A</text><text x="288.9" y="186.4" fill="#134e4a" font-style="italic">B</text><text x="124.5" y="84.3" fill="#134e4a" font-style="italic">C</text><text x="219.6" y="18.4" fill="#134e4a" font-style="italic">D</text></g></svg>
+<p>Jeśli proste <span class="m"><span class="c">AC</span></span> i <span class="m"><span class="c">BD</span></span> są <strong>równoległe</strong>, to</p>
+<ul class="wzory">
+<li><span class="m"><span class="c"><span class="ulamek"><span>|OA|</span><span>|OB|</span></span> = <span class="ulamek"><span>|OC|</span><span>|OD|</span></span></span></span><small>odcinki na jednym ramieniu mają się do siebie tak jak na drugim</small></li>
+<li><span class="m"><span class="c"><span class="ulamek"><span>|OA|</span><span>|OB|</span></span> = <span class="ulamek"><span>|AC|</span><span>|BD|</span></span></span></span><small>odcinki na prostych równoległych liczy się zawsze <strong>od wierzchołka</strong> <span class="m"><span class="c">O</span></span></small></li>
+</ul>
+
+<h2>Trójkąty podobne</h2>
+<ul class="wzory">
+<li>kąt, kąt<small>wystarczą dwie pary równych kątów, żeby trójkąty były podobne</small></li>
+<li>bok, bok, bok<small>albo trzy pary boków w tym samym stosunku</small></li>
+<li>bok, kąt, bok<small>albo dwie pary boków w tym samym stosunku i równe kąty między nimi</small></li>
+</ul>
+<p><strong>Kolejność liter jest ważna.</strong> Gdy trójkąt <span class="m"><span class="c">ABC</span></span> jest podobny do <span class="m"><span class="c">KLM</span></span>, to <span class="m"><span class="c">A</span></span> odpowiada <span class="m"><span class="c">K</span></span>, <span class="m"><span class="c">B</span></span> odpowiada <span class="m"><span class="c">L</span></span>, a <span class="m"><span class="c">C</span></span> odpowiada <span class="m"><span class="c">M</span></span>.</p>
+<div class="przyklad"><ul class="kroki">
+<li><span class="m"><span class="c"><span class="ulamek"><span>|AB|</span><span>|KL|</span></span></span> <span class="c">= <span class="ulamek"><span>|BC|</span><span>|LM|</span></span></span> <span class="c">= <span class="ulamek"><span>|AC|</span><span>|KM|</span></span></span></span></li>
+</ul></div>
+
+<h2>Skala podobieństwa</h2>
+<ul class="wzory">
+<li>długości: razy <span class="m"><span class="c">k</span></span><small>boki, wysokości, promienie, <strong>obwód</strong></small></li>
+<li>pola: razy <span class="m"><span class="c">k<sup>2</sup></span></span><small>przy skali 3 pole rośnie 9 razy</small></li>
+</ul>
+
+<h2>Zadania z matury — krok po kroku</h2>
+<p>Najpierw spróbuj rozwiązać zadanie samodzielnie, a potem porównaj z rozwiązaniem.</p>
+
+<article class="matura"><div class="matura-naglowek"><span>Matura, maj 2026 · zadanie 20</span><span class="ile-pkt">1 pkt</span></div>
+<figure class="wycinek-ramka"><img class="wycinek" src="obrazy/MMAP-2605-zadanie-20.png" width="968" height="914" alt="Zadanie 20. Proste równoległe k i l są przecięte prostymi m i n, które przecinają się między nimi w punkcie O. Prosta m przecina k w A i l w C, prosta n przecina k w D i l w B. |OA| = 12, |OB| = 6, |OC| = 8. Odcinek OD ma długość: A. 4, B. 9, C. 10, D. 16."><figcaption>Treść zadania: Centralna Komisja Egzaminacyjna, arkusz MMAP-P0-100-A-2605.</figcaption></figure>
+<div class="rozw"><h3>Rozwiązanie</h3>
+<p class="pomysl"><strong>Pomysł:</strong> trójkąty <span class="m"><span class="c">OAD</span></span> i <span class="m"><span class="c">OCB</span></span> są podobne, bo mają równe kąty. Trzeba tylko dobrać pary boków.</p>
+<ol class="kroki-m">
+<li><h4>Dobierz pary</h4>
+<p><span class="m"><span class="c">A</span></span> i <span class="m"><span class="c">C</span></span> leżą na jednej prostej <span class="m"><span class="c">m</span></span>, więc <span class="m"><span class="c">OA</span></span> odpowiada <span class="m"><span class="c">OC</span></span>. <span class="m"><span class="c">D</span></span> i <span class="m"><span class="c">B</span></span> leżą na prostej <span class="m"><span class="c">n</span></span>, więc <span class="m"><span class="c">OD</span></span> odpowiada <span class="m"><span class="c">OB</span></span>.</p>
+<div class="rachunek">
+<span class="m"><span class="c"><span class="ulamek"><span>|OD|</span><span>|OB|</span></span> = <span class="ulamek"><span>|OA|</span><span>|OC|</span></span></span></span>
+</div>
+</li>
+<li><h4>Wstaw liczby</h4>
+<div class="rachunek">
+<span class="m"><span class="c"><span class="ulamek"><span>|OD|</span><span>6</span></span> = <span class="ulamek"><span>12</span><span>8</span></span></span></span>
+<span class="m"><span class="c">|OD| = 9</span></span>
+</div>
+</li>
+</ol>
+<p class="odp">Odpowiedź: B</p>
+<p class="blad-typowy"><strong>Uwaga na błąd.</strong> Odwrócenie jednego z ułamków daje <span class="m"><span class="c">6 · <span class="ulamek"><span>8</span><span>12</span></span> = 4</span></span>, czyli odpowiedź A. Trójkąt <span class="m"><span class="c">OAD</span></span> jest większy, więc <span class="m"><span class="c">OD</span></span> musi być dłuższe od <span class="m"><span class="c">OB</span></span>.</p>
+</div></article>
+
+<article class="matura"><div class="matura-naglowek"><span>Matura, maj 2025 · zadanie 20</span><span class="ile-pkt">1 pkt</span></div>
+<figure class="wycinek-ramka"><img class="wycinek" src="obrazy/MMAP-2505-zadanie-20.png" width="968" height="753" alt="Zadanie 20. W trójkącie równoramiennym ABC |AC| = |BC| = 4 i |AB| = 3. Na boku BC wybrano taki punkt D, że trójkąty ABC i BDA są podobne. Odcinek BD ma długość: A. 2, B. 2,25, C. 2,5, D. 3."><figcaption>Treść zadania: Centralna Komisja Egzaminacyjna, arkusz MMAP-P0-100-A-2505.</figcaption></figure>
+<div class="rozw"><h3>Rozwiązanie</h3>
+<p class="pomysl"><strong>Pomysł:</strong> kolejność liter w zapisie podobieństwa mówi, które boki są parami.</p>
+<ol class="kroki-m">
+<li><h4>Ustal pary wierzchołków</h4>
+<div class="rachunek">
+<div class="wiersz"><span class="m"><span class="c">A → B</span></span>, <span class="m"><span class="c">B → D</span></span>, <span class="m"><span class="c">C → A</span></span></div>
+</div>
+</li>
+<li><h4>Zapisz pary boków</h4>
+<p>Bok <span class="m"><span class="c">AB</span></span> odpowiada <span class="m"><span class="c">BD</span></span>, a bok <span class="m"><span class="c">CA</span></span> odpowiada <span class="m"><span class="c">AB</span></span>.</p>
+<div class="rachunek">
+<span class="m"><span class="c"><span class="ulamek"><span>|BD|</span><span>|AB|</span></span> = <span class="ulamek"><span>|AB|</span><span>|CA|</span></span></span></span>
+</div>
+</li>
+<li><h4>Wstaw liczby</h4>
+<div class="rachunek">
+<span class="m"><span class="c"><span class="ulamek"><span>|BD|</span><span>3</span></span> = <span class="ulamek"><span>3</span><span>4</span></span></span></span>
+<span class="m"><span class="c">|BD|</span> <span class="c">= <span class="ulamek"><span>9</span><span>4</span></span></span> <span class="c">= 2,25</span></span>
+</div>
+</li>
+</ol>
+<p class="odp">Odpowiedź: B</p>
+<p class="inaczej"><strong>Bez liter.</strong> Mały trójkąt <span class="m"><span class="c">BDA</span></span> też jest równoramienny: ma ramiona 3 i podstawę <span class="m"><span class="c">BD</span></span>. Duży ma ramiona 4 i podstawę 3. Stosunek podstawy do ramienia musi być ten sam.</p>
+</div></article>
+
+<h2>Teraz Ty</h2>
+<p>Znasz stosunek pól. Skala podobieństwa to jego pierwiastek.</p>
+
+<article class="matura"><div class="matura-naglowek"><span>Matura próbna, grudzień 2026 · zadanie 17</span><span class="ile-pkt">1 pkt</span></div>
+<figure class="wycinek-ramka"><img class="wycinek" src="obrazy/MMAP-2612-zadanie-17.png" width="968" height="328" alt="Zadanie 17. Trapez T1, o polu 10 i obwodzie 20, jest podobny do trapezu T2. Pole trapezu T2 jest równe 90. Obwód trapezu T2 jest równy: A. 60, B. 100, C. 180, D. 1620."><figcaption>Treść zadania: Centralna Komisja Egzaminacyjna, arkusz MMAP-P0-100-2612.</figcaption></figure>
+<div class="rozw"><h3>Rozwiązanie</h3>
+<details class="rozwin"><summary>Pokaż rozwiązanie</summary>
+<ol class="kroki-m">
+<li><h4>Skala podobieństwa</h4>
+<div class="rachunek">
+<span class="m"><span class="c">k<sup>2</sup> = <span class="ulamek"><span>90</span><span>10</span></span> = 9</span></span>
+<span class="m"><span class="c">k = 3</span></span>
+</div>
+</li>
+<li><h4>Obwód</h4>
+<p>Obwód to długość, więc mnożymy przez <span class="m"><span class="c">k</span></span>, a nie przez <span class="m"><span class="c">k<sup>2</sup></span></span>.</p>
+<div class="rachunek">
+<span class="m"><span class="c">3 · 20 = 60</span></span>
+</div>
+</li>
+</ol>
+<p class="odp">Odpowiedź: A</p>
+<p class="blad-typowy"><strong>Uwaga na błąd.</strong> Odpowiedź C to <span class="m"><span class="c">9 · 20 = 180</span></span>, czyli obwód pomnożony przez stosunek pól.</p>
+</details>
+</div></article>
+
+<h2>Najczęstsze błędy</h2>
+<div class="uwaga"><ul class="bledy">
+<li><strong>Pomylone pary boków.</strong> Wypisz je z kolejności liter albo z równych kątów, zanim zapiszesz ułamki.</li>
+<li><strong>Tales na prostych równoległych.</strong> <span class="m"><span class="c"><span class="ulamek"><span>|AC|</span><span>|BD|</span></span></span></span> to nie <span class="m"><span class="c"><span class="ulamek"><span>|OA|</span><span>|AB|</span></span></span></span>, tylko <span class="m"><span class="c"><span class="ulamek"><span>|OA|</span><span>|OB|</span></span></span></span>.</li>
+<li><strong>Pole razy k.</strong> Pole zmienia się <span class="m"><span class="c">k<sup>2</sup></span></span> razy.</li>
+<li><strong>Brak sprawdzenia równoległości.</strong> Bez niej twierdzenia Talesa użyć nie wolno.</li>
+</ul></div>
+
+<h2>Poćwicz sam</h2>
+<p>Dziewięć krótkich zadań po 1 punkcie i jedno zadanie na dowodzenie. Każde zadanie można sprawdzić tylko raz — najpierw policz na kartce.</p>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 1 <span class="punkty">(1 pkt)</span></h3>
+<p>Proste <span class="m"><span class="c">AC</span></span> i <span class="m"><span class="c">BD</span></span> przecinają ramiona kąta o wierzchołku <span class="m"><span class="c">O</span></span> i są równoległe. <span class="m"><span class="c">|OA| = 4</span></span>, <span class="m"><span class="c">|OB| = 10</span></span>, <span class="m"><span class="c">|OC| = 6</span></span>. Podaj długość <span class="m"><span class="c">OD</span></span>.</p>
+<p class="wiersz-pol"><span class="m"><span class="c">|OD| =</span></span> <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="15" aria-label="Długość odcinka OD"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c"><span class="ulamek"><span>4</span><span>10</span></span> = <span class="ulamek"><span>6</span><span>|OD|</span></span></span></span>, więc <span class="m"><span class="c">|OD| = 15</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 2 <span class="punkty">(1 pkt)</span></h3>
+<p>Trójkąty są podobne. Boki pierwszego to 3, 5, 6, a najdłuższy bok drugiego ma 18. Podaj obwód drugiego trójkąta.</p>
+<p class="wiersz-pol">Obwód: <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="42" aria-label="Obwód"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Skala: <span class="m"><span class="c">18 : 6 = 3</span></span>. Obwód: <span class="m"><span class="c">14 · 3 = 42</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 3 <span class="punkty">(1 pkt)</span></h3>
+<p>Figury są podobne w skali 4. Większa ma pole 80. Mniejsza ma pole</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li>20</li>
+<li data-poprawna>5</li>
+<li>320</li>
+<li>16</li>
+</ol>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">80 : 4<sup>2</sup></span> <span class="c">= 80 : 16</span> <span class="c">= 5</span></span>. Odpowiedź B.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 4 <span class="punkty">(1 pkt)</span></h3>
+<p>Człowiek o wzroście 1,8 m rzuca cień 2,4 m. W tym samym momencie drzewo rzuca cień 12 m. Ile metrów ma drzewo?</p>
+<p class="wiersz-pol">Wysokość: <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="9" aria-label="Wysokość drzewa"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c"><span class="ulamek"><span>h</span><span>12</span></span></span> <span class="c">= <span class="ulamek"><span>1,8</span><span>2,4</span></span></span> <span class="c">= 0,75</span></span>, więc <span class="m"><span class="c">h = 9</span></span> m.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 5 <span class="punkty">(1 pkt)</span></h3>
+<p>W trójkącie <span class="m"><span class="c">ABC</span></span> odcinek <span class="m"><span class="c">DE</span></span> jest równoległy do <span class="m"><span class="c">AB</span></span>, punkt <span class="m"><span class="c">D</span></span> leży na <span class="m"><span class="c">AC</span></span>, a <span class="m"><span class="c">E</span></span> na <span class="m"><span class="c">BC</span></span>. <span class="m"><span class="c">|CD| = 4</span></span>, <span class="m"><span class="c">|DA| = 6</span></span>, <span class="m"><span class="c">|AB| = 15</span></span>. Podaj długość <span class="m"><span class="c">DE</span></span>.</p>
+<svg class="rysunek" style="max-width: 317px" viewBox="0 0 302 185" role="img" aria-label="Trójkąt ABC z odcinkiem DE równoległym do podstawy AB"><polygon points="26.0,159.3 276.0,159.3 109.3,26.0" fill="#ccfbf1" stroke="#0f766e" stroke-width="2.2" stroke-linejoin="round"/><g stroke="#0f766e" stroke-width="2.2" stroke-linecap="round"><line x1="76.0" y1="79.3" x2="176.0" y2="79.3"/><line x1="26.0" y1="159.3" x2="276.0" y2="159.3"/></g><g font-family="Cambria Math, Cambria, Times New Roman, serif" font-size="16" text-anchor="middle" stroke="#ffffff" stroke-width="3" paint-order="stroke"><text x="126.0" y="71.3" fill="#9a3412" >?</text><text x="151.0" y="177.3" fill="#9a3412" >15</text><text x="13.7" y="171.1" fill="#134e4a" font-style="italic">A</text><text x="289.0" y="169.6" fill="#134e4a" font-style="italic">B</text><text x="105.2" y="17.6" fill="#134e4a" font-style="italic">C</text><text x="62.9" y="79.4" fill="#134e4a" font-style="italic">D</text><text x="188.6" y="78.1" fill="#134e4a" font-style="italic">E</text></g></svg>
+<p class="wiersz-pol"><span class="m"><span class="c">|DE| =</span></span> <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="6" aria-label="Długość odcinka DE"></span></p>
+<div class="podpowiedz"><span class="etykieta">Podpowiedź</span><p>Liczymy od wierzchołka <span class="m"><span class="c">C</span></span>: <span class="m"><span class="c">|CA| = 4 + 6</span></span>.</p></div>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c"><span class="ulamek"><span>|DE|</span><span>15</span></span> = <span class="ulamek"><span>4</span><span>10</span></span></span></span>, więc <span class="m"><span class="c">|DE| = 6</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 6 <span class="punkty">(1 pkt)</span></h3>
+<p>Trójkąt prostokątny ma kąt 35°. Podobny do niego jest trójkąt prostokątny o kącie</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li>45°</li>
+<li>65°</li>
+<li data-poprawna>55°</li>
+<li>70°</li>
+</ol>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Kąty pierwszego: 90°, 35°, 55°. Odpowiedź C.</p></div>
+</section>
+
+<section class="zadanie" data-typ="pf"><h3>Zadanie 7 <span class="punkty">(1 pkt)</span></h3>
+<p>Oceń prawdziwość zdań. Punkt jest za obie poprawne odpowiedzi.</p>
+<ul class="zdania">
+<li data-odp="P"><span>Każde dwa trójkąty równoboczne są podobne.</span></li>
+<li data-odp="F"><span>Każde dwa prostokąty są podobne.</span></li>
+</ul>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Pierwsze zdanie jest prawdziwe: wszystkie kąty mają 60°. Drugie jest fałszywe: prostokąty 1 na 2 i 1 na 5 mają różny stosunek boków.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 8 <span class="punkty">(1 pkt)</span></h3>
+<p>Na planie w skali 1 : 200 pokój ma pole 6 cm². Ile metrów kwadratowych ma naprawdę?</p>
+<p class="wiersz-pol">Pole w m²: <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="24" aria-label="Pole pokoju"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">6 · 200<sup>2</sup></span> <span class="c">= 240 000</span></span> cm², a 1 m² to 10 000 cm². Wychodzi 24 m².</p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 9 <span class="punkty">(1 pkt)</span></h3>
+<p>Stosunek pól dwóch trójkątów podobnych jest równy 2. Stosunek ich obwodów jest równy</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li>2</li>
+<li>4</li>
+<li data-poprawna><span class="m"><span class="c"><span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>2</span></span></span></li>
+<li>1</li>
+</ol>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">k<sup>2</sup> = 2</span></span>, więc <span class="m"><span class="c">k = <span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>2</span></span></span>. Odpowiedź C.</p></div>
+</section>
+
+<section class="zadanie" data-typ="otwarte"><h3>Zadanie 10 <span class="punkty">(na dowodzenie, bez punktów)</span></h3>
+<p>W trójkącie prostokątnym <span class="m"><span class="c">ABC</span></span> z kątem prostym przy <span class="m"><span class="c">C</span></span> poprowadzono wysokość <span class="m"><span class="c">CD</span></span>. Wykaż, że <span class="m"><span class="c">|CD|<sup>2</sup></span> <span class="c">= |AD| · |DB|</span></span>.</p>
+<svg class="rysunek" style="max-width: 317px" viewBox="0 0 302 172" role="img" aria-label="Trójkąt prostokątny ABC z wysokością CD opuszczoną na przeciwprostokątną AB"><polygon points="26.0,146.0 276.0,146.0 116.0,26.0" fill="#ccfbf1" stroke="#0f766e" stroke-width="2.2" stroke-linejoin="round"/><g stroke="#0f766e" stroke-width="2.2" stroke-linecap="round"><line x1="116.0" y1="26.0" x2="116.0" y2="146.0"/><path d="M116.0 135.0 L127.0 135.0 L127.0 146.0" fill="none" stroke="#c2410c" stroke-width="1.5"/><path d="M109.4 34.8 L118.2 41.4 L124.8 32.6" fill="none" stroke="#c2410c" stroke-width="1.5"/></g><g font-family="Cambria Math, Cambria, Times New Roman, serif" font-size="16" text-anchor="middle" stroke="#ffffff" stroke-width="3" paint-order="stroke"><text x="12.5" y="154.8" fill="#134e4a" font-style="italic">A</text><text x="289.7" y="153.9" fill="#134e4a" font-style="italic">B</text><text x="113.3" y="17.3" fill="#134e4a" font-style="italic">C</text><text x="108.9" y="163.1" fill="#134e4a" font-style="italic">D</text></g></svg>
+<div class="podpowiedz"><span class="etykieta">Podpowiedź</span><p>Pokaż, że trójkąty <span class="m"><span class="c">ACD</span></span> i <span class="m"><span class="c">CBD</span></span> mają takie same kąty.</p></div>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Niech <span class="m"><span class="c">∡CAD = α</span></span>. W trójkącie prostokątnym <span class="m"><span class="c">ACD</span></span> kąt <span class="m"><span class="c">ACD</span></span> ma miarę <span class="m"><span class="c">90° − α</span></span>.</p><p>Kąt <span class="m"><span class="c">ACB</span></span> jest prosty, więc <span class="m"><span class="c">∡DCB</span> <span class="c">= 90° − (90° − α)</span> <span class="c">= α</span></span>.</p><p>Trójkąty <span class="m"><span class="c">ACD</span></span> i <span class="m"><span class="c">CBD</span></span> mają więc po kącie prostym i po kącie <span class="m"><span class="c">α</span></span>, czyli są podobne.</p><p>Zapisujemy stosunki przyprostokątnych: <span class="m"><span class="c"><span class="ulamek"><span>|CD|</span><span>|AD|</span></span> = <span class="ulamek"><span>|DB|</span><span>|CD|</span></span></span></span>.</p><p>Po wymnożeniu <span class="m"><span class="c">|CD|<sup>2</sup></span> <span class="c">= |AD| · |DB|</span></span>, co należało wykazać.</p></div>
+</section>
+
+<section class="podsumowanie" aria-label="Wynik">
+  <h2 style="margin-top: 0">Twój wynik</h2>
+  <p id="wynik" role="status" aria-live="polite">Włącz obsługę JavaScript w przeglądarce, aby sprawdzać odpowiedzi.</p>
+  <button type="button" class="przycisk drugi" id="od-nowa">Zacznij od nowa</button>
+</section>
+
+<p><a href="../index.html">Wróć do spisu lekcji</a></p>
+</main>
+
+<footer class="stopka-strony">
+  Zakres: podstawa programowa, dział VIII „Planimetria”, punkty 7, 8 i 9.
+  Treści zadań maturalnych pochodzą z arkuszy Centralnej Komisji Egzaminacyjnej (egzaminy.gov.pl);
+  rozwiązania i komentarze są własne.
+</footer>
+
+<script src="../zadania.js"></script>
+</body>
+</html>

@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>10.5 Bryły podobne — matura podstawowa z matematyki</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<!-- Plik zbudowany z narzedzia/tresci/10-5.txt - poprawki rób tam. -->
+
+<header class="pasek">
+  <div class="pasek-srodek">
+    <a class="marka" href="../index.html">Matura z matematyki — poziom podstawowy</a>
+    <span class="sciezka">Moduł 10. Stereometria</span>
+  </div>
+</header>
+
+<main>
+<p class="nadtytul">Lekcja 10.5</p>
+<h1>Bryły podobne</h1>
+<p class="wstep">Dwie bryły są podobne, gdy jedna jest dokładnym powiększeniem drugiej. Cały temat to trzy liczby: <span class="m"><span class="c">k</span></span>, <span class="m"><span class="c">k<sup>2</sup></span></span> i <span class="m"><span class="c">k<sup>3</sup></span></span>.</p>
+
+<h2>Trzy liczby</h2>
+<p><strong>Skala podobieństwa</strong> <span class="m"><span class="c">k</span></span> mówi, ile razy większe są długości.</p>
+<ul class="wzory">
+<li>długości: razy <span class="m"><span class="c">k</span></span><small>krawędź, promień, wysokość, przekątna</small></li>
+<li>pola: razy <span class="m"><span class="c">k<sup>2</sup></span></span><small>pole ściany, podstawy, powierzchni całkowitej</small></li>
+<li>objętości: razy <span class="m"><span class="c">k<sup>3</sup></span></span><small>objętość, a także masa przy tym samym materiale</small></li>
+</ul>
+<table class="tabela"><tr><th scope="row">skala</th><td>2</td><td>3</td><td>5</td></tr><tr><th scope="row">pole</th><td>4</td><td>9</td><td>25</td></tr><tr><th scope="row">objętość</th><td>8</td><td>27</td><td>125</td></tr></table>
+<details class="rozwin"><summary><span>Skąd się bierze trzecia potęga</span></summary>
+<p>Sześcian o krawędzi 1 ma objętość 1. Powiększ go 2 razy. Nowy sześcian ma krawędź 2, więc mieści 2 małe kostki wzdłuż, 2 w głąb i 2 w górę.</p>
+<div class="przyklad"><ul class="kroki">
+<li class="wynik-przykladu"><span class="m"><span class="c">2 · 2 · 2</span> <span class="c">= 8</span></span> kostek</li>
+</ul></div>
+<p>Na jednej ścianie widać <span class="m"><span class="c">2 · 2 = 4</span></span> kostki, stąd <span class="m"><span class="c">k<sup>2</sup></span></span> przy polu.</p>
+</details>
+
+<h2>W drugą stronę</h2>
+<p>Często znasz objętości albo pola, a szukasz skali. Wtedy wyciągasz pierwiastek.</p>
+<ul class="wzory">
+<li>z pól: <span class="m"><span class="c">k = <span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span><span class="ulamek"><span>P<sub>2</sub></span><span>P<sub>1</sub></span></span></span></span></span><small>pierwiastek kwadratowy</small></li>
+<li>z objętości: <span class="m"><span class="c">k = <sup>3</sup><span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span><span class="ulamek"><span>V<sub>2</sub></span><span>V<sub>1</sub></span></span></span></span></span><small>pierwiastek trzeciego stopnia</small></li>
+</ul>
+<details class="rozwin"><summary><span>Przykład: od objętości do pola</span></summary>
+<p>Dwie podobne puszki mają objętości 250 ml i 2000 ml. Na etykietę małej potrzeba 180 cm² papieru. Ile potrzeba na dużą?</p>
+<p>Najpierw skala, potem pole.</p>
+<div class="przyklad"><ul class="kroki">
+<li><span class="m"><span class="c">k<sup>3</sup></span> <span class="c">= <span class="ulamek"><span>2000</span><span>250</span></span></span> <span class="c">= 8</span></span>, więc <span class="m"><span class="c">k = 2</span></span></li>
+<li><span class="m"><span class="c">k<sup>2</sup> = 4</span></span></li>
+<li class="wynik-przykladu"><span class="m"><span class="c">180 · 4</span> <span class="c">= 720</span></span> cm²</li>
+</ul></div>
+</details>
+
+<h2>Zadanie z matury — krok po kroku</h2>
+<p>Najpierw spróbuj rozwiązać zadanie samodzielnie, a potem porównaj z rozwiązaniem.</p>
+
+<article class="matura"><div class="matura-naglowek"><span>Matura próbna, marzec 2026 · zadanie 27</span><span class="ile-pkt">1 pkt</span></div>
+<figure class="wycinek-ramka"><img class="wycinek" src="obrazy/MMAP-2601-zadanie-27.png" width="968" height="413" alt="Zadanie 27. Walec ma pole powierzchni całkowitej 12π i objętość 4π. Drugi walec jest do niego podobny w skali 2. Oceń prawdziwość zdań: pole powierzchni całkowitej drugiego walca jest równe 48π; objętość drugiego walca jest równa 32π."><figcaption>Treść zadania: Centralna Komisja Egzaminacyjna, arkusz MMAP-P0-100-2601.</figcaption></figure>
+<div class="rozw"><h3>Rozwiązanie</h3>
+<p class="pomysl"><strong>Pomysł:</strong> nie trzeba liczyć promienia. Wystarczą <span class="m"><span class="c">k<sup>2</sup></span></span> i <span class="m"><span class="c">k<sup>3</sup></span></span>.</p>
+<ol class="kroki-m">
+<li><h4>Pole powierzchni</h4>
+<div class="rachunek">
+<span class="m"><span class="c">12π · 2<sup>2</sup></span> <span class="c">= 48π</span></span>
+</div>
+<p>Pierwsze zdanie jest prawdziwe.</p>
+</li>
+<li><h4>Objętość</h4>
+<div class="rachunek">
+<span class="m"><span class="c">4π · 2<sup>3</sup></span> <span class="c">= 32π</span></span>
+</div>
+<p>Drugie zdanie jest prawdziwe.</p>
+</li>
+</ol>
+<p class="odp">Odpowiedź: PP</p>
+</div></article>
+
+<h2>Teraz Ty</h2>
+<details class="rozwin"><summary><span>Stożek przecięto płaszczyzną równoległą do podstawy w połowie wysokości. Jaką część objętości całego stożka stanowi mały stożek na górze?</span></summary>
+<p>Mały stożek jest podobny do dużego. Ma połowę wysokości, więc <span class="m"><span class="c">k = <span class="ulamek"><span>1</span><span>2</span></span></span></span>.</p>
+<div class="przyklad"><ul class="kroki">
+<li class="wynik-przykladu"><span class="m"><span class="c">k<sup>3</sup></span> <span class="c">= (<span class="ulamek"><span>1</span><span>2</span></span>)<sup>3</sup></span> <span class="c">= <span class="ulamek"><span>1</span><span>8</span></span></span></span></li>
+</ul></div>
+<p>Na dole zostaje aż <span class="m"><span class="c"><span class="ulamek"><span>7</span><span>8</span></span></span></span> objętości, choć cięcie jest w połowie wysokości.</p>
+</details>
+
+<h2>Najczęstsze błędy</h2>
+<div class="uwaga"><ul class="bledy">
+<li><strong>Objętość razy skala.</strong> Krawędź 2 razy dłuższa to objętość 8 razy większa, a nie 2 razy.</li>
+<li><strong>Zły pierwiastek.</strong> Z pól wyciągasz pierwiastek kwadratowy, z objętości trzeciego stopnia.</li>
+<li><strong>Przejście z pola do objętości wprost.</strong> Najpierw policz <span class="m"><span class="c">k</span></span>, a dopiero potem <span class="m"><span class="c">k<sup>3</sup></span></span>.</li>
+<li><strong>Bryły niepodobne.</strong> Jeśli zmienia się tylko wysokość, bryły nie są podobne i te wzory nie działają.</li>
+</ul></div>
+
+<h2>Poćwicz sam</h2>
+<p>Dziewięć krótkich zadań po 1 punkcie i jedno zadanie na dowodzenie. Każde zadanie można sprawdzić tylko raz — najpierw policz na kartce.</p>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 1 <span class="punkty">(1 pkt)</span></h3>
+<p>Krawędź sześcianu powiększono 4 razy. Ile razy wzrosła jego objętość?</p>
+<p class="wiersz-pol">Objętość wzrosła <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="64" aria-label="Ile razy wzrosła objętość"> razy</span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">4<sup>3</sup> = 64</span></span></p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 2 <span class="punkty">(1 pkt)</span></h3>
+<p>Dwa ostrosłupy są podobne w skali 3. Pole powierzchni mniejszego to 20. Podaj pole powierzchni większego.</p>
+<p class="wiersz-pol">Pole: <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="180" aria-label="Pole większego ostrosłupa"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">20 · 3<sup>2</sup></span> <span class="c">= 180</span></span></p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 3 <span class="punkty">(1 pkt)</span></h3>
+<p>Objętości dwóch kul mają się do siebie jak <span class="m"><span class="c">1 : 27</span></span>. Ich promienie mają się do siebie jak</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li data-poprawna><span class="m"><span class="c">1 : 3</span></span></li>
+<li><span class="m"><span class="c">1 : 9</span></span></li>
+<li><span class="m"><span class="c">1 : 27</span></span></li>
+<li><span class="m"><span class="c">1 : <span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>27</span></span></span></li>
+</ol>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">k = <sup>3</sup><span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>27</span> = 3</span></span>. Odpowiedź A.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 4 <span class="punkty">(1 pkt)</span></h3>
+<p>Pola powierzchni dwóch podobnych stożków są równe 10 i 40. Objętość mniejszego to 7. Podaj objętość większego.</p>
+<p class="wiersz-pol"><span class="m"><span class="c">V =</span></span> <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="56" aria-label="Objętość większego stożka"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">k<sup>2</sup> = 4</span></span>, więc <span class="m"><span class="c">k = 2</span></span>. <span class="m"><span class="c">V</span> <span class="c">= 7 · 2<sup>3</sup></span> <span class="c">= 56</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 5 <span class="punkty">(1 pkt)</span></h3>
+<p>Model budynku wykonano w skali <span class="m"><span class="c">1 : 100</span></span>. Objętość budynku jest większa od objętości modelu</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li>100 razy</li>
+<li>300 razy</li>
+<li>10 000 razy</li>
+<li data-poprawna>1 000 000 razy</li>
+</ol>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">100<sup>3</sup></span> <span class="c">= 1 000 000</span></span>. Odpowiedź D.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 6 <span class="punkty">(1 pkt)</span></h3>
+<p>Figurka o wysokości 10 cm waży 200 g. Ile gramów waży podobna figurka z tego samego materiału o wysokości 15 cm?</p>
+<p class="wiersz-pol">Masa: <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="675" aria-label="Masa większej figurki w gramach"> g</span></p>
+<div class="podpowiedz"><span class="etykieta">Podpowiedź</span><p>Masa zmienia się tak samo jak objętość.</p></div>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">k = 1,5</span></span>, <span class="m"><span class="c">k<sup>3</sup> = 3,375</span></span>. <span class="m"><span class="c">200 · 3,375</span> <span class="c">= 675</span></span> g.</p></div>
+</section>
+
+<section class="zadanie" data-typ="pf"><h3>Zadanie 7 <span class="punkty">(1 pkt)</span></h3>
+<p>Oceń prawdziwość zdań. Punkt jest za obie poprawne odpowiedzi.</p>
+<ul class="zdania">
+<li data-odp="P"><span>Każde dwie kule są podobne.</span></li>
+<li data-odp="F"><span>Każde dwa walce są podobne.</span></li>
+</ul>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Kulę opisuje tylko promień, więc każde dwie są podobne. Walce mogą mieć różny stosunek wysokości do promienia: jeden smukły, drugi płaski.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 8 <span class="punkty">(1 pkt)</span></h3>
+<p>Krawędzie sześcianu skrócono o połowę. O ile procent zmalała jego objętość?</p>
+<p class="wiersz-pol">Objętość zmalała o <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="87.5" aria-label="O ile procent zmalała objętość"> %</span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Zostaje <span class="m"><span class="c">(<span class="ulamek"><span>1</span><span>2</span></span>)<sup>3</sup></span> <span class="c">= <span class="ulamek"><span>1</span><span>8</span></span></span> <span class="c">= 12,5</span></span>%. Objętość zmalała o <span class="m"><span class="c">100 − 12,5</span> <span class="c">= 87,5</span></span>%.</p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 9 <span class="punkty">(1 pkt)</span></h3>
+<p>Objętość bryły wzrosła 8 razy po powiększeniu w pewnej skali. Pole jej powierzchni wzrosło</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li>2 razy</li>
+<li data-poprawna>4 razy</li>
+<li>8 razy</li>
+<li>16 razy</li>
+</ol>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">k = <sup>3</sup><span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>8</span> = 2</span></span>, więc <span class="m"><span class="c">k<sup>2</sup> = 4</span></span>. Odpowiedź B.</p></div>
+</section>
+
+<section class="zadanie" data-typ="otwarte"><h3>Zadanie 10 <span class="punkty">(na dowodzenie, bez punktów)</span></h3>
+<p>Walec ma promień <span class="m"><span class="c">r</span></span> i wysokość <span class="m"><span class="c">H</span></span>. Drugi walec jest do niego podobny w skali <span class="m"><span class="c">k</span></span>. Wykaż, że objętość drugiego walca jest <span class="m"><span class="c">k<sup>3</sup></span></span> razy większa.</p>
+<div class="podpowiedz"><span class="etykieta">Podpowiedź</span><p>Zapisz promień i wysokość drugiego walca za pomocą <span class="m"><span class="c">r</span></span>, <span class="m"><span class="c">H</span></span> i <span class="m"><span class="c">k</span></span>.</p></div>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Drugi walec ma promień <span class="m"><span class="c">kr</span></span> i wysokość <span class="m"><span class="c">kH</span></span>.</p><p>Jego objętość: <span class="m"><span class="c">π(kr)<sup>2</sup> · kH</span> <span class="c">= πk<sup>2</sup> r<sup>2</sup> · kH</span> <span class="c">= k<sup>3</sup> · πr<sup>2</sup> H</span></span>.</p><p>Objętość pierwszego walca to <span class="m"><span class="c">πr<sup>2</sup> H</span></span>, więc druga jest <span class="m"><span class="c">k<sup>3</sup></span></span> razy większa, co należało wykazać.</p></div>
+</section>
+
+<section class="podsumowanie" aria-label="Wynik">
+  <h2 style="margin-top: 0">Twój wynik</h2>
+  <p id="wynik" role="status" aria-live="polite">Włącz obsługę JavaScript w przeglądarce, aby sprawdzać odpowiedzi.</p>
+  <button type="button" class="przycisk drugi" id="od-nowa">Zacznij od nowa</button>
+</section>
+
+<p><a href="../index.html">Wróć do spisu lekcji</a></p>
+</main>
+
+<footer class="stopka-strony">
+  Zakres: podstawa programowa, dział X „Stereometria”, punkt 6.
+  Treści zadań maturalnych pochodzą z arkuszy Centralnej Komisji Egzaminacyjnej (egzaminy.gov.pl);
+  rozwiązania i komentarze są własne.
+</footer>
+
+<script src="../zadania.js"></script>
+</body>
+</html>

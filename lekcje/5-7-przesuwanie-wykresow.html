@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>5.7 Przesuwanie wykresów — matura podstawowa z matematyki</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<!-- Plik zbudowany z narzedzia/tresci/5-7.txt - poprawki rób tam. -->
+
+<header class="pasek">
+  <div class="pasek-srodek">
+    <a class="marka" href="../index.html">Matura z matematyki — poziom podstawowy</a>
+    <span class="sciezka">Moduł 5. Funkcje</span>
+  </div>
+</header>
+
+<main>
+<p class="nadtytul">Lekcja 5.7</p>
+<h1>Przesuwanie wykresów</h1>
+<p class="wstep">Mała zmiana we wzorze przesuwa cały wykres: w górę, w dół, w lewo albo w prawo. Kształt zostaje ten sam. Jedna z tych zmian działa „na odwrót” i to na niej tracone są punkty.</p>
+
+<h2>Cztery przesunięcia</h2>
+<ul class="wzory">
+<li><span class="m"><span class="c">f(x) + 3</span></span><small>w <strong>górę</strong> o 3</small></li>
+<li><span class="m"><span class="c">f(x) − 3</span></span><small>w <strong>dół</strong> o 3</small></li>
+<li><span class="m"><span class="c">f(x − 3)</span></span><small>w <strong>prawo</strong> o 3</small></li>
+<li><span class="m"><span class="c">f(x + 3)</span></span><small>w <strong>lewo</strong> o 3</small></li>
+</ul>
+<p>Liczba <strong>poza</strong> nawiasem działa zgodnie z intuicją. Liczba <strong>w</strong> nawiasie działa odwrotnie do znaku.</p>
+<svg class="rysunek" style="max-width: 20rem" viewBox="-6 -6 312 282" role="img" aria-label="Trzy takie same parabole: o wierzchołkach (0, 0), (3, 0) i (0, −2)"><line x1="0.0" y1="0" x2="0.0" y2="270.0" stroke="#d5e3e6"/><line x1="30.0" y1="0" x2="30.0" y2="270.0" stroke="#d5e3e6"/><line x1="60.0" y1="0" x2="60.0" y2="270.0" stroke="#d5e3e6"/><line x1="90.0" y1="0" x2="90.0" y2="270.0" stroke="#d5e3e6"/><line x1="120.0" y1="0" x2="120.0" y2="270.0" stroke="#d5e3e6"/><line x1="150.0" y1="0" x2="150.0" y2="270.0" stroke="#d5e3e6"/><line x1="180.0" y1="0" x2="180.0" y2="270.0" stroke="#d5e3e6"/><line x1="210.0" y1="0" x2="210.0" y2="270.0" stroke="#d5e3e6"/><line x1="240.0" y1="0" x2="240.0" y2="270.0" stroke="#d5e3e6"/><line x1="270.0" y1="0" x2="270.0" y2="270.0" stroke="#d5e3e6"/><line x1="300.0" y1="0" x2="300.0" y2="270.0" stroke="#d5e3e6"/><line x1="0" y1="270.0" x2="300" y2="270.0" stroke="#d5e3e6"/><line x1="0" y1="240.0" x2="300" y2="240.0" stroke="#d5e3e6"/><line x1="0" y1="210.0" x2="300" y2="210.0" stroke="#d5e3e6"/><line x1="0" y1="180.0" x2="300" y2="180.0" stroke="#d5e3e6"/><line x1="0" y1="150.0" x2="300" y2="150.0" stroke="#d5e3e6"/><line x1="0" y1="120.0" x2="300" y2="120.0" stroke="#d5e3e6"/><line x1="0" y1="90.0" x2="300" y2="90.0" stroke="#d5e3e6"/><line x1="0" y1="60.0" x2="300" y2="60.0" stroke="#d5e3e6"/><line x1="0" y1="30.0" x2="300" y2="30.0" stroke="#d5e3e6"/><line x1="0" y1="0.0" x2="300" y2="0.0" stroke="#d5e3e6"/><g stroke="#134e4a" stroke-width="1.5"><line x1="0" y1="180.0" x2="300" y2="180.0"/><line x1="120.0" y1="0" x2="120.0" y2="270.0"/></g><path d="M305 180.0 l-9 -4 v8 Z M120.0 -5 l-4 9 h8 Z" fill="#134e4a"/><polyline points="47.0,2.4 47.5,4.8 48.0,7.2 48.5,9.6 49.0,12.0 49.5,14.3 50.0,16.7 50.5,19.0 51.0,21.3 51.5,23.6 52.0,25.9 52.5,28.1 53.0,30.4 53.5,32.6 54.0,34.8 54.5,37.0 55.0,39.2 55.5,41.3 56.0,43.5 56.5,45.6 57.0,47.7 57.5,49.8 58.0,51.9 58.5,53.9 59.0,56.0 59.5,58.0 60.0,60.0 60.5,62.0 61.0,64.0 61.5,65.9 62.0,67.9 62.5,69.8 63.0,71.7 63.5,73.6 64.0,75.5 64.5,77.3 65.0,79.2 65.5,81.0 66.0,82.8 66.5,84.6 67.0,86.4 67.5,88.1 68.0,89.9 68.5,91.6 69.0,93.3 69.5,95.0 70.0,96.7 70.5,98.3 71.0,100.0 71.5,101.6 72.0,103.2 72.5,104.8 73.0,106.4 73.5,107.9 74.0,109.5 74.5,111.0 75.0,112.5 75.5,114.0 76.0,115.5 76.5,116.9 77.0,118.4 77.5,119.8 78.0,121.2 78.5,122.6 79.0,124.0 79.5,125.3 80.0,126.7 80.5,128.0 81.0,129.3 81.5,130.6 82.0,131.9 82.5,133.1 83.0,134.4 83.5,135.6 84.0,136.8 84.5,138.0 85.0,139.2 85.5,140.3 86.0,141.5 86.5,142.6 87.0,143.7 87.5,144.8 88.0,145.9 88.5,146.9 89.0,148.0 89.5,149.0 90.0,150.0 90.5,151.0 91.0,152.0 91.5,152.9 92.0,153.9 92.5,154.8 93.0,155.7 93.5,156.6 94.0,157.5 94.5,158.3 95.0,159.2 95.5,160.0 96.0,160.8 96.5,161.6 97.0,162.4 97.5,163.1 98.0,163.9 98.5,164.6 99.0,165.3 99.5,166.0 100.0,166.7 100.5,167.3 101.0,168.0 101.5,168.6 102.0,169.2 102.5,169.8 103.0,170.4 103.5,170.9 104.0,171.5 104.5,172.0 105.0,172.5 105.5,173.0 106.0,173.5 106.5,173.9 107.0,174.4 107.5,174.8 108.0,175.2 108.5,175.6 109.0,176.0 109.5,176.3 110.0,176.7 110.5,177.0 111.0,177.3 111.5,177.6 112.0,177.9 112.5,178.1 113.0,178.4 113.5,178.6 114.0,178.8 114.5,179.0 115.0,179.2 115.5,179.3 116.0,179.5 116.5,179.6 117.0,179.7 117.5,179.8 118.0,179.9 118.5,179.9 119.0,180.0 119.5,180.0 120.0,180.0 120.5,180.0 121.0,180.0 121.5,179.9 122.0,179.9 122.5,179.8 123.0,179.7 123.5,179.6 124.0,179.5 124.5,179.3 125.0,179.2 125.5,179.0 126.0,178.8 126.5,178.6 127.0,178.4 127.5,178.1 128.0,177.9 128.5,177.6 129.0,177.3 129.5,177.0 130.0,176.7 130.5,176.3 131.0,176.0 131.5,175.6 132.0,175.2 132.5,174.8 133.0,174.4 133.5,173.9 134.0,173.5 134.5,173.0 135.0,172.5 135.5,172.0 136.0,171.5 136.5,170.9 137.0,170.4 137.5,169.8 138.0,169.2 138.5,168.6 139.0,168.0 139.5,167.3 140.0,166.7 140.5,166.0 141.0,165.3 141.5,164.6 142.0,163.9 142.5,163.1 143.0,162.4 143.5,161.6 144.0,160.8 144.5,160.0 145.0,159.2 145.5,158.3 146.0,157.5 146.5,156.6 147.0,155.7 147.5,154.8 148.0,153.9 148.5,152.9 149.0,152.0 149.5,151.0 150.0,150.0 150.5,149.0 151.0,148.0 151.5,146.9 152.0,145.9 152.5,144.8 153.0,143.7 153.5,142.6 154.0,141.5 154.5,140.3 155.0,139.2 155.5,138.0 156.0,136.8 156.5,135.6 157.0,134.4 157.5,133.1 158.0,131.9 158.5,130.6 159.0,129.3 159.5,128.0 160.0,126.7 160.5,125.3 161.0,124.0 161.5,122.6 162.0,121.2 162.5,119.8 163.0,118.4 163.5,116.9 164.0,115.5 164.5,114.0 165.0,112.5 165.5,111.0 166.0,109.5 166.5,107.9 167.0,106.4 167.5,104.8 168.0,103.2 168.5,101.6 169.0,100.0 169.5,98.3 170.0,96.7 170.5,95.0 171.0,93.3 171.5,91.6 172.0,89.9 172.5,88.1 173.0,86.4 173.5,84.6 174.0,82.8 174.5,81.0 175.0,79.2 175.5,77.3 176.0,75.5 176.5,73.6 177.0,71.7 177.5,69.8 178.0,67.9 178.5,65.9 179.0,64.0 179.5,62.0 180.0,60.0 180.5,58.0 181.0,56.0 181.5,53.9 182.0,51.9 182.5,49.8 183.0,47.7 183.5,45.6 184.0,43.5 184.5,41.3 185.0,39.2 185.5,37.0 186.0,34.8 186.5,32.6 187.0,30.4 187.5,28.1 188.0,25.9 188.5,23.6 189.0,21.3 189.5,19.0 190.0,16.7 190.5,14.3 191.0,12.0 191.5,9.6 192.0,7.2 192.5,4.8 193.0,2.4" fill="none" stroke="#0f766e" stroke-width="2.5"/><polyline points="137.0,2.4 137.5,4.8 138.0,7.2 138.5,9.6 139.0,12.0 139.5,14.3 140.0,16.7 140.5,19.0 141.0,21.3 141.5,23.6 142.0,25.9 142.5,28.1 143.0,30.4 143.5,32.6 144.0,34.8 144.5,37.0 145.0,39.2 145.5,41.3 146.0,43.5 146.5,45.6 147.0,47.7 147.5,49.8 148.0,51.9 148.5,53.9 149.0,56.0 149.5,58.0 150.0,60.0 150.5,62.0 151.0,64.0 151.5,65.9 152.0,67.9 152.5,69.8 153.0,71.7 153.5,73.6 154.0,75.5 154.5,77.3 155.0,79.2 155.5,81.0 156.0,82.8 156.5,84.6 157.0,86.4 157.5,88.1 158.0,89.9 158.5,91.6 159.0,93.3 159.5,95.0 160.0,96.7 160.5,98.3 161.0,100.0 161.5,101.6 162.0,103.2 162.5,104.8 163.0,106.4 163.5,107.9 164.0,109.5 164.5,111.0 165.0,112.5 165.5,114.0 166.0,115.5 166.5,116.9 167.0,118.4 167.5,119.8 168.0,121.2 168.5,122.6 169.0,124.0 169.5,125.3 170.0,126.7 170.5,128.0 171.0,129.3 171.5,130.6 172.0,131.9 172.5,133.1 173.0,134.4 173.5,135.6 174.0,136.8 174.5,138.0 175.0,139.2 175.5,140.3 176.0,141.5 176.5,142.6 177.0,143.7 177.5,144.8 178.0,145.9 178.5,146.9 179.0,148.0 179.5,149.0 180.0,150.0 180.5,151.0 181.0,152.0 181.5,152.9 182.0,153.9 182.5,154.8 183.0,155.7 183.5,156.6 184.0,157.5 184.5,158.3 185.0,159.2 185.5,160.0 186.0,160.8 186.5,161.6 187.0,162.4 187.5,163.1 188.0,163.9 188.5,164.6 189.0,165.3 189.5,166.0 190.0,166.7 190.5,167.3 191.0,168.0 191.5,168.6 192.0,169.2 192.5,169.8 193.0,170.4 193.5,170.9 194.0,171.5 194.5,172.0 195.0,172.5 195.5,173.0 196.0,173.5 196.5,173.9 197.0,174.4 197.5,174.8 198.0,175.2 198.5,175.6 199.0,176.0 199.5,176.3 200.0,176.7 200.5,177.0 201.0,177.3 201.5,177.6 202.0,177.9 202.5,178.1 203.0,178.4 203.5,178.6 204.0,178.8 204.5,179.0 205.0,179.2 205.5,179.3 206.0,179.5 206.5,179.6 207.0,179.7 207.5,179.8 208.0,179.9 208.5,179.9 209.0,180.0 209.5,180.0 210.0,180.0 210.5,180.0 211.0,180.0 211.5,179.9 212.0,179.9 212.5,179.8 213.0,179.7 213.5,179.6 214.0,179.5 214.5,179.3 215.0,179.2 215.5,179.0 216.0,178.8 216.5,178.6 217.0,178.4 217.5,178.1 218.0,177.9 218.5,177.6 219.0,177.3 219.5,177.0 220.0,176.7 220.5,176.3 221.0,176.0 221.5,175.6 222.0,175.2 222.5,174.8 223.0,174.4 223.5,173.9 224.0,173.5 224.5,173.0 225.0,172.5 225.5,172.0 226.0,171.5 226.5,170.9 227.0,170.4 227.5,169.8 228.0,169.2 228.5,168.6 229.0,168.0 229.5,167.3 230.0,166.7 230.5,166.0 231.0,165.3 231.5,164.6 232.0,163.9 232.5,163.1 233.0,162.4 233.5,161.6 234.0,160.8 234.5,160.0 235.0,159.2 235.5,158.3 236.0,157.5 236.5,156.6 237.0,155.7 237.5,154.8 238.0,153.9 238.5,152.9 239.0,152.0 239.5,151.0 240.0,150.0 240.5,149.0 241.0,148.0 241.5,146.9 242.0,145.9 242.5,144.8 243.0,143.7 243.5,142.6 244.0,141.5 244.5,140.3 245.0,139.2 245.5,138.0 246.0,136.8 246.5,135.6 247.0,134.4 247.5,133.1 248.0,131.9 248.5,130.6 249.0,129.3 249.5,128.0 250.0,126.7 250.5,125.3 251.0,124.0 251.5,122.6 252.0,121.2 252.5,119.8 253.0,118.4 253.5,116.9 254.0,115.5 254.5,114.0 255.0,112.5 255.5,111.0 256.0,109.5 256.5,107.9 257.0,106.4 257.5,104.8 258.0,103.2 258.5,101.6 259.0,100.0 259.5,98.3 260.0,96.7 260.5,95.0 261.0,93.3 261.5,91.6 262.0,89.9 262.5,88.1 263.0,86.4 263.5,84.6 264.0,82.8 264.5,81.0 265.0,79.2 265.5,77.3 266.0,75.5 266.5,73.6 267.0,71.7 267.5,69.8 268.0,67.9 268.5,65.9 269.0,64.0 269.5,62.0 270.0,60.0 270.5,58.0 271.0,56.0 271.5,53.9 272.0,51.9 272.5,49.8 273.0,47.7 273.5,45.6 274.0,43.5 274.5,41.3 275.0,39.2 275.5,37.0 276.0,34.8 276.5,32.6 277.0,30.4 277.5,28.1 278.0,25.9 278.5,23.6 279.0,21.3 279.5,19.0 280.0,16.7 280.5,14.3 281.0,12.0 281.5,9.6 282.0,7.2 282.5,4.8 283.0,2.4" fill="none" stroke="#c2410c" stroke-width="2.5"/><polyline points="35.5,2.0 36.0,4.8 36.5,7.6 37.0,10.4 37.5,13.1 38.0,15.9 38.5,18.6 39.0,21.3 39.5,24.0 40.0,26.7 40.5,29.3 41.0,32.0 41.5,34.6 42.0,37.2 42.5,39.8 43.0,42.4 43.5,44.9 44.0,47.5 44.5,50.0 45.0,52.5 45.5,55.0 46.0,57.5 46.5,59.9 47.0,62.4 47.5,64.8 48.0,67.2 48.5,69.6 49.0,72.0 49.5,74.3 50.0,76.7 50.5,79.0 51.0,81.3 51.5,83.6 52.0,85.9 52.5,88.1 53.0,90.4 53.5,92.6 54.0,94.8 54.5,97.0 55.0,99.2 55.5,101.3 56.0,103.5 56.5,105.6 57.0,107.7 57.5,109.8 58.0,111.9 58.5,113.9 59.0,116.0 59.5,118.0 60.0,120.0 60.5,122.0 61.0,124.0 61.5,125.9 62.0,127.9 62.5,129.8 63.0,131.7 63.5,133.6 64.0,135.5 64.5,137.3 65.0,139.2 65.5,141.0 66.0,142.8 66.5,144.6 67.0,146.4 67.5,148.1 68.0,149.9 68.5,151.6 69.0,153.3 69.5,155.0 70.0,156.7 70.5,158.3 71.0,160.0 71.5,161.6 72.0,163.2 72.5,164.8 73.0,166.4 73.5,167.9 74.0,169.5 74.5,171.0 75.0,172.5 75.5,174.0 76.0,175.5 76.5,176.9 77.0,178.4 77.5,179.8 78.0,181.2 78.5,182.6 79.0,184.0 79.5,185.3 80.0,186.7 80.5,188.0 81.0,189.3 81.5,190.6 82.0,191.9 82.5,193.1 83.0,194.4 83.5,195.6 84.0,196.8 84.5,198.0 85.0,199.2 85.5,200.3 86.0,201.5 86.5,202.6 87.0,203.7 87.5,204.8 88.0,205.9 88.5,206.9 89.0,208.0 89.5,209.0 90.0,210.0 90.5,211.0 91.0,212.0 91.5,212.9 92.0,213.9 92.5,214.8 93.0,215.7 93.5,216.6 94.0,217.5 94.5,218.3 95.0,219.2 95.5,220.0 96.0,220.8 96.5,221.6 97.0,222.4 97.5,223.1 98.0,223.9 98.5,224.6 99.0,225.3 99.5,226.0 100.0,226.7 100.5,227.3 101.0,228.0 101.5,228.6 102.0,229.2 102.5,229.8 103.0,230.4 103.5,230.9 104.0,231.5 104.5,232.0 105.0,232.5 105.5,233.0 106.0,233.5 106.5,233.9 107.0,234.4 107.5,234.8 108.0,235.2 108.5,235.6 109.0,236.0 109.5,236.3 110.0,236.7 110.5,237.0 111.0,237.3 111.5,237.6 112.0,237.9 112.5,238.1 113.0,238.4 113.5,238.6 114.0,238.8 114.5,239.0 115.0,239.2 115.5,239.3 116.0,239.5 116.5,239.6 117.0,239.7 117.5,239.8 118.0,239.9 118.5,239.9 119.0,240.0 119.5,240.0 120.0,240.0 120.5,240.0 121.0,240.0 121.5,239.9 122.0,239.9 122.5,239.8 123.0,239.7 123.5,239.6 124.0,239.5 124.5,239.3 125.0,239.2 125.5,239.0 126.0,238.8 126.5,238.6 127.0,238.4 127.5,238.1 128.0,237.9 128.5,237.6 129.0,237.3 129.5,237.0 130.0,236.7 130.5,236.3 131.0,236.0 131.5,235.6 132.0,235.2 132.5,234.8 133.0,234.4 133.5,233.9 134.0,233.5 134.5,233.0 135.0,232.5 135.5,232.0 136.0,231.5 136.5,230.9 137.0,230.4 137.5,229.8 138.0,229.2 138.5,228.6 139.0,228.0 139.5,227.3 140.0,226.7 140.5,226.0 141.0,225.3 141.5,224.6 142.0,223.9 142.5,223.1 143.0,222.4 143.5,221.6 144.0,220.8 144.5,220.0 145.0,219.2 145.5,218.3 146.0,217.5 146.5,216.6 147.0,215.7 147.5,214.8 148.0,213.9 148.5,212.9 149.0,212.0 149.5,211.0 150.0,210.0 150.5,209.0 151.0,208.0 151.5,206.9 152.0,205.9 152.5,204.8 153.0,203.7 153.5,202.6 154.0,201.5 154.5,200.3 155.0,199.2 155.5,198.0 156.0,196.8 156.5,195.6 157.0,194.4 157.5,193.1 158.0,191.9 158.5,190.6 159.0,189.3 159.5,188.0 160.0,186.7 160.5,185.3 161.0,184.0 161.5,182.6 162.0,181.2 162.5,179.8 163.0,178.4 163.5,176.9 164.0,175.5 164.5,174.0 165.0,172.5 165.5,171.0 166.0,169.5 166.5,167.9 167.0,166.4 167.5,164.8 168.0,163.2 168.5,161.6 169.0,160.0 169.5,158.3 170.0,156.7 170.5,155.0 171.0,153.3 171.5,151.6 172.0,149.9 172.5,148.1 173.0,146.4 173.5,144.6 174.0,142.8 174.5,141.0 175.0,139.2 175.5,137.3 176.0,135.5 176.5,133.6 177.0,131.7 177.5,129.8 178.0,127.9 178.5,125.9 179.0,124.0 179.5,122.0 180.0,120.0 180.5,118.0 181.0,116.0 181.5,113.9 182.0,111.9 182.5,109.8 183.0,107.7 183.5,105.6 184.0,103.5 184.5,101.3 185.0,99.2 185.5,97.0 186.0,94.8 186.5,92.6 187.0,90.4 187.5,88.1 188.0,85.9 188.5,83.6 189.0,81.3 189.5,79.0 190.0,76.7 190.5,74.3 191.0,72.0 191.5,69.6 192.0,67.2 192.5,64.8 193.0,62.4 193.5,59.9 194.0,57.5 194.5,55.0 195.0,52.5 195.5,50.0 196.0,47.5 196.5,44.9 197.0,42.4 197.5,39.8 198.0,37.2 198.5,34.6 199.0,32.0 199.5,29.3 200.0,26.7 200.5,24.0 201.0,21.3 201.5,18.6 202.0,15.9 202.5,13.1 203.0,10.4 203.5,7.6 204.0,4.8 204.5,2.0" fill="none" stroke="#7c3aed" stroke-width="2.5"/><g font-family="Cambria Math, Cambria, Times New Roman, serif" font-size="13" fill="#134e4a" stroke="#f0fdfa" stroke-width="3" paint-order="stroke"><text x="0.0" y="194.0" text-anchor="middle">−4</text><text x="30.0" y="194.0" text-anchor="middle">−3</text><text x="60.0" y="194.0" text-anchor="middle">−2</text><text x="90.0" y="194.0" text-anchor="middle">−1</text><text x="150.0" y="194.0" text-anchor="middle">1</text><text x="180.0" y="194.0" text-anchor="middle">2</text><text x="210.0" y="194.0" text-anchor="middle">3</text><text x="240.0" y="194.0" text-anchor="middle">4</text><text x="270.0" y="194.0" text-anchor="middle">5</text><text x="115.0" y="274.0" text-anchor="end">−3</text><text x="115.0" y="244.0" text-anchor="end">−2</text><text x="115.0" y="214.0" text-anchor="end">−1</text><text x="115.0" y="154.0" text-anchor="end">1</text><text x="115.0" y="124.0" text-anchor="end">2</text><text x="115.0" y="94.0" text-anchor="end">3</text><text x="115.0" y="64.0" text-anchor="end">4</text><text x="115.0" y="34.0" text-anchor="end">5</text><text x="294" y="173.0" font-style="italic">x</text><text x="128.0" y="9" font-style="italic">y</text></g><circle cx="120.0" cy="180.0" r="4.5" fill="#c2410c" stroke="#ffffff" stroke-width="1.5"/><circle cx="210.0" cy="180.0" r="4.5" fill="#c2410c" stroke="#ffffff" stroke-width="1.5"/><circle cx="120.0" cy="240.0" r="4.5" fill="#c2410c" stroke="#ffffff" stroke-width="1.5"/></svg>
+<p>Na rysunku: <span class="m"><span class="c">y = x<sup>2</sup></span></span> oraz ta sama parabola przesunięta w prawo, <span class="m"><span class="c">y = (x − 3)<sup>2</sup></span></span>, i w dół, <span class="m"><span class="c">y = x<sup>2</sup> − 2</span></span>.</p>
+<details class="rozwin"><summary><span>Dlaczego f(x − 3) idzie w prawo</span></summary>
+<p>Niech <span class="m"><span class="c">g(x)</span> <span class="c">= f(x − 3)</span></span>. Wtedy <span class="m"><span class="c">g(3) = f(0)</span></span>, <span class="m"><span class="c">g(4) = f(1)</span></span> i tak dalej.</p>
+<p>Funkcja <span class="m"><span class="c">g</span></span> przyjmuje tę samą wartość co <span class="m"><span class="c">f</span></span>, tylko dla argumentu <strong>o 3 większego</strong>. Dlatego każdy punkt wędruje o 3 w prawo.</p>
+</details>
+
+<h2>Co się zmienia, a co zostaje</h2>
+<ul class="wzory">
+<li>przesunięcie w górę lub w dół<small>zmienia się zbiór wartości i miejsca zerowe; dziedzina zostaje</small></li>
+<li>przesunięcie w bok<small>zmienia się dziedzina, miejsca zerowe i przedziały monotoniczności; zbiór wartości zostaje</small></li>
+</ul>
+<p>Punkt <span class="m"><span class="c">(4, 1)</span></span> na wykresie <span class="m"><span class="c">f</span></span> po zmianie na <span class="m"><span class="c">f(x − 3) + 2</span></span> przechodzi w punkt <span class="m"><span class="c">(7, 3)</span></span>.</p>
+
+<h2>Zadania z matury — krok po kroku</h2>
+<p>Najpierw spróbuj rozwiązać zadanie samodzielnie, a potem porównaj z rozwiązaniem.</p>
+
+<article class="matura"><div class="matura-naglowek"><span>Matura próbna, grudzień 2026 · zadanie 28</span><span class="ile-pkt">3 pkt (po 1 za zdanie)</span></div>
+<figure class="wycinek-ramka"><img class="wycinek" src="obrazy/MMAP-2612-zadanie-28.png" width="968" height="1446" alt="Zadanie 28. Wykres funkcji f: odcinek od (−5, 5) pełne przez (−2, 0) do (1, −5), potem do (3, 0) puste. Dla x od −5 do 1 wzór to minus pięć trzecich x minus dziesięć trzecich. Funkcja h(x) = f(x − 3) dla x od −2 do 6. Uzupełnij: największa wartość funkcji f; argument, dla którego f przyjmuje wartość 4; miejsce zerowe funkcji h."><figcaption>Treść zadania: Centralna Komisja Egzaminacyjna, arkusz MMAP-P0-100-2612.</figcaption></figure>
+<div class="rozw"><h3>Rozwiązanie</h3>
+<p class="pomysl"><strong>Pomysł:</strong> dwie pierwsze luki odczytujemy z wykresu i ze wzoru, a trzecia to przesunięcie miejsca zerowego funkcji <span class="m"><span class="c">f</span></span>.</p>
+<ol class="kroki-m">
+<li><h4>Największa wartość funkcji f</h4>
+<p>Najwyższy punkt to <span class="m"><span class="c">(−5, 5)</span></span> z pełnym kółkiem, więc wartość jest równa <strong>5</strong>.</p>
+</li>
+<li><h4>Kiedy f(x) = 4</h4>
+<p>Na wysokości 4 leży tylko lewy odcinek. Z wykresu nie da się odczytać dokładnie, więc używamy wzoru.</p>
+<div class="rachunek">
+<span class="m"><span class="c">−<span class="ulamek"><span>5</span><span>3</span></span>x − <span class="ulamek"><span>10</span><span>3</span></span> = 4</span></span>
+<span class="m"><span class="c">−5x − 10</span> <span class="c">= 12</span></span>
+<span class="m"><span class="c">x = −<span class="ulamek"><span>22</span><span>5</span></span></span></span>
+</div>
+</li>
+<li><h4>Miejsce zerowe funkcji h</h4>
+<p>Miejscem zerowym <span class="m"><span class="c">f</span></span> jest <span class="m"><span class="c">−2</span></span>. W <span class="m"><span class="c">x = 3</span></span> kółko jest puste, więc 3 się nie liczy. Wykres <span class="m"><span class="c">h</span></span> to wykres <span class="m"><span class="c">f</span></span> przesunięty o 3 w prawo.</p>
+<div class="rachunek">
+<span class="m"><span class="c">−2 + 3 = 1</span></span>
+</div>
+</li>
+</ol>
+<p class="odp">Odpowiedź: 5; −22/5; 1</p>
+<p class="inaczej"><strong>Sprawdzenie trzeciej luki.</strong> <span class="m"><span class="c">h(1)</span> <span class="c">= f(1 − 3)</span> <span class="c">= f(−2)</span> <span class="c">= 0</span></span>. Zgadza się.</p>
+</div></article>
+
+<h2>Teraz Ty</h2>
+<p>To dalsza część zadania z lekcji 5.5. Nie trzeba znać wzoru funkcji, wystarczy rysunek.</p>
+
+<article class="matura"><div class="matura-naglowek"><span>Matura, maj 2025 · zadanie 12.3</span><span class="ile-pkt">1 pkt</span></div>
+<figure class="wycinek-ramka"><img class="wycinek" src="obrazy/MMAP-2505-zadanie-12.png" width="968" height="556" alt="Zadanie 12. Parabola o wierzchołku (3, 6) przecina oś Oy w punkcie (0, 3). Funkcja g(x) = f(x) − 3. Liczby x₁ oraz x₂ są różnymi miejscami zerowymi funkcji g. Podaj sumę x₁ + x₂."><img class="wycinek" src="obrazy/MMAP-2505-zadanie-12-3.png" width="968" height="341" alt="Zadanie 12.3. treść w opisie pierwszego obrazka"><figcaption>Treść zadania: Centralna Komisja Egzaminacyjna, arkusz MMAP-P0-100-A-2505.</figcaption></figure>
+<div class="rozw"><h3>Rozwiązanie</h3>
+<details class="rozwin"><summary>Pokaż rozwiązanie</summary>
+<ol class="kroki-m">
+<li><h4>Co znaczy miejsce zerowe funkcji g</h4>
+<div class="rachunek">
+<div class="wiersz"><span class="m"><span class="c">f(x) − 3 = 0</span></span>, czyli <span class="m"><span class="c">f(x) = 3</span></span></div>
+</div>
+</li>
+<li><h4>Znajdź pierwszy argument</h4>
+<p>Z treści: parabola przechodzi przez <span class="m"><span class="c">(0, 3)</span></span>, więc <span class="m"><span class="c">x<sub>1</sub> = 0</span></span>.</p>
+</li>
+<li><h4>Użyj symetrii</h4>
+<p>Osią symetrii jest <span class="m"><span class="c">x = 3</span></span>. Punkt po drugiej stronie, też na wysokości 3, ma <span class="m"><span class="c">x<sub>2</sub> = 6</span></span>.</p>
+</li>
+<li><h4>Dodaj</h4>
+<div class="rachunek">
+<span class="m"><span class="c">0 + 6 = 6</span></span>
+</div>
+</li>
+</ol>
+<p class="odp">Odpowiedź: 6</p>
+</details>
+</div></article>
+
+<h2>Najczęstsze błędy</h2>
+<div class="uwaga"><ul class="bledy">
+<li><strong>Przesunięcie w złą stronę.</strong> <span class="m"><span class="c">f(x + 2)</span></span> przesuwa w <strong>lewo</strong>. Najpewniej sprawdzić na jednym punkcie.</li>
+<li><strong>Mylenie dwóch zapisów.</strong> <span class="m"><span class="c">f(x) + 2</span></span> to ruch w pionie, <span class="m"><span class="c">f(x + 2)</span></span> w poziomie.</li>
+<li><strong>Zmiana zbioru wartości przy ruchu w bok.</strong> Przesunięcie w poziomie nie zmienia wysokości wykresu.</li>
+<li><strong>Zły znak w postaci kanonicznej.</strong> Parabola <span class="m"><span class="c">y = x<sup>2</sup></span></span> przesunięta o 4 w lewo i 1 w górę to <span class="m"><span class="c">y</span> <span class="c">= (x + 4)<sup>2</sup> + 1</span></span>.</li>
+</ul></div>
+
+<h2>Poćwicz sam</h2>
+<p>Dziewięć krótkich zadań po 1 punkcie i jedno zadanie na dowodzenie. Każde zadanie można sprawdzić tylko raz — najpierw policz na kartce.</p>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 1 <span class="punkty">(1 pkt)</span></h3>
+<p>Wykres funkcji <span class="m"><span class="c">g(x)</span> <span class="c">= f(x − 5)</span></span> powstaje z wykresu <span class="m"><span class="c">f</span></span> przez przesunięcie o 5 jednostek</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li data-poprawna>w prawo</li>
+<li>w lewo</li>
+<li>w górę</li>
+<li>w dół</li>
+</ol>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Minus w nawiasie oznacza ruch w prawo. Odpowiedź A.</p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 2 <span class="punkty">(1 pkt)</span></h3>
+<p>Parabolę <span class="m"><span class="c">y = x<sup>2</sup></span></span> przesunięto o 2 w lewo i o 3 w dół. Otrzymano wykres funkcji</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li><span class="m"><span class="c">y</span> <span class="c">= (x − 2)<sup>2</sup> − 3</span></span></li>
+<li><span class="m"><span class="c">y</span> <span class="c">= (x + 2)<sup>2</sup> + 3</span></span></li>
+<li data-poprawna><span class="m"><span class="c">y</span> <span class="c">= (x + 2)<sup>2</sup> − 3</span></span></li>
+<li><span class="m"><span class="c">y</span> <span class="c">= (x − 3)<sup>2</sup> + 2</span></span></li>
+</ol>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>W lewo: <span class="m"><span class="c">(x + 2)</span></span>, w dół: <span class="m"><span class="c">−3</span></span>. Odpowiedź C.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 3 <span class="punkty">(1 pkt)</span></h3>
+<p>Miejscem zerowym funkcji <span class="m"><span class="c">f</span></span> jest 4. Podaj miejsce zerowe funkcji <span class="m"><span class="c">g(x)</span> <span class="c">= f(x + 6)</span></span>.</p>
+<p class="wiersz-pol"><span class="m"><span class="c">x =</span></span> <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="-2" aria-label="Miejsce zerowe"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Wykres przesuwa się o 6 w lewo: <span class="m"><span class="c">4 − 6 = −2</span></span>. Sprawdzenie: <span class="m"><span class="c">g(−2)</span> <span class="c">= f(4)</span> <span class="c">= 0</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 4 <span class="punkty">(1 pkt)</span></h3>
+<p>Punkt <span class="m"><span class="c">(2, 5)</span></span> leży na wykresie funkcji <span class="m"><span class="c">f</span></span>. Jaki punkt na pewno leży na wykresie funkcji <span class="m"><span class="c">g(x)</span> <span class="c">= f(x − 1) + 4</span></span>?</p>
+<p class="wiersz-pol"><span class="m"><span class="c">x =</span></span> <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="3" aria-label="Pierwsza współrzędna"> <span class="m"><span class="c">, y =</span></span> <input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="9" aria-label="Druga współrzędna"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>O 1 w prawo i 4 w górę: <span class="m"><span class="c">(3, 9)</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 5 <span class="punkty">(1 pkt)</span></h3>
+<p>Zbiorem wartości funkcji <span class="m"><span class="c">f</span></span> jest <span class="m"><span class="c">[−2, 7]</span></span>. Zbiorem wartości funkcji <span class="m"><span class="c">g(x)</span> <span class="c">= f(x) − 5</span></span> jest</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li><span class="m"><span class="c">[3, 12]</span></span></li>
+<li><span class="m"><span class="c">[−2, 7]</span></span></li>
+<li><span class="m"><span class="c">[−2, 2]</span></span></li>
+<li data-poprawna><span class="m"><span class="c">[−7, 2]</span></span></li>
+</ol>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Wszystkie wartości maleją o 5: od <span class="m"><span class="c">−7</span></span> do 2. Odpowiedź D.</p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 6 <span class="punkty">(1 pkt)</span></h3>
+<p>Zbiorem wartości funkcji <span class="m"><span class="c">f</span></span> jest <span class="m"><span class="c">[−2, 7]</span></span>. Zbiorem wartości funkcji <span class="m"><span class="c">h(x)</span> <span class="c">= f(x − 5)</span></span> jest</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li><span class="m"><span class="c">[3, 12]</span></span></li>
+<li data-poprawna><span class="m"><span class="c">[−2, 7]</span></span></li>
+<li><span class="m"><span class="c">[−7, 2]</span></span></li>
+<li>nie da się tego ustalić</li>
+</ol>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Przesunięcie w bok nie zmienia wysokości wykresu. Odpowiedź B.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 7 <span class="punkty">(1 pkt)</span></h3>
+<p>Dziedziną funkcji <span class="m"><span class="c">f</span></span> jest <span class="m"><span class="c">[0, 8]</span></span>. Podaj końce dziedziny funkcji <span class="m"><span class="c">g(x)</span> <span class="c">= f(x + 3)</span></span>.</p>
+<p class="wiersz-pol">Od <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="-3" aria-label="Lewy koniec"> do <input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="5" aria-label="Prawy koniec"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Wykres przesuwa się o 3 w lewo: <span class="m"><span class="c">[−3, 5]</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="pf"><h3>Zadanie 8 <span class="punkty">(1 pkt)</span></h3>
+<p>Funkcja <span class="m"><span class="c">f</span></span> rośnie w przedziale <span class="m"><span class="c">[1, 4]</span></span>. Oceń prawdziwość zdań. Punkt jest za obie poprawne odpowiedzi.</p>
+<ul class="zdania">
+<li data-odp="P"><span>Funkcja <span class="m"><span class="c">g(x)</span> <span class="c">= f(x) + 10</span></span> rośnie w przedziale <span class="m"><span class="c">[1, 4]</span></span>.</span></li>
+<li data-odp="F"><span>Funkcja <span class="m"><span class="c">h(x)</span> <span class="c">= f(x − 2)</span></span> na pewno rośnie w przedziale <span class="m"><span class="c">[−1, 2]</span></span>.</span></li>
+</ul>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Pierwsze zdanie jest prawdziwe: ruch w górę nie zmienia monotoniczności. Drugie jest fałszywe: wykres przesuwa się w <strong>prawo</strong>, więc funkcja <span class="m"><span class="c">h</span></span> rośnie w <span class="m"><span class="c">[3, 6]</span></span>. O przedziale <span class="m"><span class="c">[−1, 2]</span></span> nic nie wiadomo.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 9 <span class="punkty">(1 pkt)</span></h3>
+<p>Prostą <span class="m"><span class="c">y = 2x + 1</span></span> przesunięto o 3 w prawo. Otrzymano prostą <span class="m"><span class="c">y = 2x + b</span></span>. Podaj <span class="m"><span class="c">b</span></span>.</p>
+<p class="wiersz-pol"><span class="m"><span class="c">b =</span></span> <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="-5" aria-label="Współczynnik b"></span></p>
+<div class="podpowiedz"><span class="etykieta">Podpowiedź</span><p>Zamiast <span class="m"><span class="c">x</span></span> wstaw <span class="m"><span class="c">(x − 3)</span></span> i uporządkuj.</p></div>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">2(x − 3) + 1</span> <span class="c">= 2x − 6 + 1</span> <span class="c">= 2x − 5</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="otwarte"><h3>Zadanie 10 <span class="punkty">(na dowodzenie, bez punktów)</span></h3>
+<p>Dana jest funkcja <span class="m"><span class="c">f(x)</span> <span class="c">= x<sup>2</sup> − 6x + 11</span></span>. Wykaż, że jej wykres powstaje z paraboli <span class="m"><span class="c">y = x<sup>2</sup></span></span> przez przesunięcie, i podaj, jakie.</p>
+<div class="podpowiedz"><span class="etykieta">Podpowiedź</span><p>Doprowadź wzór do postaci kanonicznej.</p></div>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">x<sup>2</sup> − 6x + 11</span> <span class="c">= x<sup>2</sup> − 6x + 9 + 2</span> <span class="c">= (x − 3)<sup>2</sup> + 2</span></span>.</p><p>Jeśli <span class="m"><span class="c">h(x) = x<sup>2</sup></span></span>, to <span class="m"><span class="c">f(x)</span> <span class="c">= h(x − 3) + 2</span></span>.</p><p>Wykres <span class="m"><span class="c">f</span></span> powstaje więc z paraboli <span class="m"><span class="c">y = x<sup>2</sup></span></span> przez przesunięcie o 3 w prawo i o 2 w górę, co należało wykazać.</p></div>
+</section>
+
+<section class="podsumowanie" aria-label="Wynik">
+  <h2 style="margin-top: 0">Twój wynik</h2>
+  <p id="wynik" role="status" aria-live="polite">Włącz obsługę JavaScript w przeglądarce, aby sprawdzać odpowiedzi.</p>
+  <button type="button" class="przycisk drugi" id="od-nowa">Zacznij od nowa</button>
+</section>
+
+<p><a href="../index.html">Wróć do spisu lekcji</a></p>
+</main>
+
+<footer class="stopka-strony">
+  Zakres: podstawa programowa, dział V „Funkcje”, punkt 12.
+  Treści zadań maturalnych pochodzą z arkuszy Centralnej Komisji Egzaminacyjnej (egzaminy.gov.pl);
+  rozwiązania i komentarze są własne.
+</footer>
+
+<script src="../zadania.js"></script>
+</body>
+</html>

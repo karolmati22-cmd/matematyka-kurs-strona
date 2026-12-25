@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>5.6 Funkcje w zadaniach praktycznych — matura podstawowa z matematyki</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<!-- Plik zbudowany z narzedzia/tresci/5-6.txt - poprawki rób tam. -->
+
+<header class="pasek">
+  <div class="pasek-srodek">
+    <a class="marka" href="../index.html">Matura z matematyki — poziom podstawowy</a>
+    <span class="sciezka">Moduł 5. Funkcje</span>
+  </div>
+</header>
+
+<main>
+<p class="nadtytul">Lekcja 5.6</p>
+<h1>Funkcje w zadaniach praktycznych</h1>
+<p class="wstep">Lot piłki, koszt przejazdu, zysk sklepu — za takimi zadaniami stoi zwykła funkcja liniowa albo kwadratowa. Trzeba tylko przetłumaczyć pytanie na język wykresu.</p>
+
+<h2>Słownik: pytanie i jego tłumaczenie</h2>
+<ul class="wzory">
+<li>„Ile na początku?”<small>wartość dla <span class="m"><span class="c">t = 0</span></span>, czyli <span class="m"><span class="c">f(0)</span></span></small></li>
+<li>„Kiedy uderzy w ziemię?”<small>wysokość równa zero: rozwiąż <span class="m"><span class="c">h(t) = 0</span></span></small></li>
+<li>„Kiedy będzie najwyżej?”<small>pierwsza współrzędna wierzchołka <span class="m"><span class="c">p</span></span></small></li>
+<li>„Jak wysoko doleci?”<small>druga współrzędna wierzchołka <span class="m"><span class="c">q</span></span></small></li>
+<li>„O ile rośnie co minutę?”<small>współczynnik <span class="m"><span class="c">a</span></span> funkcji liniowej</small></li>
+</ul>
+<p>Zawsze sprawdź sens wyniku: czas i długość nie mogą być ujemne.</p>
+
+<h2>Przykład z funkcją liniową</h2>
+<p>Taksówka: opłata początkowa 9 zł i 4 zł za każdy kilometr. Ile kilometrów można przejechać za 45 zł?</p>
+<div class="przyklad"><ul class="kroki">
+<li>Koszt przejazdu <span class="m"><span class="c">x</span></span> km: <span class="m"><span class="c">K(x)</span> <span class="c">= 4x + 9</span></span></li>
+<li>Pytanie to równanie: <span class="m"><span class="c">4x + 9 = 45</span></span></li>
+<li><span class="m"><span class="c">4x = 36</span></span>, czyli <span class="m"><span class="c">x = 9</span></span></li>
+<li class="wynik-przykladu">Można przejechać 9 km.</li>
+</ul></div>
+<p>Tu <span class="m"><span class="c">a = 4</span></span> to cena kilometra, a <span class="m"><span class="c">b = 9</span></span> to opłata, którą płaci się nawet za 0 km.</p>
+
+<h2>Zadanie z matury — krok po kroku</h2>
+<p>Najpierw spróbuj rozwiązać zadanie samodzielnie, a potem porównaj z rozwiązaniem.</p>
+
+<article class="matura"><div class="matura-naglowek"><span>Matura, maj 2026 · zadania 33.1, 33.2</span><span class="ile-pkt">2 pkt</span></div>
+<figure class="wycinek-ramka"><img class="wycinek" src="obrazy/MMAP-2605-zadanie-33.png" width="968" height="381" alt="Zadanie 33. Z poziomu ziemi wyrzucono piłeczkę pionowo do góry. Wysokość: h(t) = −4,9t² + 14,7t, czas w sekundach, wysokość w metrach. 33.1. Piłeczka po raz pierwszy uderzy w ziemię w chwili: A. 1,5 s, B. 2 s, C. 2,5 s, D. 3 s. 33.2. Największą wysokość osiągnęła w chwili: A. 1,5 s, B. 2 s, C. 2,5 s, D. 3 s."><img class="wycinek" src="obrazy/MMAP-2605-zadanie-33-1.png" width="968" height="227" alt="Zadanie 33.1. treść w opisie pierwszego obrazka"><img class="wycinek" src="obrazy/MMAP-2605-zadanie-33-2.png" width="968" height="227" alt="Zadanie 33.2. treść w opisie pierwszego obrazka"><figcaption>Treść zadania: Centralna Komisja Egzaminacyjna, arkusz MMAP-P0-100-A-2605.</figcaption></figure>
+<div class="rozw"><h3>Rozwiązanie</h3>
+<p class="pomysl"><strong>Pomysł:</strong> uderzenie w ziemię to miejsce zerowe, a największa wysokość to wierzchołek paraboli.</p>
+<ol class="kroki-m">
+<li><h4>33.1: kiedy wysokość jest równa zero</h4>
+<p>Nie ma wyrazu wolnego, więc wyłączamy <span class="m"><span class="c">t</span></span> przed nawias.</p>
+<div class="rachunek">
+<span class="m"><span class="c">−4,9t<sup>2</sup> + 14,7t</span> <span class="c">= 0</span></span>
+<span class="m"><span class="c">t(−4,9t + 14,7)</span> <span class="c">= 0</span></span>
+<div class="wiersz"><span class="m"><span class="c">t = 0</span></span> lub <span class="m"><span class="c">t = <span class="ulamek"><span>14,7</span><span>4,9</span></span> = 3</span></span></div>
+</div>
+<p>Chwila <span class="m"><span class="c">t = 0</span></span> to wyrzut, więc piłeczka spada po 3 sekundach.</p>
+</li>
+<li><h4>33.2: kiedy jest najwyżej</h4>
+<p>Wierzchołek leży w połowie między miejscami zerowymi 0 i 3.</p>
+<div class="rachunek">
+<span class="m"><span class="c">p</span> <span class="c">= <span class="ulamek"><span>0 + 3</span><span>2</span></span></span> <span class="c">= 1,5</span></span>
+</div>
+</li>
+</ol>
+<p class="odp">Odpowiedź: D oraz A</p>
+<p class="inaczej"><strong>Bonus: jak wysoko doleciała?</strong> <span class="m"><span class="c">h(1,5)</span> <span class="c">= −4,9 · 2,25 + 14,7 · 1,5</span> <span class="c">= 11,025</span></span>, czyli około 11 metrów.</p>
+</div></article>
+
+<h2>Teraz Ty</h2>
+<p>Zadanie ułożone na wzór maturalnych.</p>
+<details class="rozwin"><summary><span>Sklep sprzedaje dziennie <span class="m"><span class="c">60 − x</span></span> kubków, gdy cena wynosi <span class="m"><span class="c">x</span></span> zł. Przy jakiej cenie przychód jest największy i ile wynosi?</span></summary>
+<div class="przyklad"><ul class="kroki">
+<li>Przychód to cena razy liczba sztuk: <span class="m"><span class="c">P(x)</span> <span class="c">= x(60 − x)</span></span>.</li>
+<li>To funkcja kwadratowa z ramionami w dół i miejscami zerowymi 0 i 60.</li>
+<li><span class="m"><span class="c">p</span> <span class="c">= <span class="ulamek"><span>0 + 60</span><span>2</span></span></span> <span class="c">= 30</span></span></li>
+<li><span class="m"><span class="c">P(30)</span> <span class="c">= 30 · 30</span> <span class="c">= 900</span></span></li>
+<li class="wynik-przykladu">Przy cenie 30 zł przychód jest największy i wynosi 900 zł.</li>
+</ul></div>
+</details>
+
+<h2>Najczęstsze błędy</h2>
+<div class="uwaga"><ul class="bledy">
+<li><strong>Odpowiedź na inne pytanie.</strong> „Kiedy najwyżej” to <span class="m"><span class="c">p</span></span> (czas), „jak wysoko” to <span class="m"><span class="c">q</span></span> (metry).</li>
+<li><strong>Rozwiązanie bez sensu.</strong> Ujemny czas albo <span class="m"><span class="c">t = 0</span></span>, czyli sam początek, trzeba odrzucić i napisać dlaczego.</li>
+<li><strong>Jednostki.</strong> Jeśli wzór ma czas w sekundach, a pytanie jest o minuty, przelicz.</li>
+<li><strong>Zamiana a i b.</strong> Stała opłata to <span class="m"><span class="c">b</span></span>, opłata za każdą jednostkę to <span class="m"><span class="c">a</span></span>.</li>
+</ul></div>
+
+<h2>Poćwicz sam</h2>
+<p>Dziewięć krótkich zadań po 1 punkcie i jedno dłuższe na koniec. Każde zadanie można sprawdzić tylko raz — najpierw policz na kartce.</p>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 1 <span class="punkty">(1 pkt)</span></h3>
+<p>Abonament kosztuje 25 zł miesięcznie, a każdy gigabajt dodatkowo 3 zł. Koszt miesiąca z <span class="m"><span class="c">x</span></span> gigabajtami opisuje wzór</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li><span class="m"><span class="c">K(x)</span> <span class="c">= 25x + 3</span></span></li>
+<li data-poprawna><span class="m"><span class="c">K(x)</span> <span class="c">= 3x + 25</span></span></li>
+<li><span class="m"><span class="c">K(x) = 28x</span></span></li>
+<li><span class="m"><span class="c">K(x)</span> <span class="c">= 25 − 3x</span></span></li>
+</ol>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Stała opłata to 25, a 3 zł płaci się za każdy gigabajt. Odpowiedź B.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 2 <span class="punkty">(1 pkt)</span></h3>
+<p>W zbiorniku jest 500 litrów wody i co minutę ubywa 20 litrów. Po ilu minutach zbiornik będzie pusty?</p>
+<p class="wiersz-pol">Po <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="25" aria-label="Liczba minut"> minutach</span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">W(t)</span> <span class="c">= 500 − 20t</span> <span class="c">= 0</span></span>, więc <span class="m"><span class="c">t = 25</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 3 <span class="punkty">(1 pkt)</span></h3>
+<p>Świeca ma 24 cm i co godzinę skraca się o 1,5 cm. Jaką długość będzie mieć po 6 godzinach?</p>
+<p class="wiersz-pol">Długość w cm: <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="15" aria-label="Długość świecy"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">24 − 1,5 · 6</span> <span class="c">= 24 − 9</span> <span class="c">= 15</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 4 <span class="punkty">(1 pkt)</span></h3>
+<p>Wysokość rakiety-zabawki w metrach: <span class="m"><span class="c">h(t)</span> <span class="c">= −5t<sup>2</sup> + 30t</span></span>, czas w sekundach. Po ilu sekundach spadnie na ziemię?</p>
+<p class="wiersz-pol">Po <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="6" aria-label="Czas w sekundach"> s</span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">−5t(t − 6)</span> <span class="c">= 0</span></span>, więc <span class="m"><span class="c">t = 0</span></span> (start) lub <span class="m"><span class="c">t = 6</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 5 <span class="punkty">(1 pkt)</span></h3>
+<p>Dla rakiety z poprzedniego zadania podaj największą wysokość.</p>
+<p class="wiersz-pol">Wysokość w metrach: <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="45" aria-label="Największa wysokość"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">p = 3</span></span>, a <span class="m"><span class="c">h(3)</span> <span class="c">= −45 + 90</span> <span class="c">= 45</span></span> m.</p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 6 <span class="punkty">(1 pkt)</span></h3>
+<p>Koszt wydruku <span class="m"><span class="c">n</span></span> ulotek opisuje wzór <span class="m"><span class="c">K(n)</span> <span class="c">= 0,2n + 40</span></span> (w złotych). Liczba 40 oznacza</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li>cenę jednej ulotki</li>
+<li>liczbę ulotek</li>
+<li data-poprawna>stałą opłatę niezależną od liczby ulotek</li>
+<li>koszt 40 ulotek</li>
+</ol>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">K(0) = 40</span></span>: tyle płaci się nawet bez wydrukowania ulotki. Odpowiedź C.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 7 <span class="punkty">(1 pkt)</span></h3>
+<p>Firma A bierze 50 zł za dojazd i 80 zł za godzinę pracy, firma B 110 zł za dojazd i 60 zł za godzinę. Dla ilu godzin koszt jest taki sam?</p>
+<p class="wiersz-pol">Dla <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="3" aria-label="Liczba godzin"> godzin</span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">80x + 50</span> <span class="c">= 60x + 110</span></span>, czyli <span class="m"><span class="c">20x = 60</span></span>, więc <span class="m"><span class="c">x = 3</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="pf"><h3>Zadanie 8 <span class="punkty">(1 pkt)</span></h3>
+<p>Zysk firmy (w tysiącach zł) zależy od ceny <span class="m"><span class="c">x</span></span>: <span class="m"><span class="c">Z(x)</span> <span class="c">= −(x − 8)<sup>2</sup> + 25</span></span>. Oceń prawdziwość zdań. Punkt jest za obie poprawne odpowiedzi.</p>
+<ul class="zdania">
+<li data-odp="P"><span>Największy zysk to 25 tysięcy zł.</span></li>
+<li data-odp="F"><span>Dla ceny <span class="m"><span class="c">x = 13</span></span> firma ma stratę.</span></li>
+</ul>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Pierwsze zdanie jest prawdziwe: wierzchołek to <span class="m"><span class="c">(8, 25)</span></span>. Drugie jest fałszywe: <span class="m"><span class="c">Z(13)</span> <span class="c">= −25 + 25</span> <span class="c">= 0</span></span>, czyli nie ma ani zysku, ani straty.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 9 <span class="punkty">(1 pkt)</span></h3>
+<p>Prostokąt ma obwód 40 cm. Jeden bok oznaczono przez <span class="m"><span class="c">x</span></span>. Jego pole to <span class="m"><span class="c">P(x)</span> <span class="c">= x(20 − x)</span></span>. Podaj największe możliwe pole.</p>
+<p class="wiersz-pol">Pole w cm²: <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="100" aria-label="Największe pole"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Miejsca zerowe to 0 i 20, więc <span class="m"><span class="c">p = 10</span></span> i <span class="m"><span class="c">P(10) = 100</span></span>. Jest to kwadrat.</p></div>
+</section>
+
+<section class="zadanie" data-typ="otwarte"><h3>Zadanie 10 <span class="punkty">(na kartce, bez punktów)</span></h3>
+<p>Piłkę wyrzucono z wysokości 2 metrów. Jej wysokość opisuje wzór <span class="m"><span class="c">h(t)</span> <span class="c">= −5t<sup>2</sup> + 9t + 2</span></span>. Po jakim czasie spadnie na ziemię?</p>
+<div class="podpowiedz"><span class="etykieta">Podpowiedź</span><p>Rozwiąż równanie <span class="m"><span class="c">h(t) = 0</span></span> i odrzuć rozwiązanie bez sensu.</p></div>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">−5t<sup>2</sup> + 9t + 2</span> <span class="c">= 0</span></span>, <span class="m"><span class="c">Δ</span> <span class="c">= 81 + 40</span> <span class="c">= 121</span></span>, <span class="m"><span class="c"><span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>Δ</span> = 11</span></span>.</p><p><span class="m"><span class="c">t<sub>1</sub></span> <span class="c">= <span class="ulamek"><span>−9 + 11</span><span>−10</span></span></span> <span class="c">= −0,2</span></span> oraz <span class="m"><span class="c">t<sub>2</sub></span> <span class="c">= <span class="ulamek"><span>−9 − 11</span><span>−10</span></span></span> <span class="c">= 2</span></span>.</p><p>Czas nie może być ujemny, więc piłka spadnie po 2 sekundach.</p></div>
+</section>
+
+<section class="podsumowanie" aria-label="Wynik">
+  <h2 style="margin-top: 0">Twój wynik</h2>
+  <p id="wynik" role="status" aria-live="polite">Włącz obsługę JavaScript w przeglądarce, aby sprawdzać odpowiedzi.</p>
+  <button type="button" class="przycisk drugi" id="od-nowa">Zacznij od nowa</button>
+</section>
+
+<p><a href="../index.html">Wróć do spisu lekcji</a></p>
+</main>
+
+<footer class="stopka-strony">
+  Zakres: podstawa programowa, dział V „Funkcje”, punkt 11.
+  Treści zadań maturalnych pochodzą z arkuszy Centralnej Komisji Egzaminacyjnej (egzaminy.gov.pl);
+  rozwiązania i komentarze są własne.
+</footer>
+
+<script src="../zadania.js"></script>
+</body>
+</html>

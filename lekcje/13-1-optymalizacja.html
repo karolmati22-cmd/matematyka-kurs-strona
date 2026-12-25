@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>13.1 Zadania optymalizacyjne z funkcją kwadratową — matura podstawowa z matematyki</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<!-- Plik zbudowany z narzedzia/tresci/13-1.txt - poprawki rób tam. -->
+
+<header class="pasek">
+  <div class="pasek-srodek">
+    <a class="marka" href="../index.html">Matura z matematyki — poziom podstawowy</a>
+    <span class="sciezka">Moduł 13. Optymalizacja</span>
+  </div>
+</header>
+
+<main>
+<p class="nadtytul">Lekcja 13.1</p>
+<h1>Zadania optymalizacyjne z funkcją kwadratową</h1>
+<p class="wstep">„Dla jakiego <span class="m"><span class="c">x</span></span> pole jest największe?” W maju 2025 i w grudniu 2026 tak brzmiało ostatnie zadanie arkusza, za 4 i 3 punkty. Ma ono stały plan, a punkty dostajesz za kolejne kroki, nawet gdy nie dojdziesz do końca.</p>
+
+<h2>Plan na każde takie zadanie</h2>
+<ul class="wzory">
+<li>1. Oznacz<small>zapisz, co oznacza <span class="m"><span class="c">x</span></span>, i wyraź przez <span class="m"><span class="c">x</span></span> pozostałe długości</small></li>
+<li>2. Dziedzina<small>każda długość musi być dodatnia. Stąd wychodzi przedział dla <span class="m"><span class="c">x</span></span></small></li>
+<li>3. Wzór funkcji<small>zapisz pole albo objętość za pomocą <span class="m"><span class="c">x</span></span> i uporządkuj do <span class="m"><span class="c">ax<sup>2</sup> + bx + c</span></span></small></li>
+<li>4. Wierzchołek<small>policz <span class="m"><span class="c">p = −<span class="ulamek"><span>b</span><span>2a</span></span></span></span></small></li>
+<li>5. Sprawdzenie i odpowiedź<small>czy <span class="m"><span class="c">p</span></span> jest w dziedzinie i czy to na pewno największa wartość</small></li>
+</ul>
+
+<h2>Dlaczego wierzchołek</h2>
+<p>Wykresem funkcji kwadratowej jest parabola. Jeśli ramiona idą w dół (<span class="m"><span class="c">a &lt; 0</span></span>), to najwyższy punkt jest w wierzchołku. Jeśli idą w górę (<span class="m"><span class="c">a &gt; 0</span></span>), w wierzchołku jest najniższy.</p>
+<svg class="rysunek" style="max-width: 20rem" viewBox="-6 -6 312 687" role="img" aria-label="Fragment paraboli y = −x² + 10x dla x od 0 do 10. Wierzchołek W = (5, 25) jest najwyższym punktem"><line x1="0.0" y1="0" x2="0.0" y2="675.0" stroke="#d5e3e6"/><line x1="25.0" y1="0" x2="25.0" y2="675.0" stroke="#d5e3e6"/><line x1="50.0" y1="0" x2="50.0" y2="675.0" stroke="#d5e3e6"/><line x1="75.0" y1="0" x2="75.0" y2="675.0" stroke="#d5e3e6"/><line x1="100.0" y1="0" x2="100.0" y2="675.0" stroke="#d5e3e6"/><line x1="125.0" y1="0" x2="125.0" y2="675.0" stroke="#d5e3e6"/><line x1="150.0" y1="0" x2="150.0" y2="675.0" stroke="#d5e3e6"/><line x1="175.0" y1="0" x2="175.0" y2="675.0" stroke="#d5e3e6"/><line x1="200.0" y1="0" x2="200.0" y2="675.0" stroke="#d5e3e6"/><line x1="225.0" y1="0" x2="225.0" y2="675.0" stroke="#d5e3e6"/><line x1="250.0" y1="0" x2="250.0" y2="675.0" stroke="#d5e3e6"/><line x1="275.0" y1="0" x2="275.0" y2="675.0" stroke="#d5e3e6"/><line x1="300.0" y1="0" x2="300.0" y2="675.0" stroke="#d5e3e6"/><line x1="0" y1="675.0" x2="300" y2="675.0" stroke="#d5e3e6"/><line x1="0" y1="650.0" x2="300" y2="650.0" stroke="#d5e3e6"/><line x1="0" y1="625.0" x2="300" y2="625.0" stroke="#d5e3e6"/><line x1="0" y1="600.0" x2="300" y2="600.0" stroke="#d5e3e6"/><line x1="0" y1="575.0" x2="300" y2="575.0" stroke="#d5e3e6"/><line x1="0" y1="550.0" x2="300" y2="550.0" stroke="#d5e3e6"/><line x1="0" y1="525.0" x2="300" y2="525.0" stroke="#d5e3e6"/><line x1="0" y1="500.0" x2="300" y2="500.0" stroke="#d5e3e6"/><line x1="0" y1="475.0" x2="300" y2="475.0" stroke="#d5e3e6"/><line x1="0" y1="450.0" x2="300" y2="450.0" stroke="#d5e3e6"/><line x1="0" y1="425.0" x2="300" y2="425.0" stroke="#d5e3e6"/><line x1="0" y1="400.0" x2="300" y2="400.0" stroke="#d5e3e6"/><line x1="0" y1="375.0" x2="300" y2="375.0" stroke="#d5e3e6"/><line x1="0" y1="350.0" x2="300" y2="350.0" stroke="#d5e3e6"/><line x1="0" y1="325.0" x2="300" y2="325.0" stroke="#d5e3e6"/><line x1="0" y1="300.0" x2="300" y2="300.0" stroke="#d5e3e6"/><line x1="0" y1="275.0" x2="300" y2="275.0" stroke="#d5e3e6"/><line x1="0" y1="250.0" x2="300" y2="250.0" stroke="#d5e3e6"/><line x1="0" y1="225.0" x2="300" y2="225.0" stroke="#d5e3e6"/><line x1="0" y1="200.0" x2="300" y2="200.0" stroke="#d5e3e6"/><line x1="0" y1="175.0" x2="300" y2="175.0" stroke="#d5e3e6"/><line x1="0" y1="150.0" x2="300" y2="150.0" stroke="#d5e3e6"/><line x1="0" y1="125.0" x2="300" y2="125.0" stroke="#d5e3e6"/><line x1="0" y1="100.0" x2="300" y2="100.0" stroke="#d5e3e6"/><line x1="0" y1="75.0" x2="300" y2="75.0" stroke="#d5e3e6"/><line x1="0" y1="50.0" x2="300" y2="50.0" stroke="#d5e3e6"/><line x1="0" y1="25.0" x2="300" y2="25.0" stroke="#d5e3e6"/><line x1="0" y1="0.0" x2="300" y2="0.0" stroke="#d5e3e6"/><g stroke="#134e4a" stroke-width="1.5"><line x1="0" y1="650.0" x2="300" y2="650.0"/><line x1="25.0" y1="0" x2="25.0" y2="675.0"/></g><path d="M305 650.0 l-9 -4 v8 Z M25.0 -5 l-4 9 h8 Z" fill="#134e4a"/><polyline points="25.0,650.0 25.4,645.8 25.8,641.7 26.2,637.6 26.7,633.4 27.1,629.3 27.5,625.2 27.9,621.2 28.3,617.1 28.7,613.1 29.2,609.0 29.6,605.0 30.0,601.0 30.4,597.0 30.8,593.0 31.2,589.1 31.7,585.1 32.1,581.2 32.5,577.2 32.9,573.3 33.3,569.4 33.8,565.6 34.2,561.7 34.6,557.8 35.0,554.0 35.4,550.2 35.8,546.4 36.2,542.6 36.7,538.8 37.1,535.0 37.5,531.2 37.9,527.5 38.3,523.8 38.8,520.1 39.2,516.4 39.6,512.7 40.0,509.0 40.4,505.3 40.8,501.7 41.2,498.1 41.7,494.4 42.1,490.8 42.5,487.2 42.9,483.7 43.3,480.1 43.8,476.6 44.2,473.0 44.6,469.5 45.0,466.0 45.4,462.5 45.8,459.0 46.2,455.6 46.7,452.1 47.1,448.7 47.5,445.2 47.9,441.8 48.3,438.4 48.8,435.1 49.2,431.7 49.6,428.3 50.0,425.0 50.4,421.7 50.8,418.4 51.2,415.1 51.7,411.8 52.1,408.5 52.5,405.2 52.9,402.0 53.3,398.8 53.8,395.6 54.2,392.4 54.6,389.2 55.0,386.0 55.4,382.8 55.8,379.7 56.2,376.6 56.7,373.4 57.1,370.3 57.5,367.2 57.9,364.2 58.3,361.1 58.8,358.1 59.2,355.0 59.6,352.0 60.0,349.0 60.4,346.0 60.8,343.0 61.3,340.1 61.7,337.1 62.1,334.2 62.5,331.2 62.9,328.3 63.3,325.4 63.7,322.6 64.2,319.7 64.6,316.8 65.0,314.0 65.4,311.2 65.8,308.4 66.2,305.6 66.7,302.8 67.1,300.0 67.5,297.2 67.9,294.5 68.3,291.8 68.8,289.1 69.2,286.4 69.6,283.7 70.0,281.0 70.4,278.3 70.8,275.7 71.2,273.1 71.7,270.4 72.1,267.8 72.5,265.2 72.9,262.7 73.3,260.1 73.8,257.6 74.2,255.0 74.6,252.5 75.0,250.0 75.4,247.5 75.8,245.0 76.2,242.6 76.7,240.1 77.1,237.7 77.5,235.2 77.9,232.8 78.3,230.4 78.8,228.1 79.2,225.7 79.6,223.3 80.0,221.0 80.4,218.7 80.8,216.4 81.2,214.1 81.7,211.8 82.1,209.5 82.5,207.2 82.9,205.0 83.3,202.8 83.8,200.6 84.2,198.4 84.6,196.2 85.0,194.0 85.4,191.8 85.8,189.7 86.2,187.6 86.7,185.4 87.1,183.3 87.5,181.2 87.9,179.2 88.3,177.1 88.8,175.1 89.2,173.0 89.6,171.0 90.0,169.0 90.4,167.0 90.8,165.0 91.2,163.1 91.7,161.1 92.1,159.2 92.5,157.2 92.9,155.3 93.3,153.4 93.8,151.6 94.2,149.7 94.6,147.8 95.0,146.0 95.4,144.2 95.8,142.4 96.2,140.6 96.7,138.8 97.1,137.0 97.5,135.2 97.9,133.5 98.3,131.8 98.8,130.1 99.2,128.4 99.6,126.7 100.0,125.0 100.4,123.3 100.8,121.7 101.2,120.1 101.7,118.4 102.1,116.8 102.5,115.2 102.9,113.7 103.3,112.1 103.8,110.6 104.2,109.0 104.6,107.5 105.0,106.0 105.4,104.5 105.8,103.0 106.2,101.6 106.7,100.1 107.1,98.7 107.5,97.2 107.9,95.8 108.3,94.4 108.7,93.1 109.2,91.7 109.6,90.3 110.0,89.0 110.4,87.7 110.8,86.4 111.2,85.1 111.7,83.8 112.1,82.5 112.5,81.2 112.9,80.0 113.3,78.8 113.8,77.6 114.2,76.4 114.6,75.2 115.0,74.0 115.4,72.8 115.8,71.7 116.3,70.6 116.7,69.4 117.1,68.3 117.5,67.2 117.9,66.2 118.3,65.1 118.8,64.1 119.2,63.0 119.6,62.0 120.0,61.0 120.4,60.0 120.8,59.0 121.2,58.1 121.7,57.1 122.1,56.2 122.5,55.2 122.9,54.3 123.3,53.4 123.8,52.6 124.2,51.7 124.6,50.8 125.0,50.0 125.4,49.2 125.8,48.4 126.2,47.6 126.7,46.8 127.1,46.0 127.5,45.2 127.9,44.5 128.3,43.8 128.8,43.1 129.2,42.4 129.6,41.7 130.0,41.0 130.4,40.3 130.8,39.7 131.2,39.1 131.7,38.4 132.1,37.8 132.5,37.2 132.9,36.7 133.3,36.1 133.8,35.6 134.2,35.0 134.6,34.5 135.0,34.0 135.4,33.5 135.8,33.0 136.2,32.6 136.7,32.1 137.1,31.7 137.5,31.2 137.9,30.8 138.3,30.4 138.8,30.1 139.2,29.7 139.6,29.3 140.0,29.0 140.4,28.7 140.8,28.4 141.2,28.1 141.7,27.8 142.1,27.5 142.5,27.3 142.9,27.0 143.3,26.8 143.8,26.6 144.2,26.4 144.6,26.2 145.0,26.0 145.4,25.8 145.8,25.7 146.2,25.6 146.7,25.4 147.1,25.3 147.5,25.3 147.9,25.2 148.3,25.1 148.8,25.1 149.2,25.0 149.6,25.0 150.0,25.0 150.4,25.0 150.8,25.0 151.2,25.1 151.7,25.1 152.1,25.2 152.5,25.2 152.9,25.3 153.3,25.4 153.8,25.6 154.2,25.7 154.6,25.8 155.0,26.0 155.4,26.2 155.8,26.4 156.2,26.6 156.7,26.8 157.1,27.0 157.5,27.2 157.9,27.5 158.3,27.8 158.8,28.1 159.2,28.4 159.6,28.7 160.0,29.0 160.4,29.3 160.8,29.7 161.2,30.1 161.7,30.4 162.1,30.8 162.5,31.2 162.9,31.7 163.3,32.1 163.8,32.6 164.2,33.0 164.6,33.5 165.0,34.0 165.4,34.5 165.8,35.0 166.2,35.6 166.7,36.1 167.1,36.7 167.5,37.2 167.9,37.8 168.3,38.4 168.8,39.1 169.2,39.7 169.6,40.3 170.0,41.0 170.4,41.7 170.8,42.4 171.2,43.1 171.7,43.8 172.1,44.5 172.5,45.2 172.9,46.0 173.3,46.8 173.8,47.6 174.2,48.4 174.6,49.2 175.0,50.0 175.4,50.8 175.8,51.7 176.2,52.6 176.7,53.4 177.1,54.3 177.5,55.2 177.9,56.2 178.3,57.1 178.8,58.1 179.2,59.0 179.6,60.0 180.0,61.0 180.4,62.0 180.8,63.0 181.2,64.1 181.7,65.1 182.1,66.2 182.5,67.2 182.9,68.3 183.3,69.4 183.8,70.6 184.2,71.7 184.6,72.8 185.0,74.0 185.4,75.2 185.8,76.4 186.2,77.6 186.7,78.8 187.1,80.0 187.5,81.2 187.9,82.5 188.3,83.8 188.8,85.1 189.2,86.4 189.6,87.7 190.0,89.0 190.4,90.3 190.8,91.7 191.2,93.1 191.7,94.4 192.1,95.8 192.5,97.2 192.9,98.7 193.3,100.1 193.8,101.6 194.2,103.0 194.6,104.5 195.0,106.0 195.4,107.5 195.8,109.0 196.2,110.6 196.7,112.1 197.1,113.7 197.5,115.3 197.9,116.8 198.3,118.4 198.8,120.1 199.2,121.7 199.6,123.3 200.0,125.0 200.4,126.7 200.8,128.4 201.3,130.1 201.7,131.8 202.1,133.5 202.5,135.2 202.9,137.0 203.3,138.8 203.8,140.6 204.2,142.4 204.6,144.2 205.0,146.0 205.4,147.8 205.8,149.7 206.2,151.6 206.7,153.4 207.1,155.3 207.5,157.2 207.9,159.2 208.3,161.1 208.8,163.1 209.2,165.0 209.6,167.0 210.0,169.0 210.4,171.0 210.8,173.0 211.2,175.1 211.7,177.1 212.1,179.2 212.5,181.2 212.9,183.3 213.3,185.4 213.8,187.6 214.2,189.7 214.6,191.8 215.0,194.0 215.4,196.2 215.8,198.4 216.2,200.6 216.7,202.8 217.1,205.0 217.5,207.3 217.9,209.5 218.3,211.8 218.8,214.1 219.2,216.4 219.6,218.7 220.0,221.0 220.4,223.3 220.8,225.7 221.2,228.1 221.7,230.4 222.1,232.8 222.5,235.3 222.9,237.7 223.3,240.1 223.7,242.6 224.2,245.0 224.6,247.5 225.0,250.0 225.4,252.5 225.8,255.0 226.3,257.6 226.7,260.1 227.1,262.7 227.5,265.2 227.9,267.8 228.3,270.4 228.8,273.1 229.2,275.7 229.6,278.3 230.0,281.0 230.4,283.7 230.8,286.4 231.2,289.1 231.7,291.8 232.1,294.5 232.5,297.3 232.9,300.0 233.3,302.8 233.8,305.6 234.2,308.4 234.6,311.2 235.0,314.0 235.4,316.8 235.8,319.7 236.2,322.6 236.7,325.4 237.1,328.3 237.5,331.2 237.9,334.2 238.3,337.1 238.8,340.1 239.2,343.0 239.6,346.0 240.0,349.0 240.4,352.0 240.8,355.0 241.2,358.1 241.7,361.1 242.1,364.2 242.5,367.2 242.9,370.3 243.3,373.4 243.8,376.6 244.2,379.7 244.6,382.8 245.0,386.0 245.4,389.2 245.8,392.4 246.2,395.6 246.7,398.8 247.1,402.0 247.5,405.3 247.9,408.5 248.3,411.8 248.7,415.1 249.2,418.4 249.6,421.7 250.0,425.0 250.4,428.3 250.8,431.7 251.3,435.1 251.7,438.4 252.1,441.8 252.5,445.2 252.9,448.7 253.3,452.1 253.8,455.6 254.2,459.0 254.6,462.5 255.0,466.0 255.4,469.5 255.8,473.0 256.2,476.6 256.7,480.1 257.1,483.7 257.5,487.3 257.9,490.8 258.3,494.4 258.8,498.1 259.2,501.7 259.6,505.3 260.0,509.0 260.4,512.7 260.8,516.4 261.2,520.1 261.7,523.8 262.1,527.5 262.5,531.2 262.9,535.0 263.3,538.8 263.8,542.6 264.2,546.4 264.6,550.2 265.0,554.0 265.4,557.8 265.8,561.7 266.2,565.6 266.7,569.4 267.1,573.3 267.5,577.2 267.9,581.2 268.3,585.1 268.8,589.1 269.2,593.0 269.6,597.0 270.0,601.0 270.4,605.0 270.8,609.0 271.2,613.1 271.7,617.1 272.1,621.2 272.5,625.3 272.9,629.3 273.3,633.4 273.8,637.6 274.2,641.7 274.6,645.8 275.0,650.0" fill="none" stroke="#0f766e" stroke-width="2.5"/><g font-family="Cambria Math, Cambria, Times New Roman, serif" font-size="13" fill="#134e4a" stroke="#f0fdfa" stroke-width="3" paint-order="stroke"><text x="0.0" y="664.0" text-anchor="middle">−1</text><text x="50.0" y="664.0" text-anchor="middle">1</text><text x="75.0" y="664.0" text-anchor="middle">2</text><text x="100.0" y="664.0" text-anchor="middle">3</text><text x="125.0" y="664.0" text-anchor="middle">4</text><text x="150.0" y="664.0" text-anchor="middle">5</text><text x="175.0" y="664.0" text-anchor="middle">6</text><text x="200.0" y="664.0" text-anchor="middle">7</text><text x="225.0" y="664.0" text-anchor="middle">8</text><text x="250.0" y="664.0" text-anchor="middle">9</text><text x="275.0" y="664.0" text-anchor="middle">10</text><text x="20.0" y="679.0" text-anchor="end">−1</text><text x="20.0" y="629.0" text-anchor="end">1</text><text x="20.0" y="604.0" text-anchor="end">2</text><text x="20.0" y="579.0" text-anchor="end">3</text><text x="20.0" y="554.0" text-anchor="end">4</text><text x="20.0" y="529.0" text-anchor="end">5</text><text x="20.0" y="504.0" text-anchor="end">6</text><text x="20.0" y="479.0" text-anchor="end">7</text><text x="20.0" y="454.0" text-anchor="end">8</text><text x="20.0" y="429.0" text-anchor="end">9</text><text x="20.0" y="404.0" text-anchor="end">10</text><text x="20.0" y="379.0" text-anchor="end">11</text><text x="20.0" y="354.0" text-anchor="end">12</text><text x="20.0" y="329.0" text-anchor="end">13</text><text x="20.0" y="304.0" text-anchor="end">14</text><text x="20.0" y="279.0" text-anchor="end">15</text><text x="20.0" y="254.0" text-anchor="end">16</text><text x="20.0" y="229.0" text-anchor="end">17</text><text x="20.0" y="204.0" text-anchor="end">18</text><text x="20.0" y="179.0" text-anchor="end">19</text><text x="20.0" y="154.0" text-anchor="end">20</text><text x="20.0" y="129.0" text-anchor="end">21</text><text x="20.0" y="104.0" text-anchor="end">22</text><text x="20.0" y="79.0" text-anchor="end">23</text><text x="20.0" y="54.0" text-anchor="end">24</text><text x="20.0" y="29.0" text-anchor="end">25</text><text x="294" y="643.0" font-style="italic">x</text><text x="33.0" y="9" font-style="italic">y</text></g><circle cx="25.0" cy="650.0" r="4" fill="#0f766e" stroke="#0f766e" stroke-width="2"/><circle cx="275.0" cy="650.0" r="4" fill="#0f766e" stroke="#0f766e" stroke-width="2"/><circle cx="150.0" cy="25.0" r="4.5" fill="#c2410c" stroke="#ffffff" stroke-width="1.5"/><text x="157.0" y="18.0" font-family="Cambria Math, Cambria, Times New Roman, serif" font-size="16" font-style="italic" fill="#9a3412" stroke="#f0fdfa" stroke-width="3" paint-order="stroke">W</text></svg>
+<p>Ta parabola to pole prostokąta o obwodzie 20. Jeden bok to <span class="m"><span class="c">x</span></span>, drugi to <span class="m"><span class="c">10 − x</span></span>.</p>
+<div class="przyklad"><ul class="kroki">
+<li><span class="m"><span class="c">P(x)</span> <span class="c">= x(10 − x)</span> <span class="c">= −x<sup>2</sup> + 10x</span></span>, gdzie <span class="m"><span class="c">x ∈ (0, 10)</span></span></li>
+<li><span class="m"><span class="c">p</span> <span class="c">= −<span class="ulamek"><span>10</span><span>2 · (−1)</span></span></span> <span class="c">= 5</span></span></li>
+<li class="wynik-przykladu">Największe pole: <span class="m"><span class="c">P(5) = 25</span></span></li>
+</ul></div>
+<details class="rozwin"><summary><span>Przykład: siatka przy ścianie</span></summary>
+<p>Mamy 40 m siatki. Chcemy ogrodzić prostokątny wybieg, który jednym bokiem przylega do ściany budynku. Przy ścianie siatka nie jest potrzebna. Jakie wymiary dają największe pole?</p>
+<p>Oznaczmy przez <span class="m"><span class="c">x</span></span> bok prostopadły do ściany. Są dwa takie boki, więc trzeci ma <span class="m"><span class="c">40 − 2x</span></span>.</p>
+<div class="przyklad"><ul class="kroki">
+<li>Dziedzina: <span class="m"><span class="c">x &gt; 0</span></span> i <span class="m"><span class="c">40 − 2x &gt; 0</span></span>, czyli <span class="m"><span class="c">x ∈ (0, 20)</span></span></li>
+<li><span class="m"><span class="c">P(x)</span> <span class="c">= x(40 − 2x)</span> <span class="c">= −2x<sup>2</sup> + 40x</span></span></li>
+<li><span class="m"><span class="c">p</span> <span class="c">= −<span class="ulamek"><span>40</span><span>2 · (−2)</span></span></span> <span class="c">= 10</span></span></li>
+<li class="wynik-przykladu">Wymiary: 10 m i 20 m, pole 200 m²</li>
+</ul></div>
+</details>
+
+<h2>Zadanie z matury — krok po kroku</h2>
+<p>Zadanie za 4 punkty z maja 2025. Najpierw spróbuj rozwiązać je samodzielnie.</p>
+
+<article class="matura"><div class="matura-naglowek"><span>Matura, maj 2025 · zadanie 31</span><span class="ile-pkt">4 pkt</span></div>
+<figure class="wycinek-ramka"><img class="wycinek" src="obrazy/MMAP-2505-zadanie-31.png" width="968" height="861" alt="Zadanie 31. Prostopadłościany, w których krawędź BC ma długość 4, a suma długości trzech krawędzi wychodzących z jednego wierzchołka jest równa 15. Krawędź AB ma długość x. Wyznacz wzór i dziedzinę funkcji P opisującej pole powierzchni całkowitej w zależności od x, a następnie oblicz x, dla którego pole jest największe. Zapisz obliczenia."><figcaption>Treść zadania: Centralna Komisja Egzaminacyjna, arkusz MMAP-P0-100-A-2505.</figcaption></figure>
+<div class="rozw"><h3>Rozwiązanie</h3>
+<p class="pomysl"><strong>Pomysł:</strong> jedna krawędź to 4, druga <span class="m"><span class="c">x</span></span>, a trzecia to reszta z 15.</p>
+<ol class="kroki-m">
+<li><h4>Wyraź trzecią krawędź</h4>
+<div class="rachunek">
+<span class="m"><span class="c">15 − 4 − x</span> <span class="c">= 11 − x</span></span>
+</div>
+</li>
+<li><h4>Ustal dziedzinę</h4>
+<p>Musi być <span class="m"><span class="c">x &gt; 0</span></span> oraz <span class="m"><span class="c">11 − x &gt; 0</span></span>.</p>
+<div class="rachunek">
+<span class="m"><span class="c">x ∈ (0, 11)</span></span>
+</div>
+</li>
+<li><h4>Zapisz pole powierzchni całkowitej</h4>
+<div class="rachunek">
+<span class="m"><span class="c">P(x)</span> = 2 · (4x + 4(11 − x) + x(11 − x))</span>
+<span class="m"><span class="c">P(x)</span> = 2 · (4x + 44 − 4x + 11x − x<sup>2</sup>)</span>
+<span class="m"><span class="c">P(x)</span> <span class="c">= −2x<sup>2</sup> + 22x + 88</span></span>
+</div>
+</li>
+<li><h4>Policz wierzchołek</h4>
+<div class="rachunek">
+<span class="m"><span class="c">p</span> <span class="c">= −<span class="ulamek"><span>22</span><span>2 · (−2)</span></span></span> <span class="c">= 5,5</span></span>
+</div>
+</li>
+<li><h4>Sprawdź i odpowiedz</h4>
+<p>Współczynnik <span class="m"><span class="c">a = −2</span></span> jest ujemny, więc w wierzchołku jest wartość największa. Liczba <span class="m"><span class="c">5,5</span></span> należy do dziedziny.</p>
+</li>
+</ol>
+<p class="odp">Odpowiedź: P(x) = −2x² + 22x + 88, dziedzina (0, 11), pole jest największe dla x = 5,5</p>
+</div></article>
+
+<h2>Teraz Ty</h2>
+
+<article class="matura"><div class="matura-naglowek"><span>Matura próbna, grudzień 2026 · zadanie 34</span><span class="ile-pkt">3 pkt</span></div>
+<figure class="wycinek-ramka"><img class="wycinek" src="obrazy/MMAP-2612-zadanie-34.png" width="968" height="899" alt="Zadanie 34. Kwadrat ABCD o boku 12. Punkty K, L i M leżą odpowiednio na bokach AD, BC i CD, przy czym AK = x, DM = 2x, CL = 3x, a x należy do przedziału (0, 4). P(x) oznacza pole trójkąta KLM. Wyznacz wzór funkcji P i oblicz x, dla którego pole jest najmniejsze. Zapisz obliczenia."><figcaption>Treść zadania: Centralna Komisja Egzaminacyjna, arkusz MMAP-P0-100-2612.</figcaption></figure>
+<div class="rozw"><h3>Rozwiązanie</h3>
+<details class="rozwin"><summary>Pokaż rozwiązanie</summary>
+<ol class="kroki-m">
+<li><h4>Wybierz sposób</h4>
+<p>Pole trójkąta <span class="m"><span class="c">KLM</span></span> to pole kwadratu bez trzech figur w rogach: trapezu na dole i dwóch trójkątów prostokątnych na górze.</p>
+</li>
+<li><h4>Zapisz potrzebne odcinki</h4>
+<div class="rachunek">
+<div class="wiersz"><span class="m"><span class="c">|AK| = x</span></span>, <span class="m"><span class="c">|KD|</span> <span class="c">= 12 − x</span></span></div>
+<div class="wiersz"><span class="m"><span class="c">|DM| = 2x</span></span>, <span class="m"><span class="c">|MC|</span> <span class="c">= 12 − 2x</span></span></div>
+<div class="wiersz"><span class="m"><span class="c">|CL| = 3x</span></span>, <span class="m"><span class="c">|LB|</span> <span class="c">= 12 − 3x</span></span></div>
+</div>
+</li>
+<li><h4>Policz to, co odcinasz</h4>
+<p>Trapez <span class="m"><span class="c">ABLK</span></span>:</p>
+<div class="rachunek">
+<span class="m"><span class="c"><span class="ulamek"><span>x + (12 − 3x)</span><span>2</span></span> · 12</span> <span class="c">= 72 − 12x</span></span>
+</div>
+<p>Trójkąt <span class="m"><span class="c">KDM</span></span>:</p>
+<div class="rachunek">
+<span class="m"><span class="c"><span class="ulamek"><span>1</span><span>2</span></span> · 2x(12 − x)</span> <span class="c">= 12x − x<sup>2</sup></span></span>
+</div>
+<p>Trójkąt <span class="m"><span class="c">MCL</span></span>:</p>
+<div class="rachunek">
+<span class="m"><span class="c"><span class="ulamek"><span>1</span><span>2</span></span> · 3x(12 − 2x)</span> <span class="c">= 18x − 3x<sup>2</sup></span></span>
+</div>
+</li>
+<li><h4>Odejmij od pola kwadratu</h4>
+<div class="rachunek">
+<span class="m"><span class="c">P(x)</span> = 144 − (72 − 12x) − (12x − x<sup>2</sup>) − (18x − 3x<sup>2</sup>)</span>
+<span class="m"><span class="c">P(x)</span> <span class="c">= 4x<sup>2</sup> − 18x + 72</span></span>
+</div>
+</li>
+<li><h4>Policz wierzchołek</h4>
+<div class="rachunek">
+<span class="m"><span class="c">p</span> <span class="c">= −<span class="ulamek"><span>−18</span><span>2 · 4</span></span></span> <span class="c">= <span class="ulamek"><span>9</span><span>4</span></span></span></span>
+</div>
+<p>Współczynnik <span class="m"><span class="c">a = 4</span></span> jest dodatni, więc w wierzchołku jest wartość najmniejsza. Liczba <span class="m"><span class="c"><span class="ulamek"><span>9</span><span>4</span></span> = 2,25</span></span> należy do przedziału <span class="m"><span class="c">(0, 4)</span></span>.</p>
+</li>
+</ol>
+<p class="odp">Odpowiedź: P(x) = 4x² − 18x + 72, pole jest najmniejsze dla x = 9/4</p>
+</details>
+</div></article>
+
+<h2>Najczęstsze błędy</h2>
+<div class="uwaga"><ul class="bledy">
+<li><strong>Brak dziedziny.</strong> Za nią jest osobny punkt. Zapisz warunek dla każdej długości.</li>
+<li><strong>Sam wierzchołek bez wyjaśnienia.</strong> Dopisz, że <span class="m"><span class="c">a &lt; 0</span></span>, więc jest to wartość największa, i że <span class="m"><span class="c">p</span></span> leży w dziedzinie.</li>
+<li><strong>Zła odpowiedź na pytanie.</strong> Sprawdź, czy pytają o <span class="m"><span class="c">x</span></span>, o wymiary, czy o największe pole.</li>
+<li><strong>Błąd przy nawiasach.</strong> Po podstawieniu dziel zadanie na małe kroki i opuszczaj jeden nawias naraz.</li>
+</ul></div>
+
+<h2>Poćwicz sam</h2>
+<p>Dziewięć krótkich zadań po 1 punkcie i jedno dłuższe na koniec. Każde zadanie można sprawdzić tylko raz — najpierw policz na kartce.</p>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 1 <span class="punkty">(1 pkt)</span></h3>
+<p>Dla jakiego <span class="m"><span class="c">x</span></span> funkcja <span class="m"><span class="c">f(x)</span> <span class="c">= −x<sup>2</sup> + 14x − 3</span></span> osiąga największą wartość?</p>
+<p class="wiersz-pol"><span class="m"><span class="c">x =</span></span> <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="7" aria-label="Argument wierzchołka"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">p = −<span class="ulamek"><span>14</span><span>−2</span></span> = 7</span></span></p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 2 <span class="punkty">(1 pkt)</span></h3>
+<p>Prostokąt ma obwód 36. Jakie jest jego największe możliwe pole?</p>
+<p class="wiersz-pol">Pole: <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="81" aria-label="Największe pole"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">P(x)</span> <span class="c">= x(18 − x)</span></span>, <span class="m"><span class="c">p = 9</span></span>. <span class="m"><span class="c">P(9)</span> <span class="c">= 9 · 9</span> <span class="c">= 81</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 3 <span class="punkty">(1 pkt)</span></h3>
+<p>Boki prostokąta mają długości <span class="m"><span class="c">x</span></span> i <span class="m"><span class="c">24 − 3x</span></span>. Dziedziną funkcji opisującej jego pole jest</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li><span class="m"><span class="c">(0, 24)</span></span></li>
+<li data-poprawna><span class="m"><span class="c">(0, 8)</span></span></li>
+<li><span class="m"><span class="c">(3, 24)</span></span></li>
+<li><span class="m"><span class="c">(0, 21)</span></span></li>
+</ol>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">x &gt; 0</span></span> i <span class="m"><span class="c">24 − 3x &gt; 0</span></span>, czyli <span class="m"><span class="c">x &lt; 8</span></span>. Odpowiedź B.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 4 <span class="punkty">(1 pkt)</span></h3>
+<p>Dla jakiego <span class="m"><span class="c">x</span></span> prostokąt o bokach <span class="m"><span class="c">x</span></span> i <span class="m"><span class="c">24 − 3x</span></span> ma największe pole?</p>
+<p class="wiersz-pol"><span class="m"><span class="c">x =</span></span> <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="4" aria-label="Wartość x"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">P(x)</span> <span class="c">= −3x<sup>2</sup> + 24x</span></span>, więc <span class="m"><span class="c">p = −<span class="ulamek"><span>24</span><span>−6</span></span> = 4</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 5 <span class="punkty">(1 pkt)</span></h3>
+<p>Suma dwóch liczb jest równa 10. Najmniejsza możliwa suma ich kwadratów to</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li>25</li>
+<li data-poprawna>50</li>
+<li>52</li>
+<li>100</li>
+</ol>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">x<sup>2</sup> + (10 − x)<sup>2</sup></span> <span class="c">= 2x<sup>2</sup> − 20x + 100</span></span>, <span class="m"><span class="c">p = 5</span></span>. Wartość: <span class="m"><span class="c">25 + 25 = 50</span></span>. Odpowiedź B.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 6 <span class="punkty">(1 pkt)</span></h3>
+<p>Suma przyprostokątnych trójkąta prostokątnego jest równa 12. Jakie jest największe możliwe pole tego trójkąta?</p>
+<p class="wiersz-pol">Pole: <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="18" aria-label="Największe pole trójkąta"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">P(x)</span> <span class="c">= <span class="ulamek"><span>1</span><span>2</span></span>x(12 − x)</span></span>, <span class="m"><span class="c">p = 6</span></span>. <span class="m"><span class="c">P(6)</span> <span class="c">= <span class="ulamek"><span>1</span><span>2</span></span> · 6 · 6</span> <span class="c">= 18</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="pf"><h3>Zadanie 7 <span class="punkty">(1 pkt)</span></h3>
+<p>Funkcja <span class="m"><span class="c">P(x)</span> <span class="c">= −2x<sup>2</sup> + 16x</span></span> opisuje pole pewnej figury dla <span class="m"><span class="c">x ∈ (0, 8)</span></span>. Oceń prawdziwość zdań. Punkt jest za obie poprawne odpowiedzi.</p>
+<ul class="zdania">
+<li data-odp="P"><span>Pole jest największe dla <span class="m"><span class="c">x = 4</span></span>.</span></li>
+<li data-odp="F"><span>Największe pole jest równe 16.</span></li>
+</ul>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Pierwsze zdanie jest prawdziwe: <span class="m"><span class="c">p = −<span class="ulamek"><span>16</span><span>−4</span></span> = 4</span></span>. Drugie jest fałszywe: <span class="m"><span class="c">P(4)</span> <span class="c">= −32 + 64</span> <span class="c">= 32</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 8 <span class="punkty">(1 pkt)</span></h3>
+<p>Sklep sprzedaje 100 kubków miesięcznie po 20 zł. Każda obniżka ceny o 1 zł zwiększa sprzedaż o 10 sztuk. O ile złotych obniżyć cenę, żeby przychód był największy?</p>
+<p class="wiersz-pol">Obniżka: <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="5" aria-label="Obniżka ceny w złotych"> zł</span></p>
+<div class="podpowiedz"><span class="etykieta">Podpowiedź</span><p>Przychód to cena razy liczba sztuk.</p></div>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">(20 − x)(100 + 10x)</span> <span class="c">= −10x<sup>2</sup> + 100x + 2000</span></span>. <span class="m"><span class="c">p = −<span class="ulamek"><span>100</span><span>−20</span></span> = 5</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 9 <span class="punkty">(1 pkt)</span></h3>
+<p>Prostopadłościan ma w podstawie kwadrat o boku <span class="m"><span class="c">x</span></span>, a jego wysokość to <span class="m"><span class="c">9 − x</span></span>. Podaj pole powierzchni <strong>bocznej</strong> tego prostopadłościanu dla takiego <span class="m"><span class="c">x</span></span>, dla którego to pole jest największe.</p>
+<p class="wiersz-pol">Pole: <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="81" aria-label="Największe pole powierzchni bocznej"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">P(x)</span> <span class="c">= 4x(9 − x)</span> <span class="c">= −4x<sup>2</sup> + 36x</span></span>. <span class="m"><span class="c">p = 4,5</span></span>. <span class="m"><span class="c">P(4,5)</span> <span class="c">= 4 · 4,5 · 4,5</span> <span class="c">= 81</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="otwarte"><h3>Zadanie 10 <span class="punkty">(na dowodzenie, bez punktów)</span></h3>
+<p>Wykaż, że spośród wszystkich prostokątów o obwodzie <span class="m"><span class="c">4a</span></span> (gdzie <span class="m"><span class="c">a &gt; 0</span></span>) największe pole ma kwadrat.</p>
+<div class="podpowiedz"><span class="etykieta">Podpowiedź</span><p>Suma dwóch sąsiednich boków to <span class="m"><span class="c">2a</span></span>. Oznacz jeden z nich przez <span class="m"><span class="c">x</span></span>.</p></div>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Jeden bok ma długość <span class="m"><span class="c">x</span></span>, a drugi <span class="m"><span class="c">2a − x</span></span>, gdzie <span class="m"><span class="c">x ∈ (0, 2a)</span></span>.</p><p>Pole: <span class="m"><span class="c">P(x)</span> <span class="c">= x(2a − x)</span> <span class="c">= −x<sup>2</sup> + 2ax</span></span>. Współczynnik przy <span class="m"><span class="c">x<sup>2</sup></span></span> jest ujemny, więc największa wartość jest w wierzchołku.</p><p><span class="m"><span class="c">p</span> <span class="c">= −<span class="ulamek"><span>2a</span><span>2 · (−1)</span></span></span> <span class="c">= a</span></span>. Wtedy drugi bok to <span class="m"><span class="c">2a − a = a</span></span>. Boki są równe, więc prostokąt jest kwadratem, co należało wykazać.</p></div>
+</section>
+
+<section class="podsumowanie" aria-label="Wynik">
+  <h2 style="margin-top: 0">Twój wynik</h2>
+  <p id="wynik" role="status" aria-live="polite">Włącz obsługę JavaScript w przeglądarce, aby sprawdzać odpowiedzi.</p>
+  <button type="button" class="przycisk drugi" id="od-nowa">Zacznij od nowa</button>
+</section>
+
+<p><a href="../index.html">Wróć do spisu lekcji</a></p>
+</main>
+
+<footer class="stopka-strony">
+  Zakres: podstawa programowa, dział XIII „Optymalizacja i rachunek różniczkowy”, punkt 1.
+  Treści zadań maturalnych pochodzą z arkuszy Centralnej Komisji Egzaminacyjnej (egzaminy.gov.pl);
+  rozwiązania i komentarze są własne.
+</footer>
+
+<script src="../zadania.js"></script>
+</body>
+</html>

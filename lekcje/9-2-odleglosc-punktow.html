@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>9.2 Odległość dwóch punktów — matura podstawowa z matematyki</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<!-- Plik zbudowany z narzedzia/tresci/9-2.txt - poprawki rób tam. -->
+
+<header class="pasek">
+  <div class="pasek-srodek">
+    <a class="marka" href="../index.html">Matura z matematyki — poziom podstawowy</a>
+    <span class="sciezka">Moduł 9. Geometria analityczna</span>
+  </div>
+</header>
+
+<main>
+<p class="nadtytul">Lekcja 9.2</p>
+<h1>Odległość dwóch punktów</h1>
+<p class="wstep">Odległość dwóch punktów to twierdzenie Pitagorasa w układzie współrzędnych. Ten jeden wzór pozwala liczyć boki, obwody i pola figur bez mierzenia.</p>
+
+<h2>Wzór i skąd się bierze</h2>
+<svg class="rysunek" style="max-width: 20rem" viewBox="-6 -6 312 274" role="img" aria-label="Punkty A = (1, 1) i B = (5, 4) połączone odcinkiem, pod nim trójkąt prostokątny o przyprostokątnych 4 i 3"><line x1="0.0" y1="0" x2="0.0" y2="262.5" stroke="#d5e3e6"/><line x1="37.5" y1="0" x2="37.5" y2="262.5" stroke="#d5e3e6"/><line x1="75.0" y1="0" x2="75.0" y2="262.5" stroke="#d5e3e6"/><line x1="112.5" y1="0" x2="112.5" y2="262.5" stroke="#d5e3e6"/><line x1="150.0" y1="0" x2="150.0" y2="262.5" stroke="#d5e3e6"/><line x1="187.5" y1="0" x2="187.5" y2="262.5" stroke="#d5e3e6"/><line x1="225.0" y1="0" x2="225.0" y2="262.5" stroke="#d5e3e6"/><line x1="262.5" y1="0" x2="262.5" y2="262.5" stroke="#d5e3e6"/><line x1="300.0" y1="0" x2="300.0" y2="262.5" stroke="#d5e3e6"/><line x1="0" y1="262.5" x2="300" y2="262.5" stroke="#d5e3e6"/><line x1="0" y1="225.0" x2="300" y2="225.0" stroke="#d5e3e6"/><line x1="0" y1="187.5" x2="300" y2="187.5" stroke="#d5e3e6"/><line x1="0" y1="150.0" x2="300" y2="150.0" stroke="#d5e3e6"/><line x1="0" y1="112.5" x2="300" y2="112.5" stroke="#d5e3e6"/><line x1="0" y1="75.0" x2="300" y2="75.0" stroke="#d5e3e6"/><line x1="0" y1="37.5" x2="300" y2="37.5" stroke="#d5e3e6"/><line x1="0" y1="0.0" x2="300" y2="0.0" stroke="#d5e3e6"/><g stroke="#134e4a" stroke-width="1.5"><line x1="0" y1="225.0" x2="300" y2="225.0"/><line x1="37.5" y1="0" x2="37.5" y2="262.5"/></g><path d="M305 225.0 l-9 -4 v8 Z M37.5 -5 l-4 9 h8 Z" fill="#134e4a"/><line x1="75.0" y1="187.5" x2="225.0" y2="75.0" fill="none" stroke="#0f766e" stroke-width="2.5"/><line x1="75.0" y1="187.5" x2="225.0" y2="187.5" fill="none" stroke="#c2410c" stroke-width="2.5"/><line x1="225.0" y1="187.5" x2="225.0" y2="75.0" fill="none" stroke="#7c3aed" stroke-width="2.5"/><g font-family="Cambria Math, Cambria, Times New Roman, serif" font-size="13" fill="#134e4a" stroke="#f0fdfa" stroke-width="3" paint-order="stroke"><text x="0.0" y="239.0" text-anchor="middle">−1</text><text x="75.0" y="239.0" text-anchor="middle">1</text><text x="112.5" y="239.0" text-anchor="middle">2</text><text x="150.0" y="239.0" text-anchor="middle">3</text><text x="187.5" y="239.0" text-anchor="middle">4</text><text x="225.0" y="239.0" text-anchor="middle">5</text><text x="262.5" y="239.0" text-anchor="middle">6</text><text x="32.5" y="266.5" text-anchor="end">−1</text><text x="32.5" y="191.5" text-anchor="end">1</text><text x="32.5" y="154.0" text-anchor="end">2</text><text x="32.5" y="116.5" text-anchor="end">3</text><text x="32.5" y="79.0" text-anchor="end">4</text><text x="32.5" y="41.5" text-anchor="end">5</text><text x="294" y="218.0" font-style="italic">x</text><text x="45.5" y="9" font-style="italic">y</text></g><circle cx="75.0" cy="187.5" r="4.5" fill="#c2410c" stroke="#ffffff" stroke-width="1.5"/><text x="82.0" y="180.5" font-family="Cambria Math, Cambria, Times New Roman, serif" font-size="16" font-style="italic" fill="#9a3412" stroke="#f0fdfa" stroke-width="3" paint-order="stroke">A</text><circle cx="225.0" cy="75.0" r="4.5" fill="#c2410c" stroke="#ffffff" stroke-width="1.5"/><text x="232.0" y="68.0" font-family="Cambria Math, Cambria, Times New Roman, serif" font-size="16" font-style="italic" fill="#9a3412" stroke="#f0fdfa" stroke-width="3" paint-order="stroke">B</text></svg>
+<p>W poziomie od <span class="m"><span class="c">A</span></span> do <span class="m"><span class="c">B</span></span> jest 4, w pionie 3. Odcinek <span class="m"><span class="c">AB</span></span> to przeciwprostokątna:</p>
+<div class="przyklad"><ul class="kroki">
+<li><span class="m"><span class="c">|AB|</span> <span class="c">= <span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>4<sup>2</sup> + 3<sup>2</sup></span></span> <span class="c">= 5</span></span></li>
+</ul></div>
+<ul class="wzory">
+<li><span class="m"><span class="c">|AB|</span> <span class="c">= <span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>(x<sub>B</sub> − x<sub>A</sub>)<sup>2</sup> + (y<sub>B</sub> − y<sub>A</sub>)<sup>2</sup></span></span></span><small>odległość punktów <span class="m"><span class="c">A</span></span> i <span class="m"><span class="c">B</span></span></small></li>
+<li><span class="m"><span class="c">S</span> <span class="c">= (<span class="ulamek"><span>x<sub>A</sub> + x<sub>B</sub></span><span>2</span></span>, <span class="ulamek"><span>y<sub>A</sub> + y<sub>B</sub></span><span>2</span></span>)</span></span><small>środek odcinka <span class="m"><span class="c">AB</span></span>: średnie współrzędnych</small></li>
+</ul>
+<details class="rozwin"><summary><span>Przykład z ujemnymi współrzędnymi</span></summary>
+<p><span class="m"><span class="c">A = (−3, 2)</span></span>, <span class="m"><span class="c">B = (1, −4)</span></span></p>
+<div class="przyklad"><ul class="kroki">
+<li><span class="m"><span class="c">x<sub>B</sub> − x<sub>A</sub></span> <span class="c">= 1 − (−3)</span> <span class="c">= 4</span></span></li>
+<li><span class="m"><span class="c">y<sub>B</sub> − y<sub>A</sub></span> <span class="c">= −4 − 2</span> <span class="c">= −6</span></span></li>
+<li><span class="m"><span class="c">|AB|</span> <span class="c">= <span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>16 + 36</span></span> <span class="c">= <span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>52</span></span> <span class="c">= 2<span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>13</span></span></span></li>
+<li class="wynik-przykladu"><span class="m"><span class="c">|AB| = 2<span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>13</span></span></span>, środek <span class="m"><span class="c">S = (−1, −1)</span></span></li>
+</ul></div>
+<p>Kolejność odejmowania nie ma znaczenia, bo i tak podnosisz do kwadratu.</p>
+</details>
+
+<h2>Zadania z matury — krok po kroku</h2>
+<p>Najpierw spróbuj rozwiązać zadanie samodzielnie, a potem porównaj z rozwiązaniem.</p>
+
+<article class="matura"><div class="matura-naglowek"><span>Matura, maj 2025 · zadanie 22</span><span class="ile-pkt">1 pkt</span></div>
+<figure class="wycinek-ramka"><img class="wycinek" src="obrazy/MMAP-2505-zadanie-22.png" width="968" height="331" alt="Zadanie 22. Kwadrat ABCD, w którym A = (4, −1). Przekątne przecinają się w punkcie S = (1, 3). Przekątna kwadratu ma długość: A. 5, B. 7, C. 10, D. 14."><figcaption>Treść zadania: Centralna Komisja Egzaminacyjna, arkusz MMAP-P0-100-A-2505.</figcaption></figure>
+<div class="rozw"><h3>Rozwiązanie</h3>
+<p class="pomysl"><strong>Pomysł:</strong> przekątne kwadratu przecinają się w połowie, więc <span class="m"><span class="c">AS</span></span> to połowa przekątnej.</p>
+<ol class="kroki-m">
+<li><h4>Policz połowę przekątnej</h4>
+<div class="rachunek">
+<span class="m"><span class="c">|AS|</span> <span class="c">= <span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>(1 − 4)<sup>2</sup> + (3 − (−1))<sup>2</sup></span></span></span>
+<span class="m"><span class="c">|AS|</span> <span class="c">= <span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>9 + 16</span></span> <span class="c">= 5</span></span>
+</div>
+</li>
+<li><h4>Policz całą przekątną</h4>
+<div class="rachunek">
+<span class="m"><span class="c">2 · 5 = 10</span></span>
+</div>
+</li>
+</ol>
+<p class="odp">Odpowiedź: C</p>
+<p class="blad-typowy"><strong>Uwaga na błąd.</strong> Odpowiedź A, czyli 5, to tylko <strong>połowa</strong> przekątnej.</p>
+</div></article>
+
+<article class="matura"><div class="matura-naglowek"><span>Matura próbna, grudzień 2026 · zadanie 31</span><span class="ile-pkt">4 pkt</span></div>
+<figure class="wycinek-ramka"><img class="wycinek" src="obrazy/MMAP-2612-zadanie-31.png" width="968" height="751" alt="Zadanie 31. Wierzchołki trapezu ABCD o polu 90 leżą na dodatnich półosiach. Końce krótszej podstawy CD leżą na prostej y = −⅓x + 2. Punkty A i D leżą na osi x, punkty B i C na osi y. Oblicz współrzędne wierzchołków oraz wysokość trapezu. Zapisz obliczenia."><figcaption>Treść zadania: Centralna Komisja Egzaminacyjna, arkusz MMAP-P0-100-2612.</figcaption></figure>
+<div class="rozw"><h3>Rozwiązanie</h3>
+<p class="pomysl"><strong>Pomysł:</strong> trapez to duży trójkąt <span class="m"><span class="c">OAB</span></span> bez małego trójkąta <span class="m"><span class="c">ODC</span></span>, gdzie <span class="m"><span class="c">O</span></span> to początek układu.</p>
+<ol class="kroki-m">
+<li><h4>Punkty C i D</h4>
+<p>Leżą na podanej prostej i na osiach.</p>
+<div class="rachunek">
+<span class="m"><span class="c">C = (0, 2)</span></span>
+<div class="wiersz"><span class="m"><span class="c">0 = −<span class="ulamek"><span>1</span><span>3</span></span>x + 2</span></span>, więc <span class="m"><span class="c">D = (6, 0)</span></span></div>
+</div>
+</li>
+<li><h4>Prosta AB</h4>
+<p>Podstawy są równoległe, więc prosta <span class="m"><span class="c">AB</span></span> ma to samo <span class="m"><span class="c">a</span></span>.</p>
+<div class="rachunek">
+<span class="m"><span class="c">y = −<span class="ulamek"><span>1</span><span>3</span></span>x + b</span></span>
+<div class="wiersz"><span class="m"><span class="c">B = (0, b)</span></span>, <span class="m"><span class="c">A = (3b, 0)</span></span></div>
+</div>
+</li>
+<li><h4>Ułóż równanie z polem</h4>
+<div class="rachunek">
+<span class="m"><span class="c"><span class="ulamek"><span>1</span><span>2</span></span> · 3b · b − <span class="ulamek"><span>1</span><span>2</span></span> · 6 · 2</span> <span class="c">= 90</span></span>
+<span class="m"><span class="c"><span class="ulamek"><span>3</span><span>2</span></span>b<sup>2</sup> = 96</span></span>
+<span class="m"><span class="c">b<sup>2</sup> = 64</span></span>
+</div>
+<p>Punkt <span class="m"><span class="c">B</span></span> leży na dodatniej półosi, więc <span class="m"><span class="c">b = 8</span></span>. Stąd <span class="m"><span class="c">A = (24, 0)</span></span> i <span class="m"><span class="c">B = (0, 8)</span></span>.</p>
+</li>
+<li><h4>Długości podstaw</h4>
+<div class="rachunek">
+<span class="m"><span class="c">|AB|</span> <span class="c">= <span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>24<sup>2</sup> + 8<sup>2</sup></span></span> <span class="c">= <span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>640</span></span> <span class="c">= 8<span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>10</span></span></span>
+<span class="m"><span class="c">|CD|</span> <span class="c">= <span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>6<sup>2</sup> + 2<sup>2</sup></span></span> <span class="c">= <span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>40</span></span> <span class="c">= 2<span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>10</span></span></span>
+</div>
+</li>
+<li><h4>Wysokość z pola trapezu</h4>
+<div class="rachunek">
+<span class="m"><span class="c"><span class="ulamek"><span>8<span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>10</span> + 2<span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>10</span></span><span>2</span></span> · h</span> <span class="c">= 90</span></span>
+<span class="m"><span class="c">5<span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>10</span> · h</span> <span class="c">= 90</span></span>
+<span class="m"><span class="c">h</span> <span class="c">= <span class="ulamek"><span>18</span><span><span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>10</span></span></span></span> <span class="c">= <span class="ulamek"><span>9<span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>10</span></span><span>5</span></span></span></span>
+</div>
+</li>
+</ol>
+<p class="odp">Odpowiedź: A = (24, 0), B = (0, 8), C = (0, 2), D = (6, 0), h = 9√10/5</p>
+</div></article>
+
+<h2>Teraz Ty</h2>
+<p>Punkty <span class="m"><span class="c">A</span></span> i <span class="m"><span class="c">C</span></span> leżą na osi <span class="m"><span class="c">y</span></span>, więc bok <span class="m"><span class="c">AC</span></span> policzysz w pamięci. W trójkącie prostokątnym środek okręgu opisanego leży w połowie przeciwprostokątnej.</p>
+
+<article class="matura"><div class="matura-naglowek"><span>Matura, maj 2026 · zadania 24.1, 24.2</span><span class="ile-pkt">2 pkt</span></div>
+<figure class="wycinek-ramka"><img class="wycinek" src="obrazy/MMAP-2605-zadanie-24.png" width="968" height="161" alt="Zadanie 24. Punkty A = (0, −3), B = (2, 1) oraz C = (0, 2) są wierzchołkami trójkąta prostokątnego. 24.1. Pole trójkąta jest równe: A. 3, B. 5, C. 6, D. 10. 24.2. Środek okręgu opisanego na trójkącie ma współrzędne: A. (2/3, 0), B. (−1/2, 0), C. (0, −2/3), D. (0, −1/2)."><img class="wycinek" src="obrazy/MMAP-2605-zadanie-24-1.png" width="968" height="230" alt="Zadanie 24.1. treść w opisie pierwszego obrazka"><img class="wycinek" src="obrazy/MMAP-2605-zadanie-24-2.png" width="968" height="248" alt="Zadanie 24.2. treść w opisie pierwszego obrazka"><figcaption>Treść zadania: Centralna Komisja Egzaminacyjna, arkusz MMAP-P0-100-A-2605.</figcaption></figure>
+<div class="rozw"><h3>Rozwiązanie</h3>
+<details class="rozwin"><summary>Pokaż rozwiązanie</summary>
+<ol class="kroki-m">
+<li><h4>24.1: podstawa i wysokość</h4>
+<p>Podstawa <span class="m"><span class="c">AC</span></span> leży na osi <span class="m"><span class="c">y</span></span>, a wysokość to odległość punktu <span class="m"><span class="c">B</span></span> od tej osi.</p>
+<div class="rachunek">
+<span class="m"><span class="c">|AC|</span> <span class="c">= 2 − (−3)</span> <span class="c">= 5</span></span>
+<span class="m"><span class="c">P</span> <span class="c">= <span class="ulamek"><span>1</span><span>2</span></span> · 5 · 2</span> <span class="c">= 5</span></span>
+</div>
+</li>
+<li><h4>24.2: która to przeciwprostokątna</h4>
+<div class="rachunek">
+<span class="m"><span class="c">|AB|<sup>2</sup></span> <span class="c">= 2<sup>2</sup> + 4<sup>2</sup></span> <span class="c">= 20</span></span>
+<span class="m"><span class="c">|BC|<sup>2</sup></span> <span class="c">= 2<sup>2</sup> + 1<sup>2</sup></span> <span class="c">= 5</span></span>
+<span class="m"><span class="c">20 + 5</span> <span class="c">= 25</span> <span class="c">= |AC|<sup>2</sup></span></span>
+</div>
+<p>Najdłuższy jest bok <span class="m"><span class="c">AC</span></span>, to on jest przeciwprostokątną.</p>
+</li>
+<li><h4>24.2: środek boku AC</h4>
+<div class="rachunek">
+<span class="m"><span class="c">S</span> <span class="c">= (0, <span class="ulamek"><span>−3 + 2</span><span>2</span></span>)</span> <span class="c">= (0, −<span class="ulamek"><span>1</span><span>2</span></span>)</span></span>
+</div>
+</li>
+</ol>
+<p class="odp">Odpowiedź: B oraz D</p>
+</details>
+</div></article>
+
+<h2>Najczęstsze błędy</h2>
+<div class="uwaga"><ul class="bledy">
+<li><strong>Odejmowanie liczby ujemnej.</strong> <span class="m"><span class="c">1 − (−3) = 4</span></span>, a nie <span class="m zle-zapis"><span class="c">−2</span></span>.</li>
+<li><strong>Odejmowanie pod pierwiastkiem.</strong> Między kwadratami jest <strong>plus</strong>, nawet gdy w nawiasach są minusy.</li>
+<li><strong>Środek z odejmowaniem.</strong> Środek odcinka to średnia, więc współrzędne się <strong>dodaje</strong> i dzieli przez 2.</li>
+<li><strong>Rozbijanie pierwiastka.</strong> <span class="m"><span class="c"><span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>9 + 16</span> = 5</span></span>, a nie <span class="m zle-zapis"><span class="c">3 + 4</span></span>.</li>
+</ul></div>
+
+<h2>Poćwicz sam</h2>
+<p>Dziewięć krótkich zadań po 1 punkcie i jedno zadanie na dowodzenie. Każde zadanie można sprawdzić tylko raz — najpierw policz na kartce.</p>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 1 <span class="punkty">(1 pkt)</span></h3>
+<p>Oblicz odległość punktów <span class="m"><span class="c">A = (2, 3)</span></span> i <span class="m"><span class="c">B = (8, 11)</span></span>.</p>
+<p class="wiersz-pol"><span class="m"><span class="c">|AB| =</span></span> <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="10" aria-label="Odległość"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c"><span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>6<sup>2</sup> + 8<sup>2</sup></span></span> <span class="c">= <span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>100</span></span> <span class="c">= 10</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 2 <span class="punkty">(1 pkt)</span></h3>
+<p>Podaj środek odcinka o końcach <span class="m"><span class="c">(−4, 7)</span></span> i <span class="m"><span class="c">(10, 1)</span></span>.</p>
+<p class="wiersz-pol"><span class="m"><span class="c">x =</span></span> <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="3" aria-label="Pierwsza współrzędna"> <span class="m"><span class="c">, y =</span></span> <input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="4" aria-label="Druga współrzędna"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c"><span class="ulamek"><span>−4 + 10</span><span>2</span></span> = 3</span></span>, <span class="m"><span class="c"><span class="ulamek"><span>7 + 1</span><span>2</span></span> = 4</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 3 <span class="punkty">(1 pkt)</span></h3>
+<p>Odległość punktu <span class="m"><span class="c">(−3, 3)</span></span> od początku układu współrzędnych jest równa</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li>3</li>
+<li>6</li>
+<li data-poprawna><span class="m"><span class="c">3<span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>2</span></span></span></li>
+<li>0</li>
+</ol>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c"><span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>9 + 9</span></span> <span class="c">= <span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>18</span></span> <span class="c">= 3<span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>2</span></span></span>. Odpowiedź C.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 4 <span class="punkty">(1 pkt)</span></h3>
+<p>Punkt <span class="m"><span class="c">S = (2, 1)</span></span> jest środkiem odcinka <span class="m"><span class="c">AB</span></span>, gdzie <span class="m"><span class="c">A = (−1, 5)</span></span>. Podaj współrzędne punktu <span class="m"><span class="c">B</span></span>.</p>
+<p class="wiersz-pol"><span class="m"><span class="c">x =</span></span> <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="5" aria-label="Pierwsza współrzędna"> <span class="m"><span class="c">, y =</span></span> <input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="-3" aria-label="Druga współrzędna"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c"><span class="ulamek"><span>−1 + x</span><span>2</span></span> = 2</span></span>, więc <span class="m"><span class="c">x = 5</span></span>. <span class="m"><span class="c"><span class="ulamek"><span>5 + y</span><span>2</span></span> = 1</span></span>, więc <span class="m"><span class="c">y = −3</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 5 <span class="punkty">(1 pkt)</span></h3>
+<p>Kwadrat ma przekątną o końcach <span class="m"><span class="c">(0, 0)</span></span> i <span class="m"><span class="c">(6, 2)</span></span>. Oblicz jego pole.</p>
+<p class="wiersz-pol">Pole: <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="20" aria-label="Pole kwadratu"></span></p>
+<div class="podpowiedz"><span class="etykieta">Podpowiedź</span><p>Pole kwadratu to połowa kwadratu przekątnej.</p></div>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">d<sup>2</sup></span> <span class="c">= 36 + 4</span> <span class="c">= 40</span></span>, a pole to <span class="m"><span class="c"><span class="ulamek"><span>1</span><span>2</span></span>d<sup>2</sup> = 20</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 6 <span class="punkty">(1 pkt)</span></h3>
+<p>Trójkąt ma wierzchołki <span class="m"><span class="c">(0, 0)</span></span>, <span class="m"><span class="c">(8, 0)</span></span> i <span class="m"><span class="c">(3, 5)</span></span>. Jego pole jest równe</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li>40</li>
+<li data-poprawna>20</li>
+<li>12</li>
+<li>15</li>
+</ol>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Podstawa 8 leży na osi <span class="m"><span class="c">x</span></span>, wysokość to 5. <span class="m"><span class="c"><span class="ulamek"><span>1</span><span>2</span></span> · 8 · 5</span> <span class="c">= 20</span></span>. Odpowiedź B.</p></div>
+</section>
+
+<section class="zadanie" data-typ="pf"><h3>Zadanie 7 <span class="punkty">(1 pkt)</span></h3>
+<p>Dane są punkty <span class="m"><span class="c">A = (1, 1)</span></span>, <span class="m"><span class="c">B = (4, 5)</span></span>, <span class="m"><span class="c">C = (8, 2)</span></span>. Oceń prawdziwość zdań. Punkt jest za obie poprawne odpowiedzi.</p>
+<ul class="zdania">
+<li data-odp="P"><span><span class="m"><span class="c">|AB| = |BC|</span></span></span></li>
+<li data-odp="P"><span>Trójkąt <span class="m"><span class="c">ABC</span></span> jest prostokątny.</span></li>
+</ul>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">|AB|<sup>2</sup> = 25</span></span>, <span class="m"><span class="c">|BC|<sup>2</sup> = 25</span></span>, <span class="m"><span class="c">|AC|<sup>2</sup> = 50</span></span>. Boki są równe, a <span class="m"><span class="c">25 + 25 = 50</span></span>, więc kąt przy <span class="m"><span class="c">B</span></span> jest prosty. Oba zdania są prawdziwe.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 8 <span class="punkty">(1 pkt)</span></h3>
+<p>Odległość punktów <span class="m"><span class="c">(0, 1)</span></span> i <span class="m"><span class="c">(12, k)</span></span> jest równa 13, a <span class="m"><span class="c">k &gt; 1</span></span>. Oblicz <span class="m"><span class="c">k</span></span>.</p>
+<p class="wiersz-pol"><span class="m"><span class="c">k =</span></span> <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="6" aria-label="Wartość k"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">144 + (k − 1)<sup>2</sup></span> <span class="c">= 169</span></span>, więc <span class="m"><span class="c">(k − 1)<sup>2</sup></span> <span class="c">= 25</span></span>. Skoro <span class="m"><span class="c">k &gt; 1</span></span>, to <span class="m"><span class="c">k − 1 = 5</span></span> i <span class="m"><span class="c">k = 6</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 9 <span class="punkty">(1 pkt)</span></h3>
+<p>Romb ma wierzchołki <span class="m"><span class="c">(0, 3)</span></span>, <span class="m"><span class="c">(4, 0)</span></span>, <span class="m"><span class="c">(0, −3)</span></span>, <span class="m"><span class="c">(−4, 0)</span></span>. Oblicz jego obwód.</p>
+<p class="wiersz-pol">Obwód: <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="20" aria-label="Obwód rombu"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Bok: <span class="m"><span class="c"><span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>4<sup>2</sup> + 3<sup>2</sup></span> = 5</span></span>. Obwód: <span class="m"><span class="c">4 · 5 = 20</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="otwarte"><h3>Zadanie 10 <span class="punkty">(na dowodzenie, bez punktów)</span></h3>
+<p>Wykaż, że czworokąt o wierzchołkach <span class="m"><span class="c">A = (0, 0)</span></span>, <span class="m"><span class="c">B = (5, 1)</span></span>, <span class="m"><span class="c">C = (7, 5)</span></span>, <span class="m"><span class="c">D = (2, 4)</span></span> jest równoległobokiem.</p>
+<div class="podpowiedz"><span class="etykieta">Podpowiedź</span><p>Czworokąt, którego przekątne przecinają się w połowie, jest równoległobokiem.</p></div>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Środek przekątnej <span class="m"><span class="c">AC</span></span>: <span class="m"><span class="c">(<span class="ulamek"><span>0 + 7</span><span>2</span></span>, <span class="ulamek"><span>0 + 5</span><span>2</span></span>)</span> <span class="c">= (<span class="ulamek"><span>7</span><span>2</span></span>, <span class="ulamek"><span>5</span><span>2</span></span>)</span></span>.</p><p>Środek przekątnej <span class="m"><span class="c">BD</span></span>: <span class="m"><span class="c">(<span class="ulamek"><span>5 + 2</span><span>2</span></span>, <span class="ulamek"><span>1 + 4</span><span>2</span></span>)</span> <span class="c">= (<span class="ulamek"><span>7</span><span>2</span></span>, <span class="ulamek"><span>5</span><span>2</span></span>)</span></span>.</p><p>Obie przekątne mają ten sam środek, więc dzielą się na połowy. Czworokąt <span class="m"><span class="c">ABCD</span></span> jest zatem równoległobokiem, co należało wykazać.</p></div>
+</section>
+
+<section class="podsumowanie" aria-label="Wynik">
+  <h2 style="margin-top: 0">Twój wynik</h2>
+  <p id="wynik" role="status" aria-live="polite">Włącz obsługę JavaScript w przeglądarce, aby sprawdzać odpowiedzi.</p>
+  <button type="button" class="przycisk drugi" id="od-nowa">Zacznij od nowa</button>
+</section>
+
+<p><a href="../index.html">Wróć do spisu lekcji</a></p>
+</main>
+
+<footer class="stopka-strony">
+  Zakres: podstawa programowa, dział IX „Geometria analityczna”, punkt 3.
+  Treści zadań maturalnych pochodzą z arkuszy Centralnej Komisji Egzaminacyjnej (egzaminy.gov.pl);
+  rozwiązania i komentarze są własne.
+</footer>
+
+<script src="../zadania.js"></script>
+</body>
+</html>

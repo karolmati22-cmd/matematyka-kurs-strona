@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>5.9 Funkcja wykładnicza i logarytmiczna w praktyce — matura podstawowa z matematyki</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<!-- Plik zbudowany z narzedzia/tresci/5-9.txt - poprawki rób tam. -->
+
+<header class="pasek">
+  <div class="pasek-srodek">
+    <a class="marka" href="../index.html">Matura z matematyki — poziom podstawowy</a>
+    <span class="sciezka">Moduł 5. Funkcje</span>
+  </div>
+</header>
+
+<main>
+<p class="nadtytul">Lekcja 5.9</p>
+<h1>Funkcja wykładnicza i logarytmiczna w praktyce</h1>
+<p class="wstep">Bakterie, które podwajają się co godzinę, lek znikający z krwi, kondensator — to zjawiska opisane funkcją wykładniczą. Na maturze wzór jest zawsze podany. Twoje zadanie to wstawić liczbę i dobrze policzyć potęgę.</p>
+
+<h2>Funkcja wykładnicza</h2>
+<ul class="wzory">
+<li><span class="m"><span class="c">f(x) = a<sup>x</sup></span></span><small>niewiadoma jest w <strong>wykładniku</strong>; <span class="m"><span class="c">a &gt; 0</span></span> i <span class="m"><span class="c">a ≠ 1</span></span></small></li>
+<li><span class="m"><span class="c">a &gt; 1</span></span><small>funkcja rośnie, coraz szybciej</small></li>
+<li><span class="m"><span class="c">0 &lt; a &lt; 1</span></span><small>funkcja maleje i zbliża się do zera</small></li>
+<li><span class="m"><span class="c">a<sup>0</sup> = 1</span></span><small>każdy taki wykres przechodzi przez punkt <span class="m"><span class="c">(0, 1)</span></span></small></li>
+</ul>
+<svg class="rysunek" style="max-width: 20rem" viewBox="-6 -6 312 312" role="img" aria-label="Dwa wykresy: rosnący y = 2 do potęgi x oraz malejący y = jedna druga do potęgi x, oba przez punkt (0, 1)"><line x1="0.0" y1="0" x2="0.0" y2="300.0" stroke="#d5e3e6"/><line x1="37.5" y1="0" x2="37.5" y2="300.0" stroke="#d5e3e6"/><line x1="75.0" y1="0" x2="75.0" y2="300.0" stroke="#d5e3e6"/><line x1="112.5" y1="0" x2="112.5" y2="300.0" stroke="#d5e3e6"/><line x1="150.0" y1="0" x2="150.0" y2="300.0" stroke="#d5e3e6"/><line x1="187.5" y1="0" x2="187.5" y2="300.0" stroke="#d5e3e6"/><line x1="225.0" y1="0" x2="225.0" y2="300.0" stroke="#d5e3e6"/><line x1="262.5" y1="0" x2="262.5" y2="300.0" stroke="#d5e3e6"/><line x1="300.0" y1="0" x2="300.0" y2="300.0" stroke="#d5e3e6"/><line x1="0" y1="300.0" x2="300" y2="300.0" stroke="#d5e3e6"/><line x1="0" y1="262.5" x2="300" y2="262.5" stroke="#d5e3e6"/><line x1="0" y1="225.0" x2="300" y2="225.0" stroke="#d5e3e6"/><line x1="0" y1="187.5" x2="300" y2="187.5" stroke="#d5e3e6"/><line x1="0" y1="150.0" x2="300" y2="150.0" stroke="#d5e3e6"/><line x1="0" y1="112.5" x2="300" y2="112.5" stroke="#d5e3e6"/><line x1="0" y1="75.0" x2="300" y2="75.0" stroke="#d5e3e6"/><line x1="0" y1="37.5" x2="300" y2="37.5" stroke="#d5e3e6"/><line x1="0" y1="0.0" x2="300" y2="0.0" stroke="#d5e3e6"/><g stroke="#134e4a" stroke-width="1.5"><line x1="0" y1="262.5" x2="300" y2="262.5"/><line x1="150.0" y1="0" x2="150.0" y2="300.0"/></g><path d="M305 262.5 l-9 -4 v8 Z M150.0 -5 l-4 9 h8 Z" fill="#134e4a"/><polyline points="0.0,260.2 0.5,260.1 1.0,260.1 1.5,260.1 2.0,260.1 2.5,260.0 3.0,260.0 3.5,260.0 4.0,260.0 4.5,260.0 5.0,259.9 5.5,259.9 6.0,259.9 6.5,259.9 7.0,259.8 7.5,259.8 8.0,259.8 8.5,259.8 9.0,259.7 9.5,259.7 10.0,259.7 10.5,259.7 11.0,259.6 11.5,259.6 12.0,259.6 12.5,259.5 13.0,259.5 13.5,259.5 14.0,259.5 14.5,259.4 15.0,259.4 15.5,259.4 16.0,259.3 16.5,259.3 17.0,259.3 17.5,259.3 18.0,259.2 18.5,259.2 19.0,259.2 19.5,259.1 20.0,259.1 20.5,259.1 21.0,259.0 21.5,259.0 22.0,259.0 22.5,258.9 23.0,258.9 23.5,258.9 24.0,258.8 24.5,258.8 25.0,258.8 25.5,258.7 26.0,258.7 26.5,258.7 27.0,258.6 27.5,258.6 28.0,258.6 28.5,258.5 29.0,258.5 29.5,258.5 30.0,258.4 30.5,258.4 31.0,258.3 31.5,258.3 32.0,258.3 32.5,258.2 33.0,258.2 33.5,258.1 34.0,258.1 34.5,258.1 35.0,258.0 35.5,258.0 36.0,257.9 36.5,257.9 37.0,257.9 37.5,257.8 38.0,257.8 38.5,257.7 39.0,257.7 39.5,257.6 40.0,257.6 40.5,257.5 41.0,257.5 41.5,257.5 42.0,257.4 42.5,257.4 43.0,257.3 43.5,257.3 44.0,257.2 44.5,257.2 45.0,257.1 45.5,257.1 46.0,257.0 46.5,257.0 47.0,256.9 47.5,256.9 48.0,256.8 48.5,256.8 49.0,256.7 49.5,256.6 50.0,256.6 50.5,256.5 51.0,256.5 51.5,256.4 52.0,256.4 52.5,256.3 53.0,256.3 53.5,256.2 54.0,256.1 54.5,256.1 55.0,256.0 55.5,256.0 56.0,255.9 56.5,255.8 57.0,255.8 57.5,255.7 58.0,255.7 58.5,255.6 59.0,255.5 59.5,255.5 60.0,255.4 60.5,255.3 61.0,255.3 61.5,255.2 62.0,255.1 62.5,255.1 63.0,255.0 63.5,254.9 64.0,254.8 64.5,254.8 65.0,254.7 65.5,254.6 66.0,254.6 66.5,254.5 67.0,254.4 67.5,254.3 68.0,254.3 68.5,254.2 69.0,254.1 69.5,254.0 70.0,254.0 70.5,253.9 71.0,253.8 71.5,253.7 72.0,253.6 72.5,253.5 73.0,253.5 73.5,253.4 74.0,253.3 74.5,253.2 75.0,253.1 75.5,253.0 76.0,253.0 76.5,252.9 77.0,252.8 77.5,252.7 78.0,252.6 78.5,252.5 79.0,252.4 79.5,252.3 80.0,252.2 80.5,252.1 81.0,252.0 81.5,251.9 82.0,251.8 82.5,251.7 83.0,251.6 83.5,251.5 84.0,251.4 84.5,251.3 85.0,251.2 85.5,251.1 86.0,251.0 86.5,250.9 87.0,250.8 87.5,250.7 88.0,250.6 88.5,250.5 89.0,250.4 89.5,250.2 90.0,250.1 90.5,250.0 91.0,249.9 91.5,249.8 92.0,249.7 92.5,249.5 93.0,249.4 93.5,249.3 94.0,249.2 94.5,249.1 95.0,248.9 95.5,248.8 96.0,248.7 96.5,248.6 97.0,248.4 97.5,248.3 98.0,248.2 98.5,248.0 99.0,247.9 99.5,247.8 100.0,247.6 100.5,247.5 101.0,247.3 101.5,247.2 102.0,247.1 102.5,246.9 103.0,246.8 103.5,246.6 104.0,246.5 104.5,246.3 105.0,246.2 105.5,246.0 106.0,245.9 106.5,245.7 107.0,245.6 107.5,245.4 108.0,245.2 108.5,245.1 109.0,244.9 109.5,244.8 110.0,244.6 110.5,244.4 111.0,244.3 111.5,244.1 112.0,243.9 112.5,243.8 113.0,243.6 113.5,243.4 114.0,243.2 114.5,243.0 115.0,242.9 115.5,242.7 116.0,242.5 116.5,242.3 117.0,242.1 117.5,241.9 118.0,241.7 118.5,241.6 119.0,241.4 119.5,241.2 120.0,241.0 120.5,240.8 121.0,240.6 121.5,240.4 122.0,240.2 122.5,239.9 123.0,239.7 123.5,239.5 124.0,239.3 124.5,239.1 125.0,238.9 125.5,238.7 126.0,238.4 126.5,238.2 127.0,238.0 127.5,237.8 128.0,237.5 128.5,237.3 129.0,237.1 129.5,236.8 130.0,236.6 130.5,236.3 131.0,236.1 131.5,235.9 132.0,235.6 132.5,235.4 133.0,235.1 133.5,234.9 134.0,234.6 134.5,234.3 135.0,234.1 135.5,233.8 136.0,233.6 136.5,233.3 137.0,233.0 137.5,232.7 138.0,232.5 138.5,232.2 139.0,231.9 139.5,231.6 140.0,231.3 140.5,231.0 141.0,230.7 141.5,230.5 142.0,230.2 142.5,229.9 143.0,229.6 143.5,229.2 144.0,228.9 144.5,228.6 145.0,228.3 145.5,228.0 146.0,227.7 146.5,227.3 147.0,227.0 147.5,226.7 148.0,226.4 148.5,226.0 149.0,225.7 149.5,225.3 150.0,225.0 150.5,224.7 151.0,224.3 151.5,223.9 152.0,223.6 152.5,223.2 153.0,222.9 153.5,222.5 154.0,222.1 154.5,221.7 155.0,221.4 155.5,221.0 156.0,220.6 156.5,220.2 157.0,219.8 157.5,219.4 158.0,219.0 158.5,218.6 159.0,218.2 159.5,217.8 160.0,217.4 160.5,217.0 161.0,216.5 161.5,216.1 162.0,215.7 162.5,215.3 163.0,214.8 163.5,214.4 164.0,213.9 164.5,213.5 165.0,213.0 165.5,212.6 166.0,212.1 166.5,211.6 167.0,211.2 167.5,210.7 168.0,210.2 168.5,209.7 169.0,209.2 169.5,208.7 170.0,208.2 170.5,207.7 171.0,207.2 171.5,206.7 172.0,206.2 172.5,205.7 173.0,205.1 173.5,204.6 174.0,204.1 174.5,203.5 175.0,203.0 175.5,202.4 176.0,201.9 176.5,201.3 177.0,200.7 177.5,200.2 178.0,199.6 178.5,199.0 179.0,198.4 179.5,197.8 180.0,197.2 180.5,196.6 181.0,196.0 181.5,195.4 182.0,194.7 182.5,194.1 183.0,193.5 183.5,192.8 184.0,192.2 184.5,191.5 185.0,190.9 185.5,190.2 186.0,189.6 186.5,188.9 187.0,188.2 187.5,187.5 188.0,186.8 188.5,186.1 189.0,185.4 189.5,184.7 190.0,184.0 190.5,183.2 191.0,182.5 191.5,181.7 192.0,181.0 192.5,180.2 193.0,179.5 193.5,178.7 194.0,177.9 194.5,177.1 195.0,176.3 195.5,175.5 196.0,174.7 196.5,173.9 197.0,173.1 197.5,172.3 198.0,171.4 198.5,170.6 199.0,169.7 199.5,168.9 200.0,168.0 200.5,167.1 201.0,166.2 201.5,165.3 202.0,164.4 202.5,163.5 203.0,162.6 203.5,161.7 204.0,160.8 204.5,159.8 205.0,158.9 205.5,157.9 206.0,156.9 206.5,155.9 207.0,155.0 207.5,154.0 208.0,152.9 208.5,151.9 209.0,150.9 209.5,149.9 210.0,148.8 210.5,147.8 211.0,146.7 211.5,145.6 212.0,144.5 212.5,143.4 213.0,142.3 213.5,141.2 214.0,140.1 214.5,139.0 215.0,137.8 215.5,136.7 216.0,135.5 216.5,134.3 217.0,133.1 217.5,131.9 218.0,130.7 218.5,129.5 219.0,128.2 219.5,127.0 220.0,125.7 220.5,124.5 221.0,123.2 221.5,121.9 222.0,120.6 222.5,119.3 223.0,117.9 223.5,116.6 224.0,115.2 224.5,113.9 225.0,112.5 225.5,111.1 226.0,109.7 226.5,108.3 227.0,106.9 227.5,105.4 228.0,103.9 228.5,102.5 229.0,101.0 229.5,99.5 230.0,98.0 230.5,96.4 231.0,94.9 231.5,93.4 232.0,91.8 232.5,90.2 233.0,88.6 233.5,87.0 234.0,85.4 234.5,83.7 235.0,82.0 235.5,80.4 236.0,78.7 236.5,77.0 237.0,75.3 237.5,73.5 238.0,71.8 238.5,70.0 239.0,68.2 239.5,66.4 240.0,64.6 240.5,62.7 241.0,60.9 241.5,59.0 242.0,57.1 242.5,55.2 243.0,53.3 243.5,51.3 244.0,49.4 244.5,47.4 245.0,45.4 245.5,43.4 246.0,41.4 246.5,39.3 247.0,37.2 247.5,35.1 248.0,33.0 248.5,30.9 249.0,28.8 249.5,26.6 250.0,24.4 250.5,22.2 251.0,19.9 251.5,17.7 252.0,15.4 252.5,13.1 253.0,10.8 253.5,8.5 254.0,6.1 254.5,3.7 255.0,1.3" fill="none" stroke="#0f766e" stroke-width="2.5"/><polyline points="45.0,1.3 45.5,3.7 46.0,6.1 46.5,8.5 47.0,10.8 47.5,13.1 48.0,15.4 48.5,17.7 49.0,19.9 49.5,22.2 50.0,24.4 50.5,26.6 51.0,28.8 51.5,30.9 52.0,33.0 52.5,35.1 53.0,37.2 53.5,39.3 54.0,41.4 54.5,43.4 55.0,45.4 55.5,47.4 56.0,49.4 56.5,51.3 57.0,53.3 57.5,55.2 58.0,57.1 58.5,59.0 59.0,60.9 59.5,62.7 60.0,64.6 60.5,66.4 61.0,68.2 61.5,70.0 62.0,71.8 62.5,73.5 63.0,75.3 63.5,77.0 64.0,78.7 64.5,80.4 65.0,82.0 65.5,83.7 66.0,85.4 66.5,87.0 67.0,88.6 67.5,90.2 68.0,91.8 68.5,93.4 69.0,94.9 69.5,96.4 70.0,98.0 70.5,99.5 71.0,101.0 71.5,102.5 72.0,103.9 72.5,105.4 73.0,106.9 73.5,108.3 74.0,109.7 74.5,111.1 75.0,112.5 75.5,113.9 76.0,115.2 76.5,116.6 77.0,117.9 77.5,119.3 78.0,120.6 78.5,121.9 79.0,123.2 79.5,124.5 80.0,125.7 80.5,127.0 81.0,128.2 81.5,129.5 82.0,130.7 82.5,131.9 83.0,133.1 83.5,134.3 84.0,135.5 84.5,136.7 85.0,137.8 85.5,139.0 86.0,140.1 86.5,141.2 87.0,142.3 87.5,143.4 88.0,144.5 88.5,145.6 89.0,146.7 89.5,147.8 90.0,148.8 90.5,149.9 91.0,150.9 91.5,151.9 92.0,152.9 92.5,154.0 93.0,155.0 93.5,155.9 94.0,156.9 94.5,157.9 95.0,158.9 95.5,159.8 96.0,160.8 96.5,161.7 97.0,162.6 97.5,163.5 98.0,164.4 98.5,165.3 99.0,166.2 99.5,167.1 100.0,168.0 100.5,168.9 101.0,169.7 101.5,170.6 102.0,171.4 102.5,172.3 103.0,173.1 103.5,173.9 104.0,174.7 104.5,175.5 105.0,176.3 105.5,177.1 106.0,177.9 106.5,178.7 107.0,179.5 107.5,180.2 108.0,181.0 108.5,181.7 109.0,182.5 109.5,183.2 110.0,184.0 110.5,184.7 111.0,185.4 111.5,186.1 112.0,186.8 112.5,187.5 113.0,188.2 113.5,188.9 114.0,189.6 114.5,190.2 115.0,190.9 115.5,191.5 116.0,192.2 116.5,192.8 117.0,193.5 117.5,194.1 118.0,194.7 118.5,195.4 119.0,196.0 119.5,196.6 120.0,197.2 120.5,197.8 121.0,198.4 121.5,199.0 122.0,199.6 122.5,200.2 123.0,200.7 123.5,201.3 124.0,201.9 124.5,202.4 125.0,203.0 125.5,203.5 126.0,204.1 126.5,204.6 127.0,205.1 127.5,205.7 128.0,206.2 128.5,206.7 129.0,207.2 129.5,207.7 130.0,208.2 130.5,208.7 131.0,209.2 131.5,209.7 132.0,210.2 132.5,210.7 133.0,211.2 133.5,211.6 134.0,212.1 134.5,212.6 135.0,213.0 135.5,213.5 136.0,213.9 136.5,214.4 137.0,214.8 137.5,215.3 138.0,215.7 138.5,216.1 139.0,216.5 139.5,217.0 140.0,217.4 140.5,217.8 141.0,218.2 141.5,218.6 142.0,219.0 142.5,219.4 143.0,219.8 143.5,220.2 144.0,220.6 144.5,221.0 145.0,221.4 145.5,221.7 146.0,222.1 146.5,222.5 147.0,222.9 147.5,223.2 148.0,223.6 148.5,223.9 149.0,224.3 149.5,224.7 150.0,225.0 150.5,225.3 151.0,225.7 151.5,226.0 152.0,226.4 152.5,226.7 153.0,227.0 153.5,227.3 154.0,227.7 154.5,228.0 155.0,228.3 155.5,228.6 156.0,228.9 156.5,229.2 157.0,229.6 157.5,229.9 158.0,230.2 158.5,230.5 159.0,230.7 159.5,231.0 160.0,231.3 160.5,231.6 161.0,231.9 161.5,232.2 162.0,232.5 162.5,232.7 163.0,233.0 163.5,233.3 164.0,233.6 164.5,233.8 165.0,234.1 165.5,234.3 166.0,234.6 166.5,234.9 167.0,235.1 167.5,235.4 168.0,235.6 168.5,235.9 169.0,236.1 169.5,236.3 170.0,236.6 170.5,236.8 171.0,237.1 171.5,237.3 172.0,237.5 172.5,237.8 173.0,238.0 173.5,238.2 174.0,238.4 174.5,238.7 175.0,238.9 175.5,239.1 176.0,239.3 176.5,239.5 177.0,239.7 177.5,239.9 178.0,240.2 178.5,240.4 179.0,240.6 179.5,240.8 180.0,241.0 180.5,241.2 181.0,241.4 181.5,241.6 182.0,241.7 182.5,241.9 183.0,242.1 183.5,242.3 184.0,242.5 184.5,242.7 185.0,242.9 185.5,243.0 186.0,243.2 186.5,243.4 187.0,243.6 187.5,243.8 188.0,243.9 188.5,244.1 189.0,244.3 189.5,244.4 190.0,244.6 190.5,244.8 191.0,244.9 191.5,245.1 192.0,245.2 192.5,245.4 193.0,245.6 193.5,245.7 194.0,245.9 194.5,246.0 195.0,246.2 195.5,246.3 196.0,246.5 196.5,246.6 197.0,246.8 197.5,246.9 198.0,247.1 198.5,247.2 199.0,247.3 199.5,247.5 200.0,247.6 200.5,247.8 201.0,247.9 201.5,248.0 202.0,248.2 202.5,248.3 203.0,248.4 203.5,248.6 204.0,248.7 204.5,248.8 205.0,248.9 205.5,249.1 206.0,249.2 206.5,249.3 207.0,249.4 207.5,249.5 208.0,249.7 208.5,249.8 209.0,249.9 209.5,250.0 210.0,250.1 210.5,250.2 211.0,250.4 211.5,250.5 212.0,250.6 212.5,250.7 213.0,250.8 213.5,250.9 214.0,251.0 214.5,251.1 215.0,251.2 215.5,251.3 216.0,251.4 216.5,251.5 217.0,251.6 217.5,251.7 218.0,251.8 218.5,251.9 219.0,252.0 219.5,252.1 220.0,252.2 220.5,252.3 221.0,252.4 221.5,252.5 222.0,252.6 222.5,252.7 223.0,252.8 223.5,252.9 224.0,253.0 224.5,253.0 225.0,253.1 225.5,253.2 226.0,253.3 226.5,253.4 227.0,253.5 227.5,253.5 228.0,253.6 228.5,253.7 229.0,253.8 229.5,253.9 230.0,254.0 230.5,254.0 231.0,254.1 231.5,254.2 232.0,254.3 232.5,254.3 233.0,254.4 233.5,254.5 234.0,254.6 234.5,254.6 235.0,254.7 235.5,254.8 236.0,254.8 236.5,254.9 237.0,255.0 237.5,255.1 238.0,255.1 238.5,255.2 239.0,255.3 239.5,255.3 240.0,255.4 240.5,255.5 241.0,255.5 241.5,255.6 242.0,255.7 242.5,255.7 243.0,255.8 243.5,255.8 244.0,255.9 244.5,256.0 245.0,256.0 245.5,256.1 246.0,256.1 246.5,256.2 247.0,256.3 247.5,256.3 248.0,256.4 248.5,256.4 249.0,256.5 249.5,256.5 250.0,256.6 250.5,256.6 251.0,256.7 251.5,256.8 252.0,256.8 252.5,256.9 253.0,256.9 253.5,257.0 254.0,257.0 254.5,257.1 255.0,257.1 255.5,257.2 256.0,257.2 256.5,257.3 257.0,257.3 257.5,257.4 258.0,257.4 258.5,257.5 259.0,257.5 259.5,257.5 260.0,257.6 260.5,257.6 261.0,257.7 261.5,257.7 262.0,257.8 262.5,257.8 263.0,257.9 263.5,257.9 264.0,257.9 264.5,258.0 265.0,258.0 265.5,258.1 266.0,258.1 266.5,258.1 267.0,258.2 267.5,258.2 268.0,258.3 268.5,258.3 269.0,258.3 269.5,258.4 270.0,258.4 270.5,258.5 271.0,258.5 271.5,258.5 272.0,258.6 272.5,258.6 273.0,258.6 273.5,258.7 274.0,258.7 274.5,258.7 275.0,258.8 275.5,258.8 276.0,258.8 276.5,258.9 277.0,258.9 277.5,258.9 278.0,259.0 278.5,259.0 279.0,259.0 279.5,259.1 280.0,259.1 280.5,259.1 281.0,259.2 281.5,259.2 282.0,259.2 282.5,259.3 283.0,259.3 283.5,259.3 284.0,259.3 284.5,259.4 285.0,259.4 285.5,259.4 286.0,259.5 286.5,259.5 287.0,259.5 287.5,259.5 288.0,259.6 288.5,259.6 289.0,259.6 289.5,259.7 290.0,259.7 290.5,259.7 291.0,259.7 291.5,259.8 292.0,259.8 292.5,259.8 293.0,259.8 293.5,259.9 294.0,259.9 294.5,259.9 295.0,259.9 295.5,260.0 296.0,260.0 296.5,260.0 297.0,260.0 297.5,260.0 298.0,260.1 298.5,260.1 299.0,260.1 299.5,260.1 300.0,260.2" fill="none" stroke="#c2410c" stroke-width="2.5"/><g font-family="Cambria Math, Cambria, Times New Roman, serif" font-size="13" fill="#134e4a" stroke="#f0fdfa" stroke-width="3" paint-order="stroke"><text x="0.0" y="276.5" text-anchor="middle">−4</text><text x="37.5" y="276.5" text-anchor="middle">−3</text><text x="75.0" y="276.5" text-anchor="middle">−2</text><text x="112.5" y="276.5" text-anchor="middle">−1</text><text x="187.5" y="276.5" text-anchor="middle">1</text><text x="225.0" y="276.5" text-anchor="middle">2</text><text x="262.5" y="276.5" text-anchor="middle">3</text><text x="145.0" y="304.0" text-anchor="end">−1</text><text x="145.0" y="229.0" text-anchor="end">1</text><text x="145.0" y="191.5" text-anchor="end">2</text><text x="145.0" y="154.0" text-anchor="end">3</text><text x="145.0" y="116.5" text-anchor="end">4</text><text x="145.0" y="79.0" text-anchor="end">5</text><text x="145.0" y="41.5" text-anchor="end">6</text><text x="294" y="255.5" font-style="italic">x</text><text x="158.0" y="9" font-style="italic">y</text></g><circle cx="150.0" cy="225.0" r="4.5" fill="#c2410c" stroke="#ffffff" stroke-width="1.5"/><circle cx="187.5" cy="187.5" r="4.5" fill="#c2410c" stroke="#ffffff" stroke-width="1.5"/><circle cx="112.5" cy="187.5" r="4.5" fill="#c2410c" stroke="#ffffff" stroke-width="1.5"/></svg>
+<p>Wartości są zawsze dodatnie, więc wykres nie przecina osi <span class="m"><span class="c">x</span></span>.</p>
+
+<h2>Wzór na rozpad i wzrost</h2>
+<ul class="wzory">
+<li><span class="m"><span class="c">m(t)</span> <span class="c">= m<sub>0</sub> · (<span class="ulamek"><span>1</span><span>2</span></span>)<sup><span class="ulamek"><span>t</span><span>T</span></span></sup></span></span><small>rozpad: co czas <span class="m"><span class="c">T</span></span> zostaje połowa</small></li>
+<li><span class="m"><span class="c">N(t)</span> <span class="c">= N<sub>0</sub> · 2<sup><span class="ulamek"><span>t</span><span>T</span></span></sup></span></span><small>podwajanie: co czas <span class="m"><span class="c">T</span></span> jest dwa razy więcej</small></li>
+</ul>
+<p>Ułamek <span class="m"><span class="c"><span class="ulamek"><span>t</span><span>T</span></span></span></span> mówi po prostu, <strong>ile razy</strong> minął czas <span class="m"><span class="c">T</span></span>.</p>
+<details class="rozwin"><summary><span>Przykład: bakterie</span></summary>
+<p>Na początku jest 500 bakterii, a ich liczba podwaja się co 3 godziny. Ile będzie po 12 godzinach?</p>
+<div class="przyklad"><ul class="kroki">
+<li><span class="m"><span class="c"><span class="ulamek"><span>t</span><span>T</span></span> = <span class="ulamek"><span>12</span><span>3</span></span> = 4</span></span> podwojenia</li>
+<li><span class="m"><span class="c">500 · 2<sup>4</sup></span> <span class="c">= 500 · 16</span></span></li>
+<li class="wynik-przykladu">8000 bakterii</li>
+</ul></div>
+</details>
+
+<h2>Funkcja logarytmiczna</h2>
+<ul class="wzory">
+<li><span class="m"><span class="c">f(x)</span> <span class="c">= log<sub>a</sub> x</span></span><small>odwraca potęgowanie: podaje wykładnik; istnieje tylko dla <span class="m"><span class="c">x &gt; 0</span></span></small></li>
+</ul>
+<svg class="rysunek" style="max-width: 20rem" viewBox="-6 -6 312 222" role="img" aria-label="Wykres y = logarytm o podstawie 2 z x, przechodzi przez (1, 0), (2, 1), (4, 2), (8, 3)"><line x1="0.0" y1="0" x2="0.0" y2="210.0" stroke="#d5e3e6"/><line x1="30.0" y1="0" x2="30.0" y2="210.0" stroke="#d5e3e6"/><line x1="60.0" y1="0" x2="60.0" y2="210.0" stroke="#d5e3e6"/><line x1="90.0" y1="0" x2="90.0" y2="210.0" stroke="#d5e3e6"/><line x1="120.0" y1="0" x2="120.0" y2="210.0" stroke="#d5e3e6"/><line x1="150.0" y1="0" x2="150.0" y2="210.0" stroke="#d5e3e6"/><line x1="180.0" y1="0" x2="180.0" y2="210.0" stroke="#d5e3e6"/><line x1="210.0" y1="0" x2="210.0" y2="210.0" stroke="#d5e3e6"/><line x1="240.0" y1="0" x2="240.0" y2="210.0" stroke="#d5e3e6"/><line x1="270.0" y1="0" x2="270.0" y2="210.0" stroke="#d5e3e6"/><line x1="300.0" y1="0" x2="300.0" y2="210.0" stroke="#d5e3e6"/><line x1="0" y1="210.0" x2="300" y2="210.0" stroke="#d5e3e6"/><line x1="0" y1="180.0" x2="300" y2="180.0" stroke="#d5e3e6"/><line x1="0" y1="150.0" x2="300" y2="150.0" stroke="#d5e3e6"/><line x1="0" y1="120.0" x2="300" y2="120.0" stroke="#d5e3e6"/><line x1="0" y1="90.0" x2="300" y2="90.0" stroke="#d5e3e6"/><line x1="0" y1="60.0" x2="300" y2="60.0" stroke="#d5e3e6"/><line x1="0" y1="30.0" x2="300" y2="30.0" stroke="#d5e3e6"/><line x1="0" y1="0.0" x2="300" y2="0.0" stroke="#d5e3e6"/><g stroke="#134e4a" stroke-width="1.5"><line x1="0" y1="120.0" x2="300" y2="120.0"/><line x1="30.0" y1="0" x2="30.0" y2="210.0"/></g><path d="M305 120.0 l-9 -4 v8 Z M30.0 -5 l-4 9 h8 Z" fill="#134e4a"/><polyline points="34.0,207.2 34.5,202.1 35.0,197.5 35.5,193.4 36.0,189.7 36.5,186.2 37.0,183.0 37.5,180.0 38.0,177.2 38.5,174.6 39.0,172.1 39.5,169.8 40.0,167.5 40.5,165.4 41.0,163.4 41.5,161.5 42.0,159.7 42.5,157.9 43.0,156.2 43.5,154.6 44.0,153.0 44.5,151.5 45.0,150.0 45.5,148.6 46.0,147.2 46.5,145.9 47.0,144.6 47.5,143.3 48.0,142.1 48.5,140.9 49.0,139.8 49.5,138.6 50.0,137.5 50.5,136.5 51.0,135.4 51.5,134.4 52.0,133.4 52.5,132.5 53.0,131.5 53.5,130.6 54.0,129.7 54.5,128.8 55.0,127.9 55.5,127.0 56.0,126.2 56.5,125.4 57.0,124.6 57.5,123.8 58.0,123.0 58.5,122.2 59.0,121.5 59.5,120.7 60.0,120.0 60.5,119.3 61.0,118.6 61.5,117.9 62.0,117.2 62.5,116.5 63.0,115.9 63.5,115.2 64.0,114.6 64.5,114.0 65.0,113.3 65.5,112.7 66.0,112.1 66.5,111.5 67.0,110.9 67.5,110.3 68.0,109.8 68.5,109.2 69.0,108.6 69.5,108.1 70.0,107.5 70.5,107.0 71.0,106.5 71.5,106.0 72.0,105.4 72.5,104.9 73.0,104.4 73.5,103.9 74.0,103.4 74.5,102.9 75.0,102.5 75.5,102.0 76.0,101.5 76.5,101.0 77.0,100.6 77.5,100.1 78.0,99.7 78.5,99.2 79.0,98.8 79.5,98.3 80.0,97.9 80.5,97.5 81.0,97.0 81.5,96.6 82.0,96.2 82.5,95.8 83.0,95.4 83.5,95.0 84.0,94.6 84.5,94.2 85.0,93.8 85.5,93.4 86.0,93.0 86.5,92.6 87.0,92.2 87.5,91.8 88.0,91.5 88.5,91.1 89.0,90.7 89.5,90.4 90.0,90.0 90.5,89.6 91.0,89.3 91.5,88.9 92.0,88.6 92.5,88.2 93.0,87.9 93.5,87.5 94.0,87.2 94.5,86.9 95.0,86.5 95.5,86.2 96.0,85.9 96.5,85.5 97.0,85.2 97.5,84.9 98.0,84.6 98.5,84.3 99.0,84.0 99.5,83.6 100.0,83.3 100.5,83.0 101.0,82.7 101.5,82.4 102.0,82.1 102.5,81.8 103.0,81.5 103.5,81.2 104.0,80.9 104.5,80.6 105.0,80.3 105.5,80.1 106.0,79.8 106.5,79.5 107.0,79.2 107.5,78.9 108.0,78.6 108.5,78.4 109.0,78.1 109.5,77.8 110.0,77.5 110.5,77.3 111.0,77.0 111.5,76.7 112.0,76.5 112.5,76.2 113.0,76.0 113.5,75.7 114.0,75.4 114.5,75.2 115.0,74.9 115.5,74.7 116.0,74.4 116.5,74.2 117.0,73.9 117.5,73.7 118.0,73.4 118.5,73.2 119.0,72.9 119.5,72.7 120.0,72.5 120.5,72.2 121.0,72.0 121.5,71.7 122.0,71.5 122.5,71.3 123.0,71.0 123.5,70.8 124.0,70.6 124.5,70.3 125.0,70.1 125.5,69.9 126.0,69.7 126.5,69.4 127.0,69.2 127.5,69.0 128.0,68.8 128.5,68.5 129.0,68.3 129.5,68.1 130.0,67.9 130.5,67.7 131.0,67.5 131.5,67.2 132.0,67.0 132.5,66.8 133.0,66.6 133.5,66.4 134.0,66.2 134.5,66.0 135.0,65.8 135.5,65.6 136.0,65.4 136.5,65.2 137.0,65.0 137.5,64.8 138.0,64.6 138.5,64.4 139.0,64.2 139.5,64.0 140.0,63.8 140.5,63.6 141.0,63.4 141.5,63.2 142.0,63.0 142.5,62.8 143.0,62.6 143.5,62.4 144.0,62.2 144.5,62.0 145.0,61.8 145.5,61.7 146.0,61.5 146.5,61.3 147.0,61.1 147.5,60.9 148.0,60.7 148.5,60.5 149.0,60.4 149.5,60.2 150.0,60.0 150.5,59.8 151.0,59.6 151.5,59.5 152.0,59.3 152.5,59.1 153.0,58.9 153.5,58.8 154.0,58.6 154.5,58.4 155.0,58.2 155.5,58.1 156.0,57.9 156.5,57.7 157.0,57.5 157.5,57.4 158.0,57.2 158.5,57.0 159.0,56.9 159.5,56.7 160.0,56.5 160.5,56.4 161.0,56.2 161.5,56.0 162.0,55.9 162.5,55.7 163.0,55.5 163.5,55.4 164.0,55.2 164.5,55.1 165.0,54.9 165.5,54.7 166.0,54.6 166.5,54.4 167.0,54.3 167.5,54.1 168.0,54.0 168.5,53.8 169.0,53.6 169.5,53.5 170.0,53.3 170.5,53.2 171.0,53.0 171.5,52.9 172.0,52.7 172.5,52.6 173.0,52.4 173.5,52.3 174.0,52.1 174.5,52.0 175.0,51.8 175.5,51.7 176.0,51.5 176.5,51.4 177.0,51.2 177.5,51.1 178.0,50.9 178.5,50.8 179.0,50.6 179.5,50.5 180.0,50.3 180.5,50.2 181.0,50.1 181.5,49.9 182.0,49.8 182.5,49.6 183.0,49.5 183.5,49.3 184.0,49.2 184.5,49.1 185.0,48.9 185.5,48.8 186.0,48.6 186.5,48.5 187.0,48.4 187.5,48.2 188.0,48.1 188.5,48.0 189.0,47.8 189.5,47.7 190.0,47.5 190.5,47.4 191.0,47.3 191.5,47.1 192.0,47.0 192.5,46.9 193.0,46.7 193.5,46.6 194.0,46.5 194.5,46.3 195.0,46.2 195.5,46.1 196.0,46.0 196.5,45.8 197.0,45.7 197.5,45.6 198.0,45.4 198.5,45.3 199.0,45.2 199.5,45.1 200.0,44.9 200.5,44.8 201.0,44.7 201.5,44.5 202.0,44.4 202.5,44.3 203.0,44.2 203.5,44.0 204.0,43.9 204.5,43.8 205.0,43.7 205.5,43.5 206.0,43.4 206.5,43.3 207.0,43.2 207.5,43.1 208.0,42.9 208.5,42.8 209.0,42.7 209.5,42.6 210.0,42.5 210.5,42.3 211.0,42.2 211.5,42.1 212.0,42.0 212.5,41.9 213.0,41.7 213.5,41.6 214.0,41.5 214.5,41.4 215.0,41.3 215.5,41.1 216.0,41.0 216.5,40.9 217.0,40.8 217.5,40.7 218.0,40.6 218.5,40.5 219.0,40.3 219.5,40.2 220.0,40.1 220.5,40.0 221.0,39.9 221.5,39.8 222.0,39.7 222.5,39.5 223.0,39.4 223.5,39.3 224.0,39.2 224.5,39.1 225.0,39.0 225.5,38.9 226.0,38.8 226.5,38.7 227.0,38.5 227.5,38.4 228.0,38.3 228.5,38.2 229.0,38.1 229.5,38.0 230.0,37.9 230.5,37.8 231.0,37.7 231.5,37.6 232.0,37.5 232.5,37.4 233.0,37.2 233.5,37.1 234.0,37.0 234.5,36.9 235.0,36.8 235.5,36.7 236.0,36.6 236.5,36.5 237.0,36.4 237.5,36.3 238.0,36.2 238.5,36.1 239.0,36.0 239.5,35.9 240.0,35.8 240.5,35.7 241.0,35.6 241.5,35.5 242.0,35.4 242.5,35.3 243.0,35.2 243.5,35.1 244.0,35.0 244.5,34.9 245.0,34.8 245.5,34.7 246.0,34.6 246.5,34.5 247.0,34.4 247.5,34.3 248.0,34.2 248.5,34.1 249.0,34.0 249.5,33.9 250.0,33.8 250.5,33.7 251.0,33.6 251.5,33.5 252.0,33.4 252.5,33.3 253.0,33.2 253.5,33.1 254.0,33.0 254.5,32.9 255.0,32.8 255.5,32.7 256.0,32.6 256.5,32.5 257.0,32.4 257.5,32.3 258.0,32.2 258.5,32.1 259.0,32.0 259.5,31.9 260.0,31.8 260.5,31.7 261.0,31.7 261.5,31.6 262.0,31.5 262.5,31.4 263.0,31.3 263.5,31.2 264.0,31.1 264.5,31.0 265.0,30.9 265.5,30.8 266.0,30.7 266.5,30.6 267.0,30.5 267.5,30.5 268.0,30.4 268.5,30.3 269.0,30.2 269.5,30.1 270.0,30.0 270.5,29.9 271.0,29.8 271.5,29.7 272.0,29.6 272.5,29.6 273.0,29.5 273.5,29.4 274.0,29.3 274.5,29.2 275.0,29.1 275.5,29.0 276.0,28.9 276.5,28.8 277.0,28.8 277.5,28.7 278.0,28.6 278.5,28.5 279.0,28.4 279.5,28.3 280.0,28.2 280.5,28.1 281.0,28.1 281.5,28.0 282.0,27.9 282.5,27.8 283.0,27.7 283.5,27.6 284.0,27.5 284.5,27.5 285.0,27.4 285.5,27.3 286.0,27.2 286.5,27.1 287.0,27.0 287.5,27.0 288.0,26.9 288.5,26.8 289.0,26.7 289.5,26.6 290.0,26.5 290.5,26.5 291.0,26.4 291.5,26.3 292.0,26.2 292.5,26.1 293.0,26.0 293.5,26.0 294.0,25.9 294.5,25.8 295.0,25.7 295.5,25.6 296.0,25.5 296.5,25.5 297.0,25.4 297.5,25.3 298.0,25.2 298.5,25.1 299.0,25.1 299.5,25.0 300.0,24.9" fill="none" stroke="#0f766e" stroke-width="2.5"/><g font-family="Cambria Math, Cambria, Times New Roman, serif" font-size="13" fill="#134e4a" stroke="#f0fdfa" stroke-width="3" paint-order="stroke"><text x="0.0" y="134.0" text-anchor="middle">−1</text><text x="60.0" y="134.0" text-anchor="middle">1</text><text x="90.0" y="134.0" text-anchor="middle">2</text><text x="120.0" y="134.0" text-anchor="middle">3</text><text x="150.0" y="134.0" text-anchor="middle">4</text><text x="180.0" y="134.0" text-anchor="middle">5</text><text x="210.0" y="134.0" text-anchor="middle">6</text><text x="240.0" y="134.0" text-anchor="middle">7</text><text x="270.0" y="134.0" text-anchor="middle">8</text><text x="25.0" y="214.0" text-anchor="end">−3</text><text x="25.0" y="184.0" text-anchor="end">−2</text><text x="25.0" y="154.0" text-anchor="end">−1</text><text x="25.0" y="94.0" text-anchor="end">1</text><text x="25.0" y="64.0" text-anchor="end">2</text><text x="25.0" y="34.0" text-anchor="end">3</text><text x="294" y="113.0" font-style="italic">x</text><text x="38.0" y="9" font-style="italic">y</text></g><circle cx="60.0" cy="120.0" r="4.5" fill="#c2410c" stroke="#ffffff" stroke-width="1.5"/><circle cx="90.0" cy="90.0" r="4.5" fill="#c2410c" stroke="#ffffff" stroke-width="1.5"/><circle cx="150.0" cy="60.0" r="4.5" fill="#c2410c" stroke="#ffffff" stroke-width="1.5"/><circle cx="270.0" cy="30.0" r="4.5" fill="#c2410c" stroke="#ffffff" stroke-width="1.5"/></svg>
+<p>Logarytmów używa się tam, gdzie wielkości są ogromnie różne: w skali trzęsień ziemi, głośności, kwasowości pH. Wzrost o 1 oznacza wtedy pomnożenie przez stałą liczbę.</p>
+<details class="rozwin"><summary><span>Przykład: skala Richtera</span></summary>
+<p>Siłę trzęsienia opisuje wzór <span class="m"><span class="c">R = log <span class="ulamek"><span>A</span><span>A<sub>0</sub></span></span></span></span>, gdzie <span class="m"><span class="c">A</span></span> to amplituda drgań, a <span class="m"><span class="c">A<sub>0</sub></span></span> to stała. Ile razy większa jest amplituda przy sile 6 niż przy sile 4?</p>
+<div class="przyklad"><ul class="kroki">
+<li>Siła 6: <span class="m"><span class="c"><span class="ulamek"><span>A</span><span>A<sub>0</sub></span></span> = 10<sup>6</sup></span></span></li>
+<li>Siła 4: <span class="m"><span class="c"><span class="ulamek"><span>A</span><span>A<sub>0</sub></span></span> = 10<sup>4</sup></span></span></li>
+<li><span class="m"><span class="c">10<sup>6</sup> : 10<sup>4</sup></span> <span class="c">= 10<sup>2</sup></span></span></li>
+<li class="wynik-przykladu">100 razy</li>
+</ul></div>
+</details>
+
+<h2>Zadanie z matury — krok po kroku</h2>
+<p>Najpierw spróbuj rozwiązać zadanie samodzielnie, a potem porównaj z rozwiązaniem.</p>
+
+<article class="matura"><div class="matura-naglowek"><span>Matura próbna, grudzień 2026 · zadanie 11</span><span class="ile-pkt">1 pkt</span></div>
+<figure class="wycinek-ramka"><img class="wycinek" src="obrazy/MMAP-2612-zadanie-11.png" width="968" height="481" alt="Zadanie 11. Ładunek na kondensatorze zmienia się zgodnie z zależnością Q(t) = 300 − 100 · 2 do potęgi −0,1t dla t większego lub równego 0, t w sekundach, Q w milikulombach. Ładunek w chwili t = 20 s jest równy: A. 200, B. 225, C. 250, D. 275."><figcaption>Treść zadania: Centralna Komisja Egzaminacyjna, arkusz MMAP-P0-100-2612.</figcaption></figure>
+<div class="rozw"><h3>Rozwiązanie</h3>
+<p class="pomysl"><strong>Pomysł:</strong> wstawiamy <span class="m"><span class="c">t = 20</span></span> i pilnujemy kolejności: najpierw wykładnik, potem potęga, potem mnożenie, na końcu odejmowanie.</p>
+<ol class="kroki-m">
+<li><h4>Policz wykładnik</h4>
+<div class="rachunek">
+<span class="m"><span class="c">−0,1 · 20</span> <span class="c">= −2</span></span>
+</div>
+</li>
+<li><h4>Policz potęgę</h4>
+<p>Wykładnik ujemny to odwrotność.</p>
+<div class="rachunek">
+<span class="m"><span class="c">2<sup>−2</sup> = <span class="ulamek"><span>1</span><span>4</span></span></span></span>
+</div>
+</li>
+<li><h4>Pomnóż i odejmij</h4>
+<div class="rachunek">
+<span class="m"><span class="c">300 − 100 · <span class="ulamek"><span>1</span><span>4</span></span></span> <span class="c">= 300 − 25</span> <span class="c">= 275</span></span>
+</div>
+</li>
+</ol>
+<p class="odp">Odpowiedź: D</p>
+<p class="blad-typowy"><strong>Uwaga na błąd.</strong> Nie wolno najpierw odjąć <span class="m"><span class="c">300 − 100</span></span>. Mnożenie ma pierwszeństwo przed odejmowaniem.</p>
+</div></article>
+
+<h2>Teraz Ty</h2>
+<p>Zadanie ułożone na wzór maturalnych.</p>
+<details class="rozwin"><summary><span>Pacjent dostał 80 mg leku. Co 6 godzin ilość leku we krwi maleje o połowę. Po ilu godzinach zostanie 5 mg?</span></summary>
+<div class="przyklad"><ul class="kroki">
+<li><span class="m"><span class="c">80 · (<span class="ulamek"><span>1</span><span>2</span></span>)<sup><span class="ulamek"><span>t</span><span>6</span></span></sup></span> <span class="c">= 5</span></span></li>
+<li><span class="m"><span class="c">(<span class="ulamek"><span>1</span><span>2</span></span>)<sup><span class="ulamek"><span>t</span><span>6</span></span></sup></span> <span class="c">= <span class="ulamek"><span>5</span><span>80</span></span></span> <span class="c">= <span class="ulamek"><span>1</span><span>16</span></span></span> <span class="c">= (<span class="ulamek"><span>1</span><span>2</span></span>)<sup>4</sup></span></span></li>
+<li><span class="m"><span class="c"><span class="ulamek"><span>t</span><span>6</span></span> = 4</span></span></li>
+<li class="wynik-przykladu">Po 24 godzinach.</li>
+</ul></div>
+<p>Można też po kolei: 80, 40, 20, 10, 5. Cztery połowienia po 6 godzin.</p>
+</details>
+
+<h2>Najczęstsze błędy</h2>
+<div class="uwaga"><ul class="bledy">
+<li><strong>Mnożenie zamiast potęgowania.</strong> <span class="m"><span class="c">2<sup>5</sup> = 32</span></span>, a nie <span class="m zle-zapis"><span class="c">2 · 5 = 10</span></span>.</li>
+<li><strong>Ujemny wynik potęgi.</strong> <span class="m"><span class="c">2<sup>−3</sup> = <span class="ulamek"><span>1</span><span>8</span></span></span></span>. Funkcja wykładnicza nie ma wartości ujemnych.</li>
+<li><strong>Mnożenie przed potęgowaniem.</strong> <span class="m"><span class="c">100 · 2<sup>3</sup></span> <span class="c">= 100 · 8</span></span>, a nie <span class="m zle-zapis"><span class="c">200<sup>3</sup></span></span>.</li>
+<li><strong>Mylenie z funkcją kwadratową.</strong> W <span class="m"><span class="c">x<sup>2</sup></span></span> niewiadoma jest na dole, w <span class="m"><span class="c">2<sup>x</sup></span></span> na górze.</li>
+</ul></div>
+
+<h2>Poćwicz sam</h2>
+<p>Dziewięć krótkich zadań po 1 punkcie i jedno dłuższe na koniec. Każde zadanie można sprawdzić tylko raz — najpierw policz na kartce.</p>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 1 <span class="punkty">(1 pkt)</span></h3>
+<p>Dana jest funkcja <span class="m"><span class="c">f(x) = 3<sup>x</sup></span></span>. Oblicz <span class="m"><span class="c">f(4)</span></span>.</p>
+<p class="wiersz-pol"><span class="m"><span class="c">f(4) =</span></span> <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="81" aria-label="Wartość funkcji"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">3<sup>4</sup> = 81</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 2 <span class="punkty">(1 pkt)</span></h3>
+<p>Dana jest funkcja <span class="m"><span class="c">f(x)</span> <span class="c">= 2<sup>x</sup> + 1</span></span>. Oblicz <span class="m"><span class="c">f(−1)</span></span>. Wynik wpisz dziesiętnie.</p>
+<p class="wiersz-pol"><span class="m"><span class="c">f(−1) =</span></span> <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="1.5" aria-label="Wartość funkcji"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">2<sup>−1</sup> + 1</span> <span class="c">= 0,5 + 1</span> <span class="c">= 1,5</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 3 <span class="punkty">(1 pkt)</span></h3>
+<p>Wykres funkcji <span class="m"><span class="c">f(x) = a<sup>x</sup></span></span> przechodzi przez punkt <span class="m"><span class="c">(2, 25)</span></span>. Liczba <span class="m"><span class="c">a</span></span> jest równa</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li>12,5</li>
+<li>23</li>
+<li>2</li>
+<li data-poprawna>5</li>
+</ol>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">a<sup>2</sup> = 25</span></span> i <span class="m"><span class="c">a &gt; 0</span></span>, więc <span class="m"><span class="c">a = 5</span></span>. Odpowiedź D.</p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 4 <span class="punkty">(1 pkt)</span></h3>
+<p>Która funkcja jest malejąca?</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li><span class="m"><span class="c">f(x) = 3<sup>x</sup></span></span></li>
+<li data-poprawna><span class="m"><span class="c">f(x) = 0,4<sup>x</sup></span></span></li>
+<li><span class="m"><span class="c">f(x) = (<span class="ulamek"><span>5</span><span>2</span></span>)<sup>x</sup></span></span></li>
+<li><span class="m"><span class="c">f(x) = 10<sup>x</sup></span></span></li>
+</ol>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Maleje ta, której podstawa jest między 0 a 1. Odpowiedź B.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 5 <span class="punkty">(1 pkt)</span></h3>
+<p>Liczba bakterii podwaja się co 20 minut. Na początku jest ich 100. Ile będzie po godzinie?</p>
+<p class="wiersz-pol">Liczba bakterii: <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="800" aria-label="Liczba bakterii"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Godzina to 3 razy po 20 minut: <span class="m"><span class="c">100 · 2<sup>3</sup></span> <span class="c">= 800</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 6 <span class="punkty">(1 pkt)</span></h3>
+<p>Temperatura herbaty w stopniach: <span class="m"><span class="c">T(t)</span> <span class="c">= 20 + 60 · 2<sup>−0,1t</sup></span></span>, czas <span class="m"><span class="c">t</span></span> w minutach. Ile stopni ma herbata po 10 minutach?</p>
+<p class="wiersz-pol">Temperatura: <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="50" aria-label="Temperatura"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Wykładnik to <span class="m"><span class="c">−1</span></span>, więc <span class="m"><span class="c">20 + 60 · <span class="ulamek"><span>1</span><span>2</span></span></span> <span class="c">= 50</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="pf"><h3>Zadanie 7 <span class="punkty">(1 pkt)</span></h3>
+<p>Oceń prawdziwość zdań. Punkt jest za obie poprawne odpowiedzi.</p>
+<ul class="zdania">
+<li data-odp="P"><span>Wykres funkcji <span class="m"><span class="c">f(x)</span> <span class="c">= log<sub>3</sub> x</span></span> przechodzi przez punkt <span class="m"><span class="c">(9, 2)</span></span>.</span></li>
+<li data-odp="F"><span>Funkcja <span class="m"><span class="c">g(x) = 5<sup>x</sup></span></span> ma jedno miejsce zerowe.</span></li>
+</ul>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Pierwsze zdanie jest prawdziwe: <span class="m"><span class="c">log<sub>3</sub> 9 = 2</span></span>. Drugie jest fałszywe: <span class="m"><span class="c">5<sup>x</sup></span></span> jest zawsze dodatnie.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 8 <span class="punkty">(1 pkt)</span></h3>
+<p>Kwasowość opisuje wzór <span class="m"><span class="c">pH = −log s</span></span>, gdzie <span class="m"><span class="c">s</span></span> to stężenie jonów wodoru. Jakie pH ma roztwór, dla którego <span class="m"><span class="c">s = 10<sup>−4</sup></span></span>?</p>
+<p class="wiersz-pol">pH: <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="4" aria-label="Wartość pH"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">log 10<sup>−4</sup></span> <span class="c">= −4</span></span>, więc <span class="m"><span class="c">pH</span> <span class="c">= −(−4)</span> <span class="c">= 4</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 9 <span class="punkty">(1 pkt)</span></h3>
+<p>Masa izotopu maleje o połowę co 8 dni. Jaka część początkowej masy zostanie po 24 dniach?</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li><span class="m"><span class="c"><span class="ulamek"><span>1</span><span>3</span></span></span></span></li>
+<li><span class="m"><span class="c"><span class="ulamek"><span>1</span><span>6</span></span></span></span></li>
+<li data-poprawna><span class="m"><span class="c"><span class="ulamek"><span>1</span><span>8</span></span></span></span></li>
+<li><span class="m"><span class="c"><span class="ulamek"><span>1</span><span>16</span></span></span></span></li>
+</ol>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">24 : 8 = 3</span></span> połowienia, czyli <span class="m"><span class="c">(<span class="ulamek"><span>1</span><span>2</span></span>)<sup>3</sup> = <span class="ulamek"><span>1</span><span>8</span></span></span></span>. Odpowiedź C.</p></div>
+</section>
+
+<section class="zadanie" data-typ="otwarte"><h3>Zadanie 10 <span class="punkty">(na kartce, bez punktów)</span></h3>
+<p>Wartość samochodu po <span class="m"><span class="c">t</span></span> latach opisuje wzór <span class="m"><span class="c">W(t)</span> <span class="c">= 60 000 · a<sup>t</sup></span></span>. Po 2 latach samochód był wart 38 400 zł. Oblicz <span class="m"><span class="c">a</span></span> i podaj, o ile procent rocznie spada jego wartość.</p>
+<div class="podpowiedz"><span class="etykieta">Podpowiedź</span><p>Wstaw <span class="m"><span class="c">t = 2</span></span> i pamiętaj, że <span class="m"><span class="c">a</span></span> jest dodatnie.</p></div>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">60 000 · a<sup>2</sup></span> <span class="c">= 38 400</span></span>, więc <span class="m"><span class="c">a<sup>2</sup> = 0,64</span></span>.</p><p>Liczba <span class="m"><span class="c">a</span></span> jest dodatnia, zatem <span class="m"><span class="c">a = 0,8</span></span>.</p><p>Co roku zostaje 80% wartości, czyli spada ona o 20% rocznie.</p></div>
+</section>
+
+<section class="podsumowanie" aria-label="Wynik">
+  <h2 style="margin-top: 0">Twój wynik</h2>
+  <p id="wynik" role="status" aria-live="polite">Włącz obsługę JavaScript w przeglądarce, aby sprawdzać odpowiedzi.</p>
+  <button type="button" class="przycisk drugi" id="od-nowa">Zacznij od nowa</button>
+</section>
+
+<p><a href="../index.html">Wróć do spisu lekcji</a></p>
+</main>
+
+<footer class="stopka-strony">
+  Zakres: podstawa programowa, dział V „Funkcje”, punkt 14.
+  Treści zadań maturalnych pochodzą z arkuszy Centralnej Komisji Egzaminacyjnej (egzaminy.gov.pl);
+  rozwiązania i komentarze są własne.
+</footer>
+
+<script src="../zadania.js"></script>
+</body>
+</html>

@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>5.4 Funkcja kwadratowa: wykres i trzy postacie — matura podstawowa z matematyki</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<!-- Plik zbudowany z narzedzia/tresci/5-4.txt - poprawki rób tam. -->
+
+<header class="pasek">
+  <div class="pasek-srodek">
+    <a class="marka" href="../index.html">Matura z matematyki — poziom podstawowy</a>
+    <span class="sciezka">Moduł 5. Funkcje</span>
+  </div>
+</header>
+
+<main>
+<p class="nadtytul">Lekcja 5.4</p>
+<h1>Funkcja kwadratowa: wykres i trzy postacie</h1>
+<p class="wstep">Ten sam wzór funkcji kwadratowej można zapisać na trzy sposoby. Każdy pokazuje coś innego: jeden wierzchołek, drugi miejsca zerowe, trzeci punkt na osi <span class="m"><span class="c">y</span></span>. Wybór właściwej postaci to połowa rozwiązania.</p>
+
+<h2>Trzy postacie</h2>
+<ul class="wzory">
+<li><span class="m"><span class="c">f(x)</span> <span class="c">= ax<sup>2</sup> + bx + c</span></span><small><strong>ogólna</strong>: od razu widać punkt na osi <span class="m"><span class="c">y</span></span>, czyli <span class="m"><span class="c">(0, c)</span></span></small></li>
+<li><span class="m"><span class="c">f(x)</span> <span class="c">= a(x − p)<sup>2</sup> + q</span></span><small><strong>kanoniczna</strong>: od razu widać wierzchołek <span class="m"><span class="c">W = (p, q)</span></span></small></li>
+<li><span class="m"><span class="c">f(x)</span> <span class="c">= a(x − x<sub>1</sub>)(x − x<sub>2</sub>)</span></span><small><strong>iloczynowa</strong>: od razu widać miejsca zerowe (istnieje, gdy <span class="m"><span class="c">Δ ≥ 0</span></span>)</small></li>
+</ul>
+<p>Liczba <span class="m"><span class="c">a</span></span> jest we wszystkich trzech ta sama. Gdy <span class="m"><span class="c">a &gt; 0</span></span>, ramiona idą w górę, a gdy <span class="m"><span class="c">a &lt; 0</span></span>, w dół.</p>
+
+<h2>Wierzchołek i oś symetrii</h2>
+<ul class="wzory">
+<li><span class="m"><span class="c">p = <span class="ulamek"><span>−b</span><span>2a</span></span></span></span>, <span class="m"><span class="c">q = <span class="ulamek"><span>−Δ</span><span>4a</span></span></span></span><small>współrzędne wierzchołka; <span class="m"><span class="c">q</span></span> to także <span class="m"><span class="c">f(p)</span></span></small></li>
+<li><span class="m"><span class="c">x = p</span></span><small>oś symetrii paraboli, prosta pionowa</small></li>
+<li><span class="m"><span class="c">p = <span class="ulamek"><span>x<sub>1</sub> + x<sub>2</sub></span><span>2</span></span></span></span><small>wierzchołek leży dokładnie w połowie między miejscami zerowymi</small></li>
+</ul>
+<p>Zbiór wartości to <span class="m"><span class="c">[q, ∞)</span></span>, gdy ramiona idą w górę, albo <span class="m"><span class="c">(−∞, q]</span></span>, gdy idą w dół.</p>
+<details class="rozwin"><summary><span>Jak narysować parabolę krok po kroku</span></summary>
+<p>Narysujmy <span class="m"><span class="c">f(x)</span> <span class="c">= x<sup>2</sup> − 4x + 3</span></span>.</p>
+<div class="przyklad"><ul class="kroki">
+<li>Ramiona: <span class="m"><span class="c">a = 1 &gt; 0</span></span>, w górę.</li>
+<li>Wierzchołek: <span class="m"><span class="c">p = <span class="ulamek"><span>4</span><span>2</span></span> = 2</span></span>, <span class="m"><span class="c">q</span> <span class="c">= f(2)</span> <span class="c">= 4 − 8 + 3</span> <span class="c">= −1</span></span>.</li>
+<li>Miejsca zerowe: <span class="m"><span class="c">Δ</span> <span class="c">= 16 − 12</span> <span class="c">= 4</span></span>, więc <span class="m"><span class="c">x<sub>1</sub> = 1</span></span> i <span class="m"><span class="c">x<sub>2</sub> = 3</span></span>.</li>
+<li>Punkt na osi <span class="m"><span class="c">y</span></span>: <span class="m"><span class="c">(0, 3)</span></span>, a po drugiej stronie osi symetrii <span class="m"><span class="c">(4, 3)</span></span>.</li>
+</ul></div>
+<svg class="rysunek" style="max-width: 20rem" viewBox="-6 -6 312 312" role="img" aria-label="Parabola o wierzchołku (2, −1), miejscach zerowych 1 i 3, przecina oś y w punkcie (0, 3)"><line x1="0.0" y1="0" x2="0.0" y2="300.0" stroke="#d5e3e6"/><line x1="37.5" y1="0" x2="37.5" y2="300.0" stroke="#d5e3e6"/><line x1="75.0" y1="0" x2="75.0" y2="300.0" stroke="#d5e3e6"/><line x1="112.5" y1="0" x2="112.5" y2="300.0" stroke="#d5e3e6"/><line x1="150.0" y1="0" x2="150.0" y2="300.0" stroke="#d5e3e6"/><line x1="187.5" y1="0" x2="187.5" y2="300.0" stroke="#d5e3e6"/><line x1="225.0" y1="0" x2="225.0" y2="300.0" stroke="#d5e3e6"/><line x1="262.5" y1="0" x2="262.5" y2="300.0" stroke="#d5e3e6"/><line x1="300.0" y1="0" x2="300.0" y2="300.0" stroke="#d5e3e6"/><line x1="0" y1="300.0" x2="300" y2="300.0" stroke="#d5e3e6"/><line x1="0" y1="262.5" x2="300" y2="262.5" stroke="#d5e3e6"/><line x1="0" y1="225.0" x2="300" y2="225.0" stroke="#d5e3e6"/><line x1="0" y1="187.5" x2="300" y2="187.5" stroke="#d5e3e6"/><line x1="0" y1="150.0" x2="300" y2="150.0" stroke="#d5e3e6"/><line x1="0" y1="112.5" x2="300" y2="112.5" stroke="#d5e3e6"/><line x1="0" y1="75.0" x2="300" y2="75.0" stroke="#d5e3e6"/><line x1="0" y1="37.5" x2="300" y2="37.5" stroke="#d5e3e6"/><line x1="0" y1="0.0" x2="300" y2="0.0" stroke="#d5e3e6"/><g stroke="#134e4a" stroke-width="1.5"><line x1="0" y1="225.0" x2="300" y2="225.0"/><line x1="75.0" y1="0" x2="75.0" y2="300.0"/></g><path d="M305 225.0 l-9 -4 v8 Z M75.0 -5 l-4 9 h8 Z" fill="#134e4a"/><polyline points="51.0,1.1 51.5,3.8 52.0,6.4 52.5,9.0 53.0,11.6 53.5,14.2 54.0,16.7 54.5,19.3 55.0,21.8 55.5,24.4 56.0,26.9 56.5,29.4 57.0,31.9 57.5,34.3 58.0,36.8 58.5,39.2 59.0,41.7 59.5,44.1 60.0,46.5 60.5,48.9 61.0,51.3 61.5,53.6 62.0,56.0 62.5,58.3 63.0,60.7 63.5,63.0 64.0,65.3 64.5,67.6 65.0,69.8 65.5,72.1 66.0,74.3 66.5,76.6 67.0,78.8 67.5,81.0 68.0,83.2 68.5,85.4 69.0,87.5 69.5,89.7 70.0,91.8 70.5,94.0 71.0,96.1 71.5,98.2 72.0,100.3 72.5,102.3 73.0,104.4 73.5,106.4 74.0,108.5 74.5,110.5 75.0,112.5 75.5,114.5 76.0,116.5 76.5,118.4 77.0,120.4 77.5,122.3 78.0,124.3 78.5,126.2 79.0,128.1 79.5,130.0 80.0,131.8 80.5,133.7 81.0,135.5 81.5,137.4 82.0,139.2 82.5,141.0 83.0,142.8 83.5,144.6 84.0,146.3 84.5,148.1 85.0,149.8 85.5,151.6 86.0,153.3 86.5,155.0 87.0,156.7 87.5,158.3 88.0,160.0 88.5,161.6 89.0,163.3 89.5,164.9 90.0,166.5 90.5,168.1 91.0,169.7 91.5,171.2 92.0,172.8 92.5,174.3 93.0,175.9 93.5,177.4 94.0,178.9 94.5,180.4 95.0,181.8 95.5,183.3 96.0,184.7 96.5,186.2 97.0,187.6 97.5,189.0 98.0,190.4 98.5,191.8 99.0,193.1 99.5,194.5 100.0,195.8 100.5,197.2 101.0,198.5 101.5,199.8 102.0,201.1 102.5,202.3 103.0,203.6 103.5,204.8 104.0,206.1 104.5,207.3 105.0,208.5 105.5,209.7 106.0,210.9 106.5,212.0 107.0,213.2 107.5,214.3 108.0,215.5 108.5,216.6 109.0,217.7 109.5,218.8 110.0,219.8 110.5,220.9 111.0,221.9 111.5,223.0 112.0,224.0 112.5,225.0 113.0,226.0 113.5,227.0 114.0,227.9 114.5,228.9 115.0,229.8 115.5,230.8 116.0,231.7 116.5,232.6 117.0,233.5 117.5,234.3 118.0,235.2 118.5,236.0 119.0,236.9 119.5,237.7 120.0,238.5 120.5,239.3 121.0,240.1 121.5,240.8 122.0,241.6 122.5,242.3 123.0,243.1 123.5,243.8 124.0,244.5 124.5,245.2 125.0,245.8 125.5,246.5 126.0,247.1 126.5,247.8 127.0,248.4 127.5,249.0 128.0,249.6 128.5,250.2 129.0,250.7 129.5,251.3 130.0,251.8 130.5,252.4 131.0,252.9 131.5,253.4 132.0,253.9 132.5,254.3 133.0,254.8 133.5,255.2 134.0,255.7 134.5,256.1 135.0,256.5 135.5,256.9 136.0,257.3 136.5,257.6 137.0,258.0 137.5,258.3 138.0,258.7 138.5,259.0 139.0,259.3 139.5,259.6 140.0,259.8 140.5,260.1 141.0,260.3 141.5,260.6 142.0,260.8 142.5,261.0 143.0,261.2 143.5,261.4 144.0,261.5 144.5,261.7 145.0,261.8 145.5,262.0 146.0,262.1 146.5,262.2 147.0,262.3 147.5,262.3 148.0,262.4 148.5,262.4 149.0,262.5 149.5,262.5 150.0,262.5 150.5,262.5 151.0,262.5 151.5,262.4 152.0,262.4 152.5,262.3 153.0,262.3 153.5,262.2 154.0,262.1 154.5,262.0 155.0,261.8 155.5,261.7 156.0,261.5 156.5,261.4 157.0,261.2 157.5,261.0 158.0,260.8 158.5,260.6 159.0,260.3 159.5,260.1 160.0,259.8 160.5,259.6 161.0,259.3 161.5,259.0 162.0,258.7 162.5,258.3 163.0,258.0 163.5,257.6 164.0,257.3 164.5,256.9 165.0,256.5 165.5,256.1 166.0,255.7 166.5,255.2 167.0,254.8 167.5,254.3 168.0,253.9 168.5,253.4 169.0,252.9 169.5,252.4 170.0,251.8 170.5,251.3 171.0,250.7 171.5,250.2 172.0,249.6 172.5,249.0 173.0,248.4 173.5,247.8 174.0,247.1 174.5,246.5 175.0,245.8 175.5,245.2 176.0,244.5 176.5,243.8 177.0,243.1 177.5,242.3 178.0,241.6 178.5,240.8 179.0,240.1 179.5,239.3 180.0,238.5 180.5,237.7 181.0,236.9 181.5,236.0 182.0,235.2 182.5,234.3 183.0,233.5 183.5,232.6 184.0,231.7 184.5,230.8 185.0,229.8 185.5,228.9 186.0,227.9 186.5,227.0 187.0,226.0 187.5,225.0 188.0,224.0 188.5,223.0 189.0,221.9 189.5,220.9 190.0,219.8 190.5,218.8 191.0,217.7 191.5,216.6 192.0,215.5 192.5,214.3 193.0,213.2 193.5,212.0 194.0,210.9 194.5,209.7 195.0,208.5 195.5,207.3 196.0,206.1 196.5,204.8 197.0,203.6 197.5,202.3 198.0,201.1 198.5,199.8 199.0,198.5 199.5,197.2 200.0,195.8 200.5,194.5 201.0,193.1 201.5,191.8 202.0,190.4 202.5,189.0 203.0,187.6 203.5,186.2 204.0,184.7 204.5,183.3 205.0,181.8 205.5,180.4 206.0,178.9 206.5,177.4 207.0,175.9 207.5,174.3 208.0,172.8 208.5,171.2 209.0,169.7 209.5,168.1 210.0,166.5 210.5,164.9 211.0,163.3 211.5,161.6 212.0,160.0 212.5,158.3 213.0,156.7 213.5,155.0 214.0,153.3 214.5,151.6 215.0,149.8 215.5,148.1 216.0,146.3 216.5,144.6 217.0,142.8 217.5,141.0 218.0,139.2 218.5,137.4 219.0,135.5 219.5,133.7 220.0,131.8 220.5,130.0 221.0,128.1 221.5,126.2 222.0,124.3 222.5,122.3 223.0,120.4 223.5,118.4 224.0,116.5 224.5,114.5 225.0,112.5 225.5,110.5 226.0,108.5 226.5,106.4 227.0,104.4 227.5,102.3 228.0,100.3 228.5,98.2 229.0,96.1 229.5,94.0 230.0,91.8 230.5,89.7 231.0,87.5 231.5,85.4 232.0,83.2 232.5,81.0 233.0,78.8 233.5,76.6 234.0,74.3 234.5,72.1 235.0,69.8 235.5,67.6 236.0,65.3 236.5,63.0 237.0,60.7 237.5,58.3 238.0,56.0 238.5,53.6 239.0,51.3 239.5,48.9 240.0,46.5 240.5,44.1 241.0,41.7 241.5,39.2 242.0,36.8 242.5,34.3 243.0,31.9 243.5,29.4 244.0,26.9 244.5,24.4 245.0,21.8 245.5,19.3 246.0,16.7 246.5,14.2 247.0,11.6 247.5,9.0 248.0,6.4 248.5,3.8 249.0,1.1" fill="none" stroke="#0f766e" stroke-width="2.5"/><g font-family="Cambria Math, Cambria, Times New Roman, serif" font-size="13" fill="#134e4a" stroke="#f0fdfa" stroke-width="3" paint-order="stroke"><text x="0.0" y="239.0" text-anchor="middle">−2</text><text x="37.5" y="239.0" text-anchor="middle">−1</text><text x="112.5" y="239.0" text-anchor="middle">1</text><text x="150.0" y="239.0" text-anchor="middle">2</text><text x="187.5" y="239.0" text-anchor="middle">3</text><text x="225.0" y="239.0" text-anchor="middle">4</text><text x="262.5" y="239.0" text-anchor="middle">5</text><text x="70.0" y="304.0" text-anchor="end">−2</text><text x="70.0" y="266.5" text-anchor="end">−1</text><text x="70.0" y="191.5" text-anchor="end">1</text><text x="70.0" y="154.0" text-anchor="end">2</text><text x="70.0" y="116.5" text-anchor="end">3</text><text x="70.0" y="79.0" text-anchor="end">4</text><text x="70.0" y="41.5" text-anchor="end">5</text><text x="294" y="218.0" font-style="italic">x</text><text x="83.0" y="9" font-style="italic">y</text></g><circle cx="150.0" cy="262.5" r="4.5" fill="#c2410c" stroke="#ffffff" stroke-width="1.5"/><circle cx="112.5" cy="225.0" r="4.5" fill="#c2410c" stroke="#ffffff" stroke-width="1.5"/><circle cx="187.5" cy="225.0" r="4.5" fill="#c2410c" stroke="#ffffff" stroke-width="1.5"/><circle cx="75.0" cy="112.5" r="4.5" fill="#c2410c" stroke="#ffffff" stroke-width="1.5"/><circle cx="225.0" cy="112.5" r="4.5" fill="#c2410c" stroke="#ffffff" stroke-width="1.5"/></svg>
+<p>Trzy zapisy tej samej funkcji: <span class="m"><span class="c">x<sup>2</sup> − 4x + 3</span> <span class="c">= (x − 2)<sup>2</sup> − 1</span> <span class="c">= (x − 1)(x − 3)</span></span>.</p>
+</details>
+
+<h2>Zadania z matury — krok po kroku</h2>
+<p>Najpierw spróbuj rozwiązać zadanie samodzielnie, a potem porównaj z rozwiązaniem.</p>
+
+<article class="matura"><div class="matura-naglowek"><span>Matura próbna, grudzień 2026 · zadanie 10</span><span class="ile-pkt">1 pkt</span></div>
+<figure class="wycinek-ramka"><img class="wycinek" src="obrazy/MMAP-2612-zadanie-10.png" width="968" height="295" alt="Zadanie 10. Funkcja kwadratowa f(x) = −2(x − 7)² + 4. Zbiorem wartości funkcji f jest przedział: A. od minus nieskończoności do 4, B. od minus nieskończoności do 7, C. od 4 do nieskończoności, D. od 7 do nieskończoności; końce domknięte."><figcaption>Treść zadania: Centralna Komisja Egzaminacyjna, arkusz MMAP-P0-100-2612.</figcaption></figure>
+<div class="rozw"><h3>Rozwiązanie</h3>
+<p class="pomysl"><strong>Pomysł:</strong> wzór jest w postaci kanonicznej, więc wierzchołek czytamy bez liczenia.</p>
+<ol class="kroki-m">
+<li><h4>Odczytaj wierzchołek</h4>
+<div class="rachunek">
+<span class="m"><span class="c">W = (7, 4)</span></span>
+</div>
+</li>
+<li><h4>Sprawdź kierunek ramion</h4>
+<p><span class="m"><span class="c">a = −2 &lt; 0</span></span>, ramiona w dół. Wierzchołek jest najwyższym punktem.</p>
+</li>
+<li><h4>Zapisz zbiór wartości</h4>
+<p>Bierzemy <strong>drugą</strong> współrzędną wierzchołka i wszystko poniżej.</p>
+<div class="rachunek">
+<span class="m"><span class="c">(−∞, 4]</span></span>
+</div>
+</li>
+</ol>
+<p class="odp">Odpowiedź: A</p>
+<p class="blad-typowy"><strong>Uwaga na błąd.</strong> Odpowiedzi B i D używają siódemki, czyli pierwszej współrzędnej. Wartości czytamy z osi pionowej, więc liczy się 4.</p>
+</div></article>
+
+<article class="matura"><div class="matura-naglowek"><span>Matura próbna, marzec 2026 · zadanie 12</span><span class="ile-pkt">3 pkt</span></div>
+<figure class="wycinek-ramka"><img class="wycinek" src="obrazy/MMAP-2601-zadanie-12.png" width="968" height="237" alt="Zadanie 12. Funkcja kwadratowa f(x) = −16x² + 40x + 11. Jej wykresem jest parabola o wierzchołku C, która przecina oś Ox w punktach A oraz B. Oblicz pole trójkąta ABC. Zapisz obliczenia."><figcaption>Treść zadania: Centralna Komisja Egzaminacyjna, arkusz MMAP-P0-100-2601.</figcaption></figure>
+<div class="rozw"><h3>Rozwiązanie</h3>
+<p class="pomysl"><strong>Pomysł:</strong> podstawa trójkąta leży na osi <span class="m"><span class="c">x</span></span>, między miejscami zerowymi, a wysokość to odległość wierzchołka od tej osi.</p>
+<ol class="kroki-m">
+<li><h4>Miejsca zerowe</h4>
+<div class="rachunek">
+<span class="m"><span class="c">Δ</span> <span class="c">= 40<sup>2</sup> − 4 · (−16) · 11</span> <span class="c">= 1600 + 704</span> <span class="c">= 2304</span></span>
+<span class="m"><span class="c"><span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>Δ</span> = 48</span></span>
+<span class="m"><span class="c">x<sub>1</sub></span> <span class="c">= <span class="ulamek"><span>−40 + 48</span><span>−32</span></span></span> <span class="c">= −<span class="ulamek"><span>1</span><span>4</span></span></span></span>
+<span class="m"><span class="c">x<sub>2</sub></span> <span class="c">= <span class="ulamek"><span>−40 − 48</span><span>−32</span></span></span> <span class="c">= <span class="ulamek"><span>11</span><span>4</span></span></span></span>
+</div>
+</li>
+<li><h4>Podstawa trójkąta</h4>
+<div class="rachunek">
+<span class="m"><span class="c">|AB|</span> <span class="c">= <span class="ulamek"><span>11</span><span>4</span></span> − (−<span class="ulamek"><span>1</span><span>4</span></span>)</span> <span class="c">= <span class="ulamek"><span>12</span><span>4</span></span></span> <span class="c">= 3</span></span>
+</div>
+</li>
+<li><h4>Wysokość trójkąta</h4>
+<p>Potrzebna jest druga współrzędna wierzchołka.</p>
+<div class="rachunek">
+<span class="m"><span class="c">q</span> <span class="c">= <span class="ulamek"><span>−Δ</span><span>4a</span></span></span> <span class="c">= <span class="ulamek"><span>−2304</span><span>−64</span></span></span> <span class="c">= 36</span></span>
+</div>
+</li>
+<li><h4>Pole</h4>
+<div class="rachunek">
+<span class="m"><span class="c">P</span> <span class="c">= <span class="ulamek"><span>1</span><span>2</span></span> · 3 · 36</span> <span class="c">= 54</span></span>
+</div>
+</li>
+</ol>
+<p class="odp">Odpowiedź: pole trójkąta ABC jest równe 54</p>
+<p class="inaczej"><strong>Inny sposób na wysokość.</strong> <span class="m"><span class="c">p</span></span> to środek między miejscami zerowymi: <span class="m"><span class="c">p = <span class="ulamek"><span>5</span><span>4</span></span></span></span>. Potem <span class="m"><span class="c">q</span> <span class="c">= f(<span class="ulamek"><span>5</span><span>4</span></span>)</span> <span class="c">= −16 · <span class="ulamek"><span>25</span><span>16</span></span> + 50 + 11</span> <span class="c">= 36</span></span>.</p>
+</div></article>
+
+<h2>Teraz Ty</h2>
+<details class="rozwin"><summary><span>Podaj wierzchołek, miejsca zerowe i zbiór wartości funkcji <span class="m"><span class="c">f(x)</span> <span class="c">= −(x + 1)(x − 5)</span></span></span></summary>
+<div class="przyklad"><ul class="kroki">
+<li>Miejsca zerowe z nawiasów: <span class="m"><span class="c">−1</span></span> i <span class="m"><span class="c">5</span></span>.</li>
+<li><span class="m"><span class="c">p</span> <span class="c">= <span class="ulamek"><span>−1 + 5</span><span>2</span></span></span> <span class="c">= 2</span></span></li>
+<li><span class="m"><span class="c">q</span> <span class="c">= f(2)</span> <span class="c">= −(2 + 1)(2 − 5)</span> <span class="c">= −3 · (−3)</span> <span class="c">= 9</span></span></li>
+<li>Ramiona w dół, bo <span class="m"><span class="c">a = −1</span></span>.</li>
+<li class="wynik-przykladu"><span class="m"><span class="c">W = (2, 9)</span></span>, zbiór wartości <span class="m"><span class="c">(−∞, 9]</span></span></li>
+</ul></div>
+</details>
+<p>Jeszcze jedno zadanie z odczytywaniem postaci kanonicznej, z marca 2026, jest w następnej lekcji.</p>
+
+<h2>Najczęstsze błędy</h2>
+<div class="uwaga"><ul class="bledy">
+<li><strong>Znak p.</strong> <span class="m"><span class="c">(x + 3)<sup>2</sup></span></span> to <span class="m"><span class="c">(x − (−3))<sup>2</sup></span></span>, więc <span class="m"><span class="c">p = −3</span></span>, a nie 3.</li>
+<li><strong>Zgubione a.</strong> <span class="m"><span class="c">2x<sup>2</sup> − 8x + 6</span> <span class="c">= 2(x − 1)(x − 3)</span></span>. Bez dwójki z przodu to inna funkcja.</li>
+<li><strong>Oś symetrii jako y.</strong> Oś symetrii to prosta <strong>pionowa</strong> <span class="m"><span class="c">x = p</span></span>, a nie <span class="m zle-zapis"><span class="c">y = p</span></span>.</li>
+<li><strong>Wartość a argument.</strong> Największa wartość to <span class="m"><span class="c">q</span></span>. Argument, dla którego jest przyjmowana, to <span class="m"><span class="c">p</span></span>.</li>
+</ul></div>
+
+<h2>Poćwicz sam</h2>
+<p>Dziewięć krótkich zadań po 1 punkcie i jedno zadanie na dowodzenie. Każde zadanie można sprawdzić tylko raz — najpierw policz na kartce.</p>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 1 <span class="punkty">(1 pkt)</span></h3>
+<p>Podaj współrzędne wierzchołka paraboli <span class="m"><span class="c">y</span> <span class="c">= 3(x − 2)<sup>2</sup> + 5</span></span>.</p>
+<p class="wiersz-pol"><span class="m"><span class="c">p =</span></span> <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="2" aria-label="Współrzędna p"> <span class="m"><span class="c">, q =</span></span> <input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="5" aria-label="Współrzędna q"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Postać kanoniczna: <span class="m"><span class="c">W = (2, 5)</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 2 <span class="punkty">(1 pkt)</span></h3>
+<p>Podaj współrzędne wierzchołka paraboli <span class="m"><span class="c">y</span> <span class="c">= −(x + 4)<sup>2</sup> − 1</span></span>.</p>
+<p class="wiersz-pol"><span class="m"><span class="c">p =</span></span> <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="-4" aria-label="Współrzędna p"> <span class="m"><span class="c">, q =</span></span> <input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="-1" aria-label="Współrzędna q"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">x + 4</span> <span class="c">= x − (−4)</span></span>, więc <span class="m"><span class="c">W = (−4, −1)</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 3 <span class="punkty">(1 pkt)</span></h3>
+<p>Oblicz pierwszą współrzędną wierzchołka paraboli <span class="m"><span class="c">y</span> <span class="c">= 2x<sup>2</sup> − 12x + 7</span></span>.</p>
+<p class="wiersz-pol"><span class="m"><span class="c">p =</span></span> <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="3" aria-label="Współrzędna p"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">p</span> <span class="c">= <span class="ulamek"><span>−b</span><span>2a</span></span></span> <span class="c">= <span class="ulamek"><span>12</span><span>4</span></span></span> <span class="c">= 3</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 4 <span class="punkty">(1 pkt)</span></h3>
+<p>Zbiorem wartości funkcji <span class="m"><span class="c">f(x)</span> <span class="c">= (x − 1)<sup>2</sup> − 6</span></span> jest</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li><span class="m"><span class="c">(−∞, −6]</span></span></li>
+<li><span class="m"><span class="c">[1, ∞)</span></span></li>
+<li data-poprawna><span class="m"><span class="c">[−6, ∞)</span></span></li>
+<li><span class="m"><span class="c">[6, ∞)</span></span></li>
+</ol>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Ramiona w górę, wierzchołek <span class="m"><span class="c">(1, −6)</span></span>, więc wartości od <span class="m"><span class="c">−6</span></span> w górę. Odpowiedź C.</p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 5 <span class="punkty">(1 pkt)</span></h3>
+<p>Miejscami zerowymi funkcji <span class="m"><span class="c">f(x)</span> <span class="c">= −2(x − 3)(x + 8)</span></span> są</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li>−3 i 8</li>
+<li>−2, 3 i −8</li>
+<li>3 i 8</li>
+<li data-poprawna>−8 i 3</li>
+</ol>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">x − 3 = 0</span></span> daje 3, a <span class="m"><span class="c">x + 8 = 0</span></span> daje <span class="m"><span class="c">−8</span></span>. Odpowiedź D.</p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 6 <span class="punkty">(1 pkt)</span></h3>
+<p>Parabola przecina oś <span class="m"><span class="c">x</span></span> w punktach o pierwszych współrzędnych <span class="m"><span class="c">−2</span></span> i <span class="m"><span class="c">6</span></span>. Jej osią symetrii jest prosta</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li data-poprawna><span class="m"><span class="c">x = 2</span></span></li>
+<li><span class="m"><span class="c">y = 2</span></span></li>
+<li><span class="m"><span class="c">x = 4</span></span></li>
+<li><span class="m"><span class="c">x = −2</span></span></li>
+</ol>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c"><span class="ulamek"><span>−2 + 6</span><span>2</span></span> = 2</span></span>, a oś symetrii jest pionowa. Odpowiedź A.</p></div>
+</section>
+
+<section class="zadanie" data-typ="pf"><h3>Zadanie 7 <span class="punkty">(1 pkt)</span></h3>
+<p>Oceń prawdziwość zdań o funkcji <span class="m"><span class="c">f(x)</span> <span class="c">= −x<sup>2</sup> + 4x − 7</span></span>. Punkt jest za obie poprawne odpowiedzi.</p>
+<ul class="zdania">
+<li data-odp="P"><span>Wykres przecina oś <span class="m"><span class="c">y</span></span> w punkcie <span class="m"><span class="c">(0, −7)</span></span>.</span></li>
+<li data-odp="F"><span>Funkcja <span class="m"><span class="c">f</span></span> ma dwa miejsca zerowe.</span></li>
+</ul>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Pierwsze zdanie jest prawdziwe: <span class="m"><span class="c">f(0)</span> <span class="c">= c</span> <span class="c">= −7</span></span>. Drugie jest fałszywe: <span class="m"><span class="c">Δ</span> <span class="c">= 16 − 28</span> <span class="c">= −12</span> <span class="c">&lt; 0</span></span>, więc nie ma miejsc zerowych.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 8 <span class="punkty">(1 pkt)</span></h3>
+<p>Oblicz największą wartość funkcji <span class="m"><span class="c">f(x)</span> <span class="c">= −x<sup>2</sup> + 6x − 2</span></span>.</p>
+<p class="wiersz-pol">Największa wartość: <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="7" aria-label="Największa wartość"></span></p>
+<div class="podpowiedz"><span class="etykieta">Podpowiedź</span><p>Ramiona idą w dół, więc szukasz <span class="m"><span class="c">q</span></span>. Najłatwiej policzyć <span class="m"><span class="c">p</span></span>, a potem <span class="m"><span class="c">f(p)</span></span>.</p></div>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">p = <span class="ulamek"><span>−6</span><span>−2</span></span> = 3</span></span>, a <span class="m"><span class="c">f(3)</span> <span class="c">= −9 + 18 − 2</span> <span class="c">= 7</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 9 <span class="punkty">(1 pkt)</span></h3>
+<p>Postacią kanoniczną funkcji <span class="m"><span class="c">f(x)</span> <span class="c">= x<sup>2</sup> − 10x + 20</span></span> jest</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li><span class="m"><span class="c">(x − 5)<sup>2</sup> + 20</span></span></li>
+<li data-poprawna><span class="m"><span class="c">(x − 5)<sup>2</sup> − 5</span></span></li>
+<li><span class="m"><span class="c">(x + 5)<sup>2</sup> − 5</span></span></li>
+<li><span class="m"><span class="c">(x − 10)<sup>2</sup> + 20</span></span></li>
+</ol>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">p = 5</span></span> oraz <span class="m"><span class="c">q</span> <span class="c">= 25 − 50 + 20</span> <span class="c">= −5</span></span>. Odpowiedź B.</p></div>
+</section>
+
+<section class="zadanie" data-typ="otwarte"><h3>Zadanie 10 <span class="punkty">(na dowodzenie, bez punktów)</span></h3>
+<p>Wykaż, że wierzchołek paraboli <span class="m"><span class="c">y</span> <span class="c">= x<sup>2</sup> − 2x + 3</span></span> leży na prostej <span class="m"><span class="c">y = 2x</span></span>.</p>
+<div class="podpowiedz"><span class="etykieta">Podpowiedź</span><p>Oblicz obie współrzędne wierzchołka i wstaw je do równania prostej.</p></div>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">p = <span class="ulamek"><span>2</span><span>2</span></span> = 1</span></span>, a <span class="m"><span class="c">q</span> <span class="c">= 1 − 2 + 3</span> <span class="c">= 2</span></span>. Wierzchołek to <span class="m"><span class="c">W = (1, 2)</span></span>.</p><p>Wstawiamy do równania prostej <span class="m"><span class="c">y = 2x</span></span>: <span class="m"><span class="c">2 = 2 · 1</span></span>. To prawda.</p><p>Wierzchołek spełnia równanie prostej, więc na niej leży, co należało wykazać.</p></div>
+</section>
+
+<section class="podsumowanie" aria-label="Wynik">
+  <h2 style="margin-top: 0">Twój wynik</h2>
+  <p id="wynik" role="status" aria-live="polite">Włącz obsługę JavaScript w przeglądarce, aby sprawdzać odpowiedzi.</p>
+  <button type="button" class="przycisk drugi" id="od-nowa">Zacznij od nowa</button>
+</section>
+
+<p><a href="../index.html">Wróć do spisu lekcji</a></p>
+</main>
+
+<footer class="stopka-strony">
+  Zakres: podstawa programowa, dział V „Funkcje”, punkty 7 i 8.
+  Treści zadań maturalnych pochodzą z arkuszy Centralnej Komisji Egzaminacyjnej (egzaminy.gov.pl);
+  rozwiązania i komentarze są własne.
+</footer>
+
+<script src="../zadania.js"></script>
+</body>
+</html>

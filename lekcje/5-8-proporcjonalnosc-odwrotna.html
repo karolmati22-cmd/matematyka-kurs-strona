@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>5.8 Proporcjonalność odwrotna — matura podstawowa z matematyki</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<!-- Plik zbudowany z narzedzia/tresci/5-8.txt - poprawki rób tam. -->
+
+<header class="pasek">
+  <div class="pasek-srodek">
+    <a class="marka" href="../index.html">Matura z matematyki — poziom podstawowy</a>
+    <span class="sciezka">Moduł 5. Funkcje</span>
+  </div>
+</header>
+
+<main>
+<p class="nadtytul">Lekcja 5.8</p>
+<h1>Proporcjonalność odwrotna</h1>
+<p class="wstep">Im szybciej jedziesz, tym krócej trwa podróż. Dwa razy szybciej — dwa razy krócej. Tak działa proporcjonalność odwrotna, a cały temat mieści się w jednym zdaniu: iloczyn jest stały.</p>
+
+<h2>Jedna zasada</h2>
+<ul class="wzory">
+<li><span class="m"><span class="c">x · y = a</span></span><small>wielkości odwrotnie proporcjonalne: iloczyn zawsze ten sam</small></li>
+<li><span class="m"><span class="c">f(x) = <span class="ulamek"><span>a</span><span>x</span></span></span></span><small>ta sama zależność zapisana jako funkcja, <span class="m"><span class="c">x ≠ 0</span></span></small></li>
+<li><span class="m"><span class="c"><span class="ulamek"><span>y</span><span>x</span></span> = a</span></span><small>dla porównania <strong>wprost</strong> proporcjonalne: stały jest iloraz</small></li>
+</ul>
+<p><strong>Jak rozpoznać?</strong> Zapytaj: „gdy jedna wielkość wzrośnie dwa razy, co stanie się z drugą?”. Jeśli zmaleje dwa razy, są odwrotnie proporcjonalne. Jeśli wzrośnie dwa razy — wprost.</p>
+
+<h2>Wykres: hiperbola</h2>
+<p>Tak wygląda <span class="m"><span class="c">f(x) = <span class="ulamek"><span>4</span><span>x</span></span></span></span>. Wykres ma dwie osobne gałęzie i nigdy nie dotyka osi.</p>
+<svg class="rysunek" style="max-width: 20rem" viewBox="-6 -6 312 312" role="img" aria-label="Hiperbola y = 4/x, dwie gałęzie w pierwszej i trzeciej ćwiartce"><line x1="0.0" y1="0" x2="0.0" y2="300.0" stroke="#d5e3e6"/><line x1="25.0" y1="0" x2="25.0" y2="300.0" stroke="#d5e3e6"/><line x1="50.0" y1="0" x2="50.0" y2="300.0" stroke="#d5e3e6"/><line x1="75.0" y1="0" x2="75.0" y2="300.0" stroke="#d5e3e6"/><line x1="100.0" y1="0" x2="100.0" y2="300.0" stroke="#d5e3e6"/><line x1="125.0" y1="0" x2="125.0" y2="300.0" stroke="#d5e3e6"/><line x1="150.0" y1="0" x2="150.0" y2="300.0" stroke="#d5e3e6"/><line x1="175.0" y1="0" x2="175.0" y2="300.0" stroke="#d5e3e6"/><line x1="200.0" y1="0" x2="200.0" y2="300.0" stroke="#d5e3e6"/><line x1="225.0" y1="0" x2="225.0" y2="300.0" stroke="#d5e3e6"/><line x1="250.0" y1="0" x2="250.0" y2="300.0" stroke="#d5e3e6"/><line x1="275.0" y1="0" x2="275.0" y2="300.0" stroke="#d5e3e6"/><line x1="300.0" y1="0" x2="300.0" y2="300.0" stroke="#d5e3e6"/><line x1="0" y1="300.0" x2="300" y2="300.0" stroke="#d5e3e6"/><line x1="0" y1="275.0" x2="300" y2="275.0" stroke="#d5e3e6"/><line x1="0" y1="250.0" x2="300" y2="250.0" stroke="#d5e3e6"/><line x1="0" y1="225.0" x2="300" y2="225.0" stroke="#d5e3e6"/><line x1="0" y1="200.0" x2="300" y2="200.0" stroke="#d5e3e6"/><line x1="0" y1="175.0" x2="300" y2="175.0" stroke="#d5e3e6"/><line x1="0" y1="150.0" x2="300" y2="150.0" stroke="#d5e3e6"/><line x1="0" y1="125.0" x2="300" y2="125.0" stroke="#d5e3e6"/><line x1="0" y1="100.0" x2="300" y2="100.0" stroke="#d5e3e6"/><line x1="0" y1="75.0" x2="300" y2="75.0" stroke="#d5e3e6"/><line x1="0" y1="50.0" x2="300" y2="50.0" stroke="#d5e3e6"/><line x1="0" y1="25.0" x2="300" y2="25.0" stroke="#d5e3e6"/><line x1="0" y1="0.0" x2="300" y2="0.0" stroke="#d5e3e6"/><g stroke="#134e4a" stroke-width="1.5"><line x1="0" y1="150.0" x2="300" y2="150.0"/><line x1="150.0" y1="0" x2="150.0" y2="300.0"/></g><path d="M305 150.0 l-9 -4 v8 Z M150.0 -5 l-4 9 h8 Z" fill="#134e4a"/><polyline points="0.0,166.7 0.5,166.7 1.0,166.8 1.5,166.8 2.0,166.9 2.5,166.9 3.0,167.0 3.5,167.1 4.0,167.1 4.5,167.2 5.0,167.2 5.5,167.3 6.0,167.4 6.5,167.4 7.0,167.5 7.5,167.5 8.0,167.6 8.5,167.7 9.0,167.7 9.5,167.8 10.0,167.9 10.5,167.9 11.0,168.0 11.5,168.1 12.0,168.1 12.5,168.2 13.0,168.2 13.5,168.3 14.0,168.4 14.5,168.5 15.0,168.5 15.5,168.6 16.0,168.7 16.5,168.7 17.0,168.8 17.5,168.9 18.0,168.9 18.5,169.0 19.0,169.1 19.5,169.2 20.0,169.2 20.5,169.3 21.0,169.4 21.5,169.5 22.0,169.5 22.5,169.6 23.0,169.7 23.5,169.8 24.0,169.8 24.5,169.9 25.0,170.0 25.5,170.1 26.0,170.2 26.5,170.2 27.0,170.3 27.5,170.4 28.0,170.5 28.5,170.6 29.0,170.7 29.5,170.7 30.0,170.8 30.5,170.9 31.0,171.0 31.5,171.1 32.0,171.2 32.5,171.3 33.0,171.4 33.5,171.5 34.0,171.6 34.5,171.6 35.0,171.7 35.5,171.8 36.0,171.9 36.5,172.0 37.0,172.1 37.5,172.2 38.0,172.3 38.5,172.4 39.0,172.5 39.5,172.6 40.0,172.7 40.5,172.8 41.0,172.9 41.5,173.0 42.0,173.1 42.5,173.3 43.0,173.4 43.5,173.5 44.0,173.6 44.5,173.7 45.0,173.8 45.5,173.9 46.0,174.0 46.5,174.2 47.0,174.3 47.5,174.4 48.0,174.5 48.5,174.6 49.0,174.8 49.5,174.9 50.0,175.0 50.5,175.1 51.0,175.3 51.5,175.4 52.0,175.5 52.5,175.6 53.0,175.8 53.5,175.9 54.0,176.0 54.5,176.2 55.0,176.3 55.5,176.5 56.0,176.6 56.5,176.7 57.0,176.9 57.5,177.0 58.0,177.2 58.5,177.3 59.0,177.5 59.5,177.6 60.0,177.8 60.5,177.9 61.0,178.1 61.5,178.2 62.0,178.4 62.5,178.6 63.0,178.7 63.5,178.9 64.0,179.1 64.5,179.2 65.0,179.4 65.5,179.6 66.0,179.8 66.5,179.9 67.0,180.1 67.5,180.3 68.0,180.5 68.5,180.7 69.0,180.9 69.5,181.1 70.0,181.2 70.5,181.4 71.0,181.6 71.5,181.8 72.0,182.1 72.5,182.3 73.0,182.5 73.5,182.7 74.0,182.9 74.5,183.1 75.0,183.3 75.5,183.6 76.0,183.8 76.5,184.0 77.0,184.2 77.5,184.5 78.0,184.7 78.5,185.0 79.0,185.2 79.5,185.5 80.0,185.7 80.5,186.0 81.0,186.2 81.5,186.5 82.0,186.8 82.5,187.0 83.0,187.3 83.5,187.6 84.0,187.9 84.5,188.2 85.0,188.5 85.5,188.8 86.0,189.1 86.5,189.4 87.0,189.7 87.5,190.0 88.0,190.3 88.5,190.7 89.0,191.0 89.5,191.3 90.0,191.7 90.5,192.0 91.0,192.4 91.5,192.7 92.0,193.1 92.5,193.5 93.0,193.9 93.5,194.2 94.0,194.6 94.5,195.0 95.0,195.5 95.5,195.9 96.0,196.3 96.5,196.7 97.0,197.2 97.5,197.6 98.0,198.1 98.5,198.5 99.0,199.0 99.5,199.5 100.0,200.0 100.5,200.5 101.0,201.0 101.5,201.5 102.0,202.1 102.5,202.6 103.0,203.2 103.5,203.8 104.0,204.3 104.5,204.9 105.0,205.6 105.5,206.2 106.0,206.8 106.5,207.5 107.0,208.1 107.5,208.8 108.0,209.5 108.5,210.2 109.0,211.0 109.5,211.7 110.0,212.5 110.5,213.3 111.0,214.1 111.5,214.9 112.0,215.8 112.5,216.7 113.0,217.6 113.5,218.5 114.0,219.4 114.5,220.4 115.0,221.4 115.5,222.5 116.0,223.5 116.5,224.6 117.0,225.8 117.5,226.9 118.0,228.1 118.5,229.4 119.0,230.6 119.5,232.0 120.0,233.3 120.5,234.7 121.0,236.2 121.5,237.7 122.0,239.3 122.5,240.9 123.0,242.6 123.5,244.3 124.0,246.2 124.5,248.0 125.0,250.0 125.5,252.0 126.0,254.2 126.5,256.4 127.0,258.7 127.5,261.1 128.0,263.6 128.5,266.3 129.0,269.0 129.5,272.0 130.0,275.0 130.5,278.2 131.0,281.6 131.5,285.1 132.0,288.9 132.5,292.9 133.0,297.1" fill="none" stroke="#0f766e" stroke-width="2.5"/><polyline points="167.0,2.9 167.5,7.1 168.0,11.1 168.5,14.9 169.0,18.4 169.5,21.8 170.0,25.0 170.5,28.0 171.0,31.0 171.5,33.7 172.0,36.4 172.5,38.9 173.0,41.3 173.5,43.6 174.0,45.8 174.5,48.0 175.0,50.0 175.5,52.0 176.0,53.8 176.5,55.7 177.0,57.4 177.5,59.1 178.0,60.7 178.5,62.3 179.0,63.8 179.5,65.3 180.0,66.7 180.5,68.0 181.0,69.4 181.5,70.6 182.0,71.9 182.5,73.1 183.0,74.2 183.5,75.4 184.0,76.5 184.5,77.5 185.0,78.6 185.5,79.6 186.0,80.6 186.5,81.5 187.0,82.4 187.5,83.3 188.0,84.2 188.5,85.1 189.0,85.9 189.5,86.7 190.0,87.5 190.5,88.3 191.0,89.0 191.5,89.8 192.0,90.5 192.5,91.2 193.0,91.9 193.5,92.5 194.0,93.2 194.5,93.8 195.0,94.4 195.5,95.1 196.0,95.7 196.5,96.2 197.0,96.8 197.5,97.4 198.0,97.9 198.5,98.5 199.0,99.0 199.5,99.5 200.0,100.0 200.5,100.5 201.0,101.0 201.5,101.5 202.0,101.9 202.5,102.4 203.0,102.8 203.5,103.3 204.0,103.7 204.5,104.1 205.0,104.5 205.5,105.0 206.0,105.4 206.5,105.8 207.0,106.1 207.5,106.5 208.0,106.9 208.5,107.3 209.0,107.6 209.5,108.0 210.0,108.3 210.5,108.7 211.0,109.0 211.5,109.3 212.0,109.7 212.5,110.0 213.0,110.3 213.5,110.6 214.0,110.9 214.5,111.2 215.0,111.5 215.5,111.8 216.0,112.1 216.5,112.4 217.0,112.7 217.5,113.0 218.0,113.2 218.5,113.5 219.0,113.8 219.5,114.0 220.0,114.3 220.5,114.5 221.0,114.8 221.5,115.0 222.0,115.3 222.5,115.5 223.0,115.8 223.5,116.0 224.0,116.2 224.5,116.4 225.0,116.7 225.5,116.9 226.0,117.1 226.5,117.3 227.0,117.5 227.5,117.7 228.0,117.9 228.5,118.2 229.0,118.4 229.5,118.6 230.0,118.8 230.5,118.9 231.0,119.1 231.5,119.3 232.0,119.5 232.5,119.7 233.0,119.9 233.5,120.1 234.0,120.2 234.5,120.4 235.0,120.6 235.5,120.8 236.0,120.9 236.5,121.1 237.0,121.3 237.5,121.4 238.0,121.6 238.5,121.8 239.0,121.9 239.5,122.1 240.0,122.2 240.5,122.4 241.0,122.5 241.5,122.7 242.0,122.8 242.5,123.0 243.0,123.1 243.5,123.3 244.0,123.4 244.5,123.5 245.0,123.7 245.5,123.8 246.0,124.0 246.5,124.1 247.0,124.2 247.5,124.4 248.0,124.5 248.5,124.6 249.0,124.7 249.5,124.9 250.0,125.0 250.5,125.1 251.0,125.2 251.5,125.4 252.0,125.5 252.5,125.6 253.0,125.7 253.5,125.8 254.0,126.0 254.5,126.1 255.0,126.2 255.5,126.3 256.0,126.4 256.5,126.5 257.0,126.6 257.5,126.7 258.0,126.9 258.5,127.0 259.0,127.1 259.5,127.2 260.0,127.3 260.5,127.4 261.0,127.5 261.5,127.6 262.0,127.7 262.5,127.8 263.0,127.9 263.5,128.0 264.0,128.1 264.5,128.2 265.0,128.3 265.5,128.4 266.0,128.4 266.5,128.5 267.0,128.6 267.5,128.7 268.0,128.8 268.5,128.9 269.0,129.0 269.5,129.1 270.0,129.2 270.5,129.3 271.0,129.3 271.5,129.4 272.0,129.5 272.5,129.6 273.0,129.7 273.5,129.8 274.0,129.8 274.5,129.9 275.0,130.0 275.5,130.1 276.0,130.2 276.5,130.2 277.0,130.3 277.5,130.4 278.0,130.5 278.5,130.5 279.0,130.6 279.5,130.7 280.0,130.8 280.5,130.8 281.0,130.9 281.5,131.0 282.0,131.1 282.5,131.1 283.0,131.2 283.5,131.3 284.0,131.3 284.5,131.4 285.0,131.5 285.5,131.5 286.0,131.6 286.5,131.7 287.0,131.8 287.5,131.8 288.0,131.9 288.5,131.9 289.0,132.0 289.5,132.1 290.0,132.1 290.5,132.2 291.0,132.3 291.5,132.3 292.0,132.4 292.5,132.5 293.0,132.5 293.5,132.6 294.0,132.6 294.5,132.7 295.0,132.8 295.5,132.8 296.0,132.9 296.5,132.9 297.0,133.0 297.5,133.1 298.0,133.1 298.5,133.2 299.0,133.2 299.5,133.3 300.0,133.3" fill="none" stroke="#0f766e" stroke-width="2.5"/><g font-family="Cambria Math, Cambria, Times New Roman, serif" font-size="13" fill="#134e4a" stroke="#f0fdfa" stroke-width="3" paint-order="stroke"><text x="0.0" y="164.0" text-anchor="middle">−6</text><text x="25.0" y="164.0" text-anchor="middle">−5</text><text x="50.0" y="164.0" text-anchor="middle">−4</text><text x="75.0" y="164.0" text-anchor="middle">−3</text><text x="100.0" y="164.0" text-anchor="middle">−2</text><text x="125.0" y="164.0" text-anchor="middle">−1</text><text x="175.0" y="164.0" text-anchor="middle">1</text><text x="200.0" y="164.0" text-anchor="middle">2</text><text x="225.0" y="164.0" text-anchor="middle">3</text><text x="250.0" y="164.0" text-anchor="middle">4</text><text x="275.0" y="164.0" text-anchor="middle">5</text><text x="145.0" y="304.0" text-anchor="end">−6</text><text x="145.0" y="279.0" text-anchor="end">−5</text><text x="145.0" y="254.0" text-anchor="end">−4</text><text x="145.0" y="229.0" text-anchor="end">−3</text><text x="145.0" y="204.0" text-anchor="end">−2</text><text x="145.0" y="179.0" text-anchor="end">−1</text><text x="145.0" y="129.0" text-anchor="end">1</text><text x="145.0" y="104.0" text-anchor="end">2</text><text x="145.0" y="79.0" text-anchor="end">3</text><text x="145.0" y="54.0" text-anchor="end">4</text><text x="145.0" y="29.0" text-anchor="end">5</text><text x="294" y="143.0" font-style="italic">x</text><text x="158.0" y="9" font-style="italic">y</text></g><circle cx="175.0" cy="50.0" r="4.5" fill="#c2410c" stroke="#ffffff" stroke-width="1.5"/><circle cx="200.0" cy="100.0" r="4.5" fill="#c2410c" stroke="#ffffff" stroke-width="1.5"/><circle cx="250.0" cy="125.0" r="4.5" fill="#c2410c" stroke="#ffffff" stroke-width="1.5"/><circle cx="125.0" cy="250.0" r="4.5" fill="#c2410c" stroke="#ffffff" stroke-width="1.5"/><circle cx="100.0" cy="200.0" r="4.5" fill="#c2410c" stroke="#ffffff" stroke-width="1.5"/><circle cx="50.0" cy="175.0" r="4.5" fill="#c2410c" stroke="#ffffff" stroke-width="1.5"/></svg>
+<ul class="wzory">
+<li><span class="m"><span class="c">a &gt; 0</span></span><small>gałęzie w pierwszej i trzeciej ćwiartce, w każdej z nich funkcja maleje</small></li>
+<li><span class="m"><span class="c">a &lt; 0</span></span><small>gałęzie w drugiej i czwartej ćwiartce, w każdej z nich funkcja rośnie</small></li>
+</ul>
+<p>Funkcja <span class="m"><span class="c"><span class="ulamek"><span>a</span><span>x</span></span></span></span> nie ma miejsc zerowych i nie jest określona dla <span class="m"><span class="c">x = 0</span></span>.</p>
+
+<h2>Przykład praktyczny</h2>
+<p>Czterech malarzy maluje halę w 6 dni. Ile dni zajmie to 3 malarzom pracującym w tym samym tempie?</p>
+<div class="przyklad"><ul class="kroki">
+<li>Iloczyn „malarze razy dni” to ilość pracy: <span class="m"><span class="c">4 · 6 = 24</span></span>.</li>
+<li><span class="m"><span class="c">3 · y = 24</span></span></li>
+<li class="wynik-przykladu"><span class="m"><span class="c">y = 8</span></span> dni</li>
+</ul></div>
+
+<h2>Zadanie z matury — krok po kroku</h2>
+<p>Najpierw spróbuj rozwiązać zadanie samodzielnie, a potem porównaj z rozwiązaniem.</p>
+
+<article class="matura"><div class="matura-naglowek"><span>Matura próbna, marzec 2026 · zadanie 13</span><span class="ile-pkt">1 pkt</span></div>
+<figure class="wycinek-ramka"><img class="wycinek" src="obrazy/MMAP-2601-zadanie-13.png" width="968" height="410" alt="Zadanie 13. Wielkości x oraz y w tabeli są odwrotnie proporcjonalne: dla x = 18 jest y = 9, dla x = 24 jest y = a. Liczba a jest równa: A. 3, B. 6,75, C. 12, D. 15."><figcaption>Treść zadania: Centralna Komisja Egzaminacyjna, arkusz MMAP-P0-100-2601.</figcaption></figure>
+<div class="rozw"><h3>Rozwiązanie</h3>
+<p class="pomysl"><strong>Pomysł:</strong> iloczyn w każdej kolumnie tabeli musi być taki sam.</p>
+<ol class="kroki-m">
+<li><h4>Policz stały iloczyn</h4>
+<div class="rachunek">
+<span class="m"><span class="c">18 · 9 = 162</span></span>
+</div>
+</li>
+<li><h4>Zapisz równanie dla drugiej kolumny</h4>
+<div class="rachunek">
+<span class="m"><span class="c">24 · a = 162</span></span>
+<span class="m"><span class="c">a</span> <span class="c">= <span class="ulamek"><span>162</span><span>24</span></span></span> <span class="c">= 6,75</span></span>
+</div>
+</li>
+</ol>
+<p class="odp">Odpowiedź: B</p>
+<p class="blad-typowy"><strong>Uwaga na błąd.</strong> Kto potraktuje wielkości jako <strong>wprost</strong> proporcjonalne, zapisze <span class="m"><span class="c"><span class="ulamek"><span>9</span><span>18</span></span> = <span class="ulamek"><span>a</span><span>24</span></span></span></span> i dostanie 12, czyli odpowiedź C.</p>
+<p class="inaczej"><strong>Szybkie sprawdzenie.</strong> <span class="m"><span class="c">x</span></span> rośnie z 18 do 24, więc <span class="m"><span class="c">y</span></span> musi zmaleć poniżej 9. Zostają tylko odpowiedzi A i B.</p>
+</div></article>
+
+<h2>Teraz Ty</h2>
+<p>Zadanie ułożone na wzór maturalnych.</p>
+<details class="rozwin"><summary><span>Pociąg jadący z prędkością 80 km/h pokonuje trasę w 3 godziny. O ile minut krócej trwałaby podróż z prędkością 100 km/h?</span></summary>
+<div class="przyklad"><ul class="kroki">
+<li>Długość trasy: <span class="m"><span class="c">80 · 3 = 240</span></span> km.</li>
+<li>Nowy czas: <span class="m"><span class="c">240 : 100</span> <span class="c">= 2,4</span></span> godziny.</li>
+<li>Różnica: <span class="m"><span class="c">3 − 2,4</span> <span class="c">= 0,6</span></span> godziny.</li>
+<li><span class="m"><span class="c">0,6 · 60</span> <span class="c">= 36</span></span></li>
+<li class="wynik-przykladu">O 36 minut krócej.</li>
+</ul></div>
+</details>
+
+<h2>Najczęstsze błędy</h2>
+<div class="uwaga"><ul class="bledy">
+<li><strong>Iloraz zamiast iloczynu.</strong> Przy odwrotnej proporcjonalności stały jest iloczyn.</li>
+<li><strong>„Rośnie i maleje” to za mało.</strong> Funkcja <span class="m"><span class="c">y = 10 − x</span></span> też maleje, gdy <span class="m"><span class="c">x</span></span> rośnie, ale iloczyn <span class="m"><span class="c">x · y</span></span> nie jest stały.</li>
+<li><strong>Zero w dziedzinie.</strong> <span class="m"><span class="c">f(0)</span></span> dla <span class="m"><span class="c">f(x) = <span class="ulamek"><span>a</span><span>x</span></span></span></span> nie istnieje.</li>
+<li><strong>Godziny dziesiętne.</strong> 2,4 godziny to 2 godziny i 24 minuty, a nie 2 godziny i 40 minut.</li>
+</ul></div>
+
+<h2>Poćwicz sam</h2>
+<p>Dziewięć krótkich zadań po 1 punkcie i jedno zadanie na dowodzenie. Każde zadanie można sprawdzić tylko raz — najpierw policz na kartce.</p>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 1 <span class="punkty">(1 pkt)</span></h3>
+<p>Wielkości <span class="m"><span class="c">x</span></span> i <span class="m"><span class="c">y</span></span> są odwrotnie proporcjonalne. Dla <span class="m"><span class="c">x = 6</span></span> jest <span class="m"><span class="c">y = 10</span></span>. Ile jest równe <span class="m"><span class="c">y</span></span> dla <span class="m"><span class="c">x = 4</span></span>?</p>
+<p class="wiersz-pol"><span class="m"><span class="c">y =</span></span> <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="15" aria-label="Wartość y"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Iloczyn: 60. <span class="m"><span class="c">y</span> <span class="c">= 60 : 4</span> <span class="c">= 15</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 2 <span class="punkty">(1 pkt)</span></h3>
+<p>W której tabeli wielkości są odwrotnie proporcjonalne?</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li><span class="m"><span class="c">x</span></span>: 1, 2, 3 oraz <span class="m"><span class="c">y</span></span>: 6, 5, 4</li>
+<li><span class="m"><span class="c">x</span></span>: 1, 2, 3 oraz <span class="m"><span class="c">y</span></span>: 6, 12, 18</li>
+<li data-poprawna><span class="m"><span class="c">x</span></span>: 1, 2, 3 oraz <span class="m"><span class="c">y</span></span>: 6, 3, 2</li>
+<li><span class="m"><span class="c">x</span></span>: 1, 2, 3 oraz <span class="m"><span class="c">y</span></span>: 3, 2, 1</li>
+</ol>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Iloczyny w C: <span class="m"><span class="c">1 · 6</span> <span class="c">= 2 · 3</span> <span class="c">= 3 · 2</span> <span class="c">= 6</span></span>. W pozostałych tabelach iloczyny są różne. Odpowiedź C.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 3 <span class="punkty">(1 pkt)</span></h3>
+<p>Punkt <span class="m"><span class="c">(3, −4)</span></span> leży na wykresie funkcji <span class="m"><span class="c">f(x) = <span class="ulamek"><span>a</span><span>x</span></span></span></span>. Podaj <span class="m"><span class="c">a</span></span>.</p>
+<p class="wiersz-pol"><span class="m"><span class="c">a =</span></span> <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="-12" aria-label="Współczynnik a"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">a</span> <span class="c">= x · y</span> <span class="c">= 3 · (−4)</span> <span class="c">= −12</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 4 <span class="punkty">(1 pkt)</span></h3>
+<p>Pięć jednakowych pomp opróżnia basen w 12 godzin. W ile godzin zrobią to 3 takie pompy?</p>
+<p class="wiersz-pol">Liczba godzin: <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="20" aria-label="Liczba godzin"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">5 · 12 = 60</span></span>, a <span class="m"><span class="c">60 : 3 = 20</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 5 <span class="punkty">(1 pkt)</span></h3>
+<p>Wykres funkcji <span class="m"><span class="c">f(x) = −<span class="ulamek"><span>5</span><span>x</span></span></span></span> leży w ćwiartkach</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li>pierwszej i trzeciej</li>
+<li>pierwszej i drugiej</li>
+<li data-poprawna>drugiej i czwartej</li>
+<li>trzeciej i czwartej</li>
+</ol>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Dla dodatnich <span class="m"><span class="c">x</span></span> wartości są ujemne (czwarta ćwiartka), dla ujemnych dodatnie (druga). Odpowiedź C.</p></div>
+</section>
+
+<section class="zadanie" data-typ="pf"><h3>Zadanie 6 <span class="punkty">(1 pkt)</span></h3>
+<p>Oceń prawdziwość zdań. Punkt jest za obie poprawne odpowiedzi.</p>
+<ul class="zdania">
+<li data-odp="P"><span>Funkcja <span class="m"><span class="c">f(x) = <span class="ulamek"><span>7</span><span>x</span></span></span></span> nie ma miejsc zerowych.</span></li>
+<li data-odp="F"><span>Droga i czas przy stałej prędkości są odwrotnie proporcjonalne.</span></li>
+</ul>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Pierwsze zdanie jest prawdziwe: ułamek z licznikiem 7 nigdy nie jest zerem. Drugie jest fałszywe: dwa razy dłuższa droga to dwa razy <strong>dłuższy</strong> czas, więc są wprost proporcjonalne.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 7 <span class="punkty">(1 pkt)</span></h3>
+<p>Prostokąty mają pole 36. Jeden z boków ma długość 8. Podaj długość drugiego boku.</p>
+<p class="wiersz-pol">Długość: <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="4.5" aria-label="Długość drugiego boku"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Przy stałym polu boki są odwrotnie proporcjonalne: <span class="m"><span class="c">36 : 8 = 4,5</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 8 <span class="punkty">(1 pkt)</span></h3>
+<p>Zapasu karmy wystarcza dla 6 psów na 15 dni. Na ile dni wystarczy, jeśli dojdą 4 psy?</p>
+<p class="wiersz-pol">Liczba dni: <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="9" aria-label="Liczba dni"></span></p>
+<div class="podpowiedz"><span class="etykieta">Podpowiedź</span><p>Ile psów będzie razem?</p></div>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Psów jest <span class="m"><span class="c">6 + 4 = 10</span></span>. <span class="m"><span class="c">6 · 15 = 90</span></span>, a <span class="m"><span class="c">90 : 10 = 9</span></span> dni.</p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 9 <span class="punkty">(1 pkt)</span></h3>
+<p>Funkcja <span class="m"><span class="c">f(x) = <span class="ulamek"><span>12</span><span>x</span></span></span></span> przyjmuje wartość większą od 3 dla</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li>każdego <span class="m"><span class="c">x &gt; 4</span></span></li>
+<li data-poprawna><span class="m"><span class="c">x</span></span> z przedziału <span class="m"><span class="c">(0, 4)</span></span></li>
+<li>każdego <span class="m"><span class="c">x &lt; 4</span></span></li>
+<li><span class="m"><span class="c">x</span></span> z przedziału <span class="m"><span class="c">(−4, 0)</span></span></li>
+</ol>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">f(4) = 3</span></span>, a dla dodatnich <span class="m"><span class="c">x</span></span> funkcja maleje, więc większe wartości są dla <span class="m"><span class="c">x</span></span> między 0 a 4. Dla ujemnych <span class="m"><span class="c">x</span></span> wartości są ujemne. Odpowiedź B.</p></div>
+</section>
+
+<section class="zadanie" data-typ="otwarte"><h3>Zadanie 10 <span class="punkty">(na dowodzenie, bez punktów)</span></h3>
+<p>Wykaż, że jeśli <span class="m"><span class="c">x</span></span> i <span class="m"><span class="c">y</span></span> są odwrotnie proporcjonalne i <span class="m"><span class="c">x</span></span> wzrośnie o 25%, to <span class="m"><span class="c">y</span></span> zmaleje o 20%.</p>
+<div class="podpowiedz"><span class="etykieta">Podpowiedź</span><p>Nowa wartość <span class="m"><span class="c">x</span></span> to <span class="m"><span class="c">1,25x</span></span>. Iloczyn ma się nie zmienić.</p></div>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Oznaczmy przez <span class="m"><span class="c">y<sub>1</sub></span></span> nową wartość <span class="m"><span class="c">y</span></span>. Iloczyn jest stały: <span class="m"><span class="c">1,25x · y<sub>1</sub></span> <span class="c">= x · y</span></span>.</p><p>Dzielimy przez <span class="m"><span class="c">1,25x</span></span>: <span class="m"><span class="c">y<sub>1</sub></span> <span class="c">= <span class="ulamek"><span>y</span><span>1,25</span></span></span> <span class="c">= 0,8y</span></span>.</p><p><span class="m"><span class="c">0,8y</span></span> to 80% początkowej wartości, czyli spadek o 20%, co należało wykazać.</p></div>
+</section>
+
+<section class="podsumowanie" aria-label="Wynik">
+  <h2 style="margin-top: 0">Twój wynik</h2>
+  <p id="wynik" role="status" aria-live="polite">Włącz obsługę JavaScript w przeglądarce, aby sprawdzać odpowiedzi.</p>
+  <button type="button" class="przycisk drugi" id="od-nowa">Zacznij od nowa</button>
+</section>
+
+<p><a href="../index.html">Wróć do spisu lekcji</a></p>
+</main>
+
+<footer class="stopka-strony">
+  Zakres: podstawa programowa, dział V „Funkcje”, punkt 13.
+  Treści zadań maturalnych pochodzą z arkuszy Centralnej Komisji Egzaminacyjnej (egzaminy.gov.pl);
+  rozwiązania i komentarze są własne.
+</footer>
+
+<script src="../zadania.js"></script>
+</body>
+</html>

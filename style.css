@@ -87,6 +87,7 @@ p { margin: 0 0 1rem; }
 .bledy .m,
 .wzory .m { white-space: normal; }
 sup { line-height: 0; }
+.c { white-space: nowrap; }      /* kawałek wzoru, który ma zostać w jednej linii */
 
 .wzory {
   background: var(--karta);
@@ -119,9 +120,14 @@ sup { line-height: 0; }
 
 .rysunek { display: block; width: 100%; max-width: 15rem; height: auto; margin: 0.5rem auto 1rem; }
 
+.tabela { border-collapse: collapse; margin: 0.5rem 0 1rem; background: var(--karta); }
+.tabela th, .tabela td { border: 1px solid #94a3b8; padding: 0.3rem 0.4rem; text-align: center; min-width: 2.2rem; }
+.tabela th { background: var(--wyciszone); }
+
 .bledy { padding-left: 1.25rem; margin: 0; }
 .bledy li { margin-bottom: 0.5rem; }
-.zle-zapis { color: var(--zle-tekst); text-decoration: line-through; }
+/* Błędny zapis: kolor i tło zamiast przekreślenia, bo kreska zasłaniała minusy i znaki „=” */
+.zle-zapis { color: var(--zle-tekst); background: var(--zle-tlo); border-radius: 4px; padding: 0 0.25em; }
 
 /* ---------- Zadania ---------- */
 
@@ -183,6 +189,7 @@ sup { line-height: 0; }
   min-height: 2.75rem;
   padding: 0.25rem 0.5rem;
   font: inherit;
+  line-height: 1.5;
   text-align: center;
   color: var(--tekst);
   background: var(--karta);
@@ -323,9 +330,24 @@ sup { line-height: 0; }
   overflow-x: auto;
 }
 .rachunek .m { display: block; white-space: normal; padding: 0.15rem 0; }
+.rachunek .wiersz { padding: 0.15rem 0; }
+.rachunek .wiersz .m { display: inline; padding: 0; }   /* wzór i słowa w jednej linijce */
 .rozw .m { white-space: normal; }
 .w { color: var(--akcent); font-weight: 700; }      /* wyróżnienie: „patrz tutaj” */
 .skr { text-decoration: line-through; text-decoration-thickness: 2px; color: var(--akcent); }
+
+/* Pierwiastek: daszek rysowany obok i nad liczbą, rozciąga się do wysokości ułamka */
+.pierw {
+  display: inline-block;
+  position: relative;
+  line-height: 1.25;
+  margin-left: 0.05em;
+  padding: 0.05em 0.12em 0 0.68em;
+  background: linear-gradient(currentColor, currentColor) 0.6em 0 / 100% 1.5px no-repeat;
+}
+.pierw > svg { position: absolute; left: 0; top: 0; width: 0.62em; height: 100%; fill: none; stroke: currentColor; stroke-width: 1.5px; }
+/* znak √ dla czytników ekranu i przy kopiowaniu tekstu */
+.ukryte { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 
 /* Ułamek zapisany jako dwa piętra z kreską */
 .ulamek {
@@ -338,6 +360,10 @@ sup { line-height: 0; }
 }
 .ulamek > span { padding: 0 0.3em; }
 .ulamek > span:first-child { border-bottom: 2px solid currentColor; }
+/* Ułamek w wykładniku: mniejszy i wyraźnie podniesiony, żeby nie wyglądał jak liczba mieszana */
+sup .ulamek { font-size: 0.8em; line-height: 1.15; position: relative; top: -0.55em; margin: 0 0.05em; }
+sup .ulamek > span { padding: 0 0.15em; }
+sup .ulamek > span:first-child { border-bottom-width: 1.5px; }
 
 .odp {
   background: var(--dobrze-tlo);

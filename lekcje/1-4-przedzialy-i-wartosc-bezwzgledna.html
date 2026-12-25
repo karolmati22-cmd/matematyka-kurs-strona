@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>1.4 Przedziały i wartość bezwzględna — matura podstawowa z matematyki</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<!-- Plik zbudowany z narzedzia/tresci/1-4.txt - poprawki rób tam. -->
+
+<header class="pasek">
+  <div class="pasek-srodek">
+    <a class="marka" href="../index.html">Matura z matematyki — poziom podstawowy</a>
+    <span class="sciezka">Moduł 1. Liczby rzeczywiste</span>
+  </div>
+</header>
+
+<main>
+<p class="nadtytul">Lekcja 1.4</p>
+<h1>Przedziały i wartość bezwzględna</h1>
+<p class="wstep">Przedział to krótki zapis kawałka osi liczbowej. Wartość bezwzględna to odległość na tej osi. Oba pojęcia wracają potem w nierównościach i przy czytaniu wykresów funkcji.</p>
+
+<h2>Cztery rodzaje końców</h2>
+<ul class="wzory">
+<li><span class="m"><span class="c">x &gt; 2</span></span>, czyli <span class="m"><span class="c">(2, ∞)</span></span><small>nawias okrągły: liczba 2 <strong>nie</strong> należy, na osi puste kółko</small></li>
+<li><span class="m"><span class="c">x ≥ 2</span></span>, czyli <span class="m"><span class="c">[2, ∞)</span></span><small>nawias kwadratowy: liczba 2 należy, na osi pełne kółko</small></li>
+<li><span class="m"><span class="c">−1 &lt; x ≤ 3</span></span>, czyli <span class="m"><span class="c">(−1, 3]</span></span><small>każdy koniec może być inny</small></li>
+<li><span class="m"><span class="c">x &lt; 5</span></span>, czyli <span class="m"><span class="c">(−∞, 5)</span></span><small>przy nieskończoności zawsze nawias okrągły</small></li>
+</ul>
+<p>Na osi przedział <span class="m"><span class="c">(−1, 3]</span></span> wygląda tak:</p>
+<svg class="rysunek" style="max-width: 24rem" viewBox="0 0 330 74" role="img" aria-label="Oś liczbowa: zaznaczony odcinek od −1 do 3, puste kółko w −1, pełne w 3"><rect x="104.0" y="20" width="112.0" height="24" fill="#fed7aa"/><line x1="104.0" y1="20" x2="216.0" y2="20" stroke="#c2410c" stroke-width="2"/><line x1="4" y1="44" x2="316" y2="44" stroke="#134e4a" stroke-width="2"/><path d="M326 44 L314 39 L314 49 Z" fill="#134e4a"/><line x1="104.0" y1="20" x2="104.0" y2="44" stroke="#c2410c" stroke-width="2"/><circle cx="104.0" cy="44" r="5" fill="#ffffff" stroke="#c2410c" stroke-width="2"/><text x="104.0" y="68" font-family="Cambria Math, Cambria, Times New Roman, serif" font-size="17" fill="#134e4a" text-anchor="middle">−1</text><line x1="216.0" y1="20" x2="216.0" y2="44" stroke="#c2410c" stroke-width="2"/><circle cx="216.0" cy="44" r="5" fill="#c2410c" stroke="#c2410c" stroke-width="2"/><text x="216.0" y="68" font-family="Cambria Math, Cambria, Times New Roman, serif" font-size="17" fill="#134e4a" text-anchor="middle">3</text></svg>
+<details class="rozwin"><summary><span>Suma i część wspólna przedziałów</span></summary>
+<p>Weźmy <span class="m"><span class="c">A = [−2, 3)</span></span> oraz <span class="m"><span class="c">B = (1, 5]</span></span>.</p>
+<p><strong>Suma</strong> <span class="m"><span class="c">A ∪ B</span></span> to wszystko, co należy do choć jednego z nich: <span class="m"><span class="c">[−2, 5]</span></span>.</p>
+<p><strong>Część wspólna</strong> <span class="m"><span class="c">A ∩ B</span></span> to tylko to, co należy do obu: <span class="m"><span class="c">(1, 3)</span></span>.</p>
+<p>Najłatwiej narysować oba przedziały jeden nad drugim i zobaczyć, gdzie się nakładają.</p>
+</details>
+
+<h2>Wartość bezwzględna</h2>
+<ul class="wzory">
+<li><span class="m"><span class="c">|5| = 5</span></span>, <span class="m"><span class="c">|−5| = 5</span></span>, <span class="m"><span class="c">|0| = 0</span></span><small>odległość liczby od zera, więc nigdy nie jest ujemna</small></li>
+<li><span class="m"><span class="c">|x − a|</span></span><small>odległość liczby <span class="m"><span class="c">x</span></span> od liczby <span class="m"><span class="c">a</span></span></small></li>
+<li><span class="m"><span class="c">|x| = <span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>x<sup>2</sup></span></span></span><small>dlatego <span class="m"><span class="c"><span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>(−3)<sup>2</sup></span> = 3</span></span></small></li>
+</ul>
+<p>Gdy w środku jest liczba z pierwiastkiem, sprawdź znak. <span class="m"><span class="c">|<span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>2</span> − 2|</span> <span class="c">= 2 − <span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>2</span></span></span>, bo <span class="m"><span class="c"><span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>2</span> − 2</span></span> jest ujemne, więc zmieniamy znaki.</p>
+
+<h2>Równanie z wartością bezwzględną</h2>
+<ul class="wzory">
+<li><span class="m"><span class="c">|x − 3| = 5</span></span>, czyli <span class="m"><span class="c">x − 3 = 5</span></span> lub <span class="m"><span class="c">x − 3 = −5</span></span><small>dwa punkty oddalone od 3 o 5</small></li>
+<li><span class="m"><span class="c">|x − 3| = 0</span></span>, czyli <span class="m"><span class="c">x = 3</span></span><small>jedno rozwiązanie</small></li>
+<li><span class="m"><span class="c">|x − 3| = −2</span></span><small>brak rozwiązań, bo odległość nie może być ujemna</small></li>
+</ul>
+<p>Rozwiążmy przykład wprost z podstawy programowej: <span class="m"><span class="c">|x + 4| = 5</span></span>.</p>
+<div class="przyklad"><ul class="kroki">
+<li>Pierwsza możliwość: <span class="m"><span class="c">x + 4 = 5</span></span>, czyli <span class="m"><span class="c">x = 1</span></span>.</li>
+<li>Druga możliwość: <span class="m"><span class="c">x + 4 = −5</span></span>, czyli <span class="m"><span class="c">x = −9</span></span>.</li>
+<li>Sprawdzenie: <span class="m"><span class="c">|1 + 4| = 5</span></span> oraz <span class="m"><span class="c">|−9 + 4|</span> <span class="c">= |−5|</span> <span class="c">= 5</span></span>.</li>
+<li class="wynik-przykladu"><span class="m"><span class="c">x = −9</span></span> lub <span class="m"><span class="c">x = 1</span></span></li>
+</ul></div>
+<p>Na osi to dwa punkty oddalone o 5 od liczby <span class="m"><span class="c">−4</span></span>, bo <span class="m"><span class="c">|x + 4|</span> <span class="c">= |x − (−4)|</span></span>.</p>
+
+<h2>Zadanie z matury — krok po kroku</h2>
+<p>Najpierw spróbuj rozwiązać zadanie samodzielnie, a potem porównaj z rozwiązaniem.</p>
+
+<article class="matura"><div class="matura-naglowek"><span>Matura próbna, grudzień 2026 · zadanie 2</span><span class="ile-pkt">1 pkt</span></div>
+<figure class="wycinek-ramka"><img class="wycinek" src="obrazy/MMAP-2612-zadanie-2.png" width="968" height="234" alt="Zadanie 2. Liczba: wartość bezwzględna z różnicy 2 minus wartość bezwzględna z różnicy 1 minus 7 jest równa: A. 4, B. 6, C. 8, D. 10."><figcaption>Treść zadania: Centralna Komisja Egzaminacyjna, arkusz MMAP-P0-100-2612.</figcaption></figure>
+<div class="rozw"><h3>Rozwiązanie</h3>
+<p class="pomysl"><strong>Pomysł:</strong> kreski działają jak nawiasy, więc liczymy od środka.</p>
+<ol class="kroki-m">
+<li><h4>Wewnętrzna wartość bezwzględna</h4>
+<div class="rachunek">
+<span class="m"><span class="c">|1 − 7|</span> <span class="c">= |−6|</span> <span class="c">= 6</span></span>
+</div>
+</li>
+<li><h4>Zewnętrzna wartość bezwzględna</h4>
+<div class="rachunek">
+<span class="m"><span class="c">|2 − 6|</span> <span class="c">= |−4|</span> <span class="c">= 4</span></span>
+</div>
+</li>
+</ol>
+<p class="odp">Odpowiedź: A</p>
+<p class="blad-typowy"><strong>Uwaga na błąd.</strong> Kto w środku zostawi <span class="m"><span class="c">−6</span></span>, policzy <span class="m"><span class="c">|2 − (−6)|</span> <span class="c">= 8</span></span> i zaznaczy odpowiedź C. Najpierw trzeba zdjąć wewnętrzne kreski.</p>
+</div></article>
+
+<h2>Teraz Ty</h2>
+<p>W ostatnich arkuszach CKE równanie z wartością bezwzględną się nie pojawiło, ale jest w wymaganiach, więc może być na egzaminie. To zadanie jest ułożone na jego wzór.</p>
+<details class="rozwin"><summary><span>Rozwiąż równanie <span class="m"><span class="c">|2x − 1| = 7</span></span> i sprawdź swoje rozwiązanie</span></summary>
+<div class="przyklad"><ul class="kroki">
+<li><span class="m"><span class="c">2x − 1 = 7</span></span>, czyli <span class="m"><span class="c">2x = 8</span></span>, więc <span class="m"><span class="c">x = 4</span></span>.</li>
+<li><span class="m"><span class="c">2x − 1 = −7</span></span>, czyli <span class="m"><span class="c">2x = −6</span></span>, więc <span class="m"><span class="c">x = −3</span></span>.</li>
+<li>Sprawdzenie: <span class="m"><span class="c">|8 − 1| = 7</span></span> oraz <span class="m"><span class="c">|−6 − 1| = 7</span></span>.</li>
+<li class="wynik-przykladu"><span class="m"><span class="c">x = −3</span></span> lub <span class="m"><span class="c">x = 4</span></span></li>
+</ul></div>
+</details>
+
+<h2>Najczęstsze błędy</h2>
+<div class="uwaga"><ul class="bledy">
+<li><strong>Tylko jedno rozwiązanie.</strong> Równanie <span class="m"><span class="c">|x| = 3</span></span> spełniają dwie liczby: 3 i <span class="m"><span class="c">−3</span></span>.</li>
+<li><strong>Odległość z minusem.</strong> <span class="m"><span class="c">|−8|</span></span> to 8, a nie <span class="m zle-zapis"><span class="c">−8</span></span>.</li>
+<li><strong>Zły nawias.</strong> Znak <span class="m"><span class="c">≤</span></span> daje nawias kwadratowy, znak <span class="m"><span class="c">&lt;</span></span> okrągły. Przy <span class="m"><span class="c">∞</span></span> zawsze okrągły.</li>
+<li><strong>Odwrócona kolejność.</strong> W przedziale najpierw stoi liczba mniejsza: <span class="m"><span class="c">(−3, 2)</span></span>, a nie <span class="m zle-zapis"><span class="c">(2, −3)</span></span>.</li>
+</ul></div>
+
+<h2>Poćwicz sam</h2>
+<p>Dziewięć krótkich zadań po 1 punkcie i jedno zadanie na dowodzenie. Każde zadanie można sprawdzić tylko raz — najpierw policz na kartce.</p>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 1 <span class="punkty">(1 pkt)</span></h3>
+<p>Zbiór liczb spełniających warunek <span class="m"><span class="c">−3 ≤ x &lt; 2</span></span> to przedział</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li><span class="m"><span class="c">(−3, 2)</span></span></li>
+<li data-poprawna><span class="m"><span class="c">[−3, 2)</span></span></li>
+<li><span class="m"><span class="c">(−3, 2]</span></span></li>
+<li><span class="m"><span class="c">[−3, 2]</span></span></li>
+</ol>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Przy <span class="m"><span class="c">−3</span></span> znak jest nieostry, więc nawias kwadratowy, przy 2 ostry, więc okrągły. Odpowiedź B.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 2 <span class="punkty">(1 pkt)</span></h3>
+<p>Oblicz <span class="m"><span class="c">|3 − 8| − |−2|</span></span>.</p>
+<p class="wiersz-pol">Wynik: <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="3" aria-label="Wynik"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">|−5| − 2</span> <span class="c">= 5 − 2</span> <span class="c">= 3</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 3 <span class="punkty">(1 pkt)</span></h3>
+<p>Rozwiąż równanie <span class="m"><span class="c">|x − 1| = 4</span></span>.</p>
+<p class="wiersz-pol">Mniejsze: <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="-3" aria-label="Mniejsze rozwiązanie">, większe: <input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="5" aria-label="Większe rozwiązanie"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">x − 1 = 4</span></span> daje <span class="m"><span class="c">x = 5</span></span>, a <span class="m"><span class="c">x − 1 = −4</span></span> daje <span class="m"><span class="c">x = −3</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 4 <span class="punkty">(1 pkt)</span></h3>
+<p>Ile liczb całkowitych należy do przedziału <span class="m"><span class="c">(−2, 4]</span></span>?</p>
+<p class="wiersz-pol">Liczb całkowitych: <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="6" aria-label="Ile liczb całkowitych"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Są to −1, 0, 1, 2, 3, 4. Liczba −2 nie należy, a 4 należy.</p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 5 <span class="punkty">(1 pkt)</span></h3>
+<p>Równanie <span class="m"><span class="c">|x + 5| = −1</span></span></p>
+<ol class="odpowiedzi dwie-kolumny">
+<li data-poprawna>nie ma rozwiązań</li>
+<li>ma jedno rozwiązanie: −6</li>
+<li>ma dwa rozwiązania: −6 i −4</li>
+<li>ma jedno rozwiązanie: −4</li>
+</ol>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Wartość bezwzględna jest odległością, więc nie może być równa <span class="m"><span class="c">−1</span></span>. Odpowiedź A.</p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 6 <span class="punkty">(1 pkt)</span></h3>
+<p>Częścią wspólną przedziałów <span class="m"><span class="c">[−1, 4]</span></span> i <span class="m"><span class="c">(2, 7)</span></span> jest</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li><span class="m"><span class="c">[−1, 7)</span></span></li>
+<li><span class="m"><span class="c">[2, 4]</span></span></li>
+<li><span class="m"><span class="c">(2, 4)</span></span></li>
+<li data-poprawna><span class="m"><span class="c">(2, 4]</span></span></li>
+</ol>
+<div class="podpowiedz"><span class="etykieta">Podpowiedź</span><p>Sprawdź osobno, czy 2 i 4 należą do <strong>obu</strong> przedziałów.</p></div>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Liczba 2 nie należy do drugiego przedziału, a 4 należy do obu. Odpowiedź D.</p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 7 <span class="punkty">(1 pkt)</span></h3>
+<p>Liczba <span class="m"><span class="c">|<span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>5</span> − 3|</span></span> jest równa</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li><span class="m"><span class="c"><span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>5</span> − 3</span></span></li>
+<li><span class="m"><span class="c"><span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>5</span> + 3</span></span></li>
+<li data-poprawna><span class="m"><span class="c">3 − <span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>5</span></span></span></li>
+<li><span class="m"><span class="c">−3 − <span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>5</span></span></span></li>
+</ol>
+<div class="podpowiedz"><span class="etykieta">Podpowiedź</span><p><span class="m"><span class="c"><span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>5</span></span></span> to około 2,24.</p></div>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c"><span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>5</span> − 3</span></span> jest ujemne, więc zmieniamy znaki: <span class="m"><span class="c">3 − <span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>5</span></span></span>. Odpowiedź C.</p></div>
+</section>
+
+<section class="zadanie" data-typ="pf"><h3>Zadanie 8 <span class="punkty">(1 pkt)</span></h3>
+<p>Oceń prawdziwość zdań. Punkt jest za obie poprawne odpowiedzi.</p>
+<ul class="zdania">
+<li data-odp="P"><span>Odległość liczb <span class="m"><span class="c">−4</span></span> i <span class="m"><span class="c">3</span></span> na osi liczbowej jest równa 7.</span></li>
+<li data-odp="F"><span>Liczba 5 należy do przedziału <span class="m"><span class="c">(5, 9]</span></span>.</span></li>
+</ul>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Pierwsze zdanie jest prawdziwe: <span class="m"><span class="c">|−4 − 3| = 7</span></span>. Drugie jest fałszywe: przy 5 stoi nawias okrągły.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 9 <span class="punkty">(1 pkt)</span></h3>
+<p>Rozwiąż równanie <span class="m"><span class="c">|3x + 6| = 9</span></span>.</p>
+<p class="wiersz-pol">Mniejsze: <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="-5" aria-label="Mniejsze rozwiązanie">, większe: <input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="1" aria-label="Większe rozwiązanie"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">3x + 6 = 9</span></span> daje <span class="m"><span class="c">x = 1</span></span>, a <span class="m"><span class="c">3x + 6 = −9</span></span> daje <span class="m"><span class="c">3x = −15</span></span>, czyli <span class="m"><span class="c">x = −5</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="otwarte"><h3>Zadanie 10 <span class="punkty">(na dowodzenie, bez punktów)</span></h3>
+<p>Wykaż, że dla każdej liczby <span class="m"><span class="c">x</span></span> z przedziału <span class="m"><span class="c">(1, 4)</span></span> prawdziwa jest równość <span class="m"><span class="c">|x − 1| + |x − 4|</span> <span class="c">= 3</span></span>.</p>
+<div class="podpowiedz"><span class="etykieta">Podpowiedź</span><p>Jaki znak mają liczby <span class="m"><span class="c">x − 1</span></span> i <span class="m"><span class="c">x − 4</span></span>, gdy <span class="m"><span class="c">1 &lt; x &lt; 4</span></span>?</p></div>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Skoro <span class="m"><span class="c">x &gt; 1</span></span>, to <span class="m"><span class="c">x − 1</span></span> jest dodatnie i <span class="m"><span class="c">|x − 1|</span> <span class="c">= x − 1</span></span>.</p><p>Skoro <span class="m"><span class="c">x &lt; 4</span></span>, to <span class="m"><span class="c">x − 4</span></span> jest ujemne i <span class="m"><span class="c">|x − 4|</span> <span class="c">= −(x − 4)</span> <span class="c">= 4 − x</span></span>.</p><p>Suma: <span class="m"><span class="c">x − 1 + 4 − x</span> <span class="c">= 3</span></span>, co należało wykazać.</p><p>Na osi to oczywiste: punkt leżący między 1 a 4 dzieli odcinek o długości 3 na dwie części.</p></div>
+</section>
+
+<section class="podsumowanie" aria-label="Wynik">
+  <h2 style="margin-top: 0">Twój wynik</h2>
+  <p id="wynik" role="status" aria-live="polite">Włącz obsługę JavaScript w przeglądarce, aby sprawdzać odpowiedzi.</p>
+  <button type="button" class="przycisk drugi" id="od-nowa">Zacznij od nowa</button>
+</section>
+
+<p><a href="../index.html">Wróć do spisu lekcji</a></p>
+</main>
+
+<footer class="stopka-strony">
+  Zakres: podstawa programowa, dział I „Liczby rzeczywiste”, punkty 6 i 7.
+  Treści zadań maturalnych pochodzą z arkuszy Centralnej Komisji Egzaminacyjnej (egzaminy.gov.pl);
+  rozwiązania i komentarze są własne.
+</footer>
+
+<script src="../zadania.js"></script>
+</body>
+</html>

@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>4.1 Układy równań liniowych — matura podstawowa z matematyki</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<!-- Plik zbudowany z narzedzia/tresci/4-1.txt - poprawki rób tam. -->
+
+<header class="pasek">
+  <div class="pasek-srodek">
+    <a class="marka" href="../index.html">Matura z matematyki — poziom podstawowy</a>
+    <span class="sciezka">Moduł 4. Układy równań</span>
+  </div>
+</header>
+
+<main>
+<p class="nadtytul">Lekcja 4.1</p>
+<h1>Układy równań liniowych</h1>
+<p class="wstep">Układ równań to dwa równania, które mają być spełnione jednocześnie. Rozwiązaniem jest para liczb <span class="m"><span class="c">(x, y)</span></span>. Są dwie metody rachunkowe i jeden obrazek, który wyjaśnia, ile rozwiązań może mieć układ.</p>
+
+<h2>Dwie metody</h2>
+<p>Obie pokażemy na tym samym układzie: <span class="m"><span class="c">x + y = 5</span></span> i <span class="m"><span class="c">2x − y = 4</span></span>.</p>
+<p><strong>Metoda podstawiania.</strong> Z jednego równania wyznaczasz literę i wstawiasz ją do drugiego.</p>
+<div class="przyklad"><ul class="kroki">
+<li>Z pierwszego równania: <span class="m"><span class="c">y = 5 − x</span></span>.</li>
+<li>Wstawiamy do drugiego, <strong>w nawiasie</strong>: <span class="m"><span class="c">2x − (5 − x)</span> <span class="c">= 4</span></span>.</li>
+<li><span class="m"><span class="c">3x − 5 = 4</span></span>, czyli <span class="m"><span class="c">x = 3</span></span>.</li>
+<li class="wynik-przykladu"><span class="m"><span class="c">x = 3</span></span>, <span class="m"><span class="c">y</span> <span class="c">= 5 − 3</span> <span class="c">= 2</span></span></li>
+</ul></div>
+<p><strong>Metoda przeciwnych współczynników.</strong> Dodajesz równania stronami tak, żeby jedna litera znikła.</p>
+<div class="przyklad"><ul class="kroki">
+<li>Przy <span class="m"><span class="c">y</span></span> stoją przeciwne liczby: <span class="m"><span class="c">+1</span></span> i <span class="m"><span class="c">−1</span></span>. Dodajemy stronami: <span class="m"><span class="c">x + 2x + y − y</span> <span class="c">= 5 + 4</span></span>.</li>
+<li><span class="m"><span class="c">3x = 9</span></span>, czyli <span class="m"><span class="c">x = 3</span></span>. Z pierwszego równania <span class="m"><span class="c">y = 2</span></span>.</li>
+<li class="wynik-przykladu"><span class="m"><span class="c">x = 3</span></span>, <span class="m"><span class="c">y = 2</span></span></li>
+</ul></div>
+<p>Gdy współczynniki nie są przeciwne, najpierw mnożysz jedno albo oba równania przez odpowiednią liczbę. Na końcu zawsze wstaw parę do <strong>obu</strong> równań.</p>
+
+<h2>Co to znaczy na rysunku</h2>
+<p>Każde równanie liniowe z dwiema niewiadomymi to prosta. Rozwiązanie układu to punkt, który leży na obu prostych.</p>
+<svg class="rysunek" style="max-width: 20rem" viewBox="-6 -6 312 312" role="img" aria-label="Dwie proste przecinające się w punkcie o współrzędnych 3 i 2"><line x1="0.0" y1="0" x2="0.0" y2="300.0" stroke="#d5e3e6"/><line x1="33.3" y1="0" x2="33.3" y2="300.0" stroke="#d5e3e6"/><line x1="66.7" y1="0" x2="66.7" y2="300.0" stroke="#d5e3e6"/><line x1="100.0" y1="0" x2="100.0" y2="300.0" stroke="#d5e3e6"/><line x1="133.3" y1="0" x2="133.3" y2="300.0" stroke="#d5e3e6"/><line x1="166.7" y1="0" x2="166.7" y2="300.0" stroke="#d5e3e6"/><line x1="200.0" y1="0" x2="200.0" y2="300.0" stroke="#d5e3e6"/><line x1="233.3" y1="0" x2="233.3" y2="300.0" stroke="#d5e3e6"/><line x1="266.7" y1="0" x2="266.7" y2="300.0" stroke="#d5e3e6"/><line x1="300.0" y1="0" x2="300.0" y2="300.0" stroke="#d5e3e6"/><line x1="0" y1="300.0" x2="300" y2="300.0" stroke="#d5e3e6"/><line x1="0" y1="266.7" x2="300" y2="266.7" stroke="#d5e3e6"/><line x1="0" y1="233.3" x2="300" y2="233.3" stroke="#d5e3e6"/><line x1="0" y1="200.0" x2="300" y2="200.0" stroke="#d5e3e6"/><line x1="0" y1="166.7" x2="300" y2="166.7" stroke="#d5e3e6"/><line x1="0" y1="133.3" x2="300" y2="133.3" stroke="#d5e3e6"/><line x1="0" y1="100.0" x2="300" y2="100.0" stroke="#d5e3e6"/><line x1="0" y1="66.7" x2="300" y2="66.7" stroke="#d5e3e6"/><line x1="0" y1="33.3" x2="300" y2="33.3" stroke="#d5e3e6"/><line x1="0" y1="0.0" x2="300" y2="0.0" stroke="#d5e3e6"/><g stroke="#134e4a" stroke-width="1.5"><line x1="0" y1="200.0" x2="300" y2="200.0"/><line x1="66.7" y1="0" x2="66.7" y2="300.0"/></g><path d="M305 200.0 l-9 -4 v8 Z M66.7 -5 l-4 9 h8 Z" fill="#134e4a"/><polyline points="33.5,0.2 34.0,0.7 34.5,1.2 35.0,1.7 35.5,2.2 36.0,2.7 36.5,3.2 37.0,3.7 37.5,4.2 38.0,4.7 38.5,5.2 39.0,5.7 39.5,6.2 40.0,6.7 40.5,7.2 41.0,7.7 41.5,8.2 42.0,8.7 42.5,9.2 43.0,9.7 43.5,10.2 44.0,10.7 44.5,11.2 45.0,11.7 45.5,12.2 46.0,12.7 46.5,13.2 47.0,13.7 47.5,14.2 48.0,14.7 48.5,15.2 49.0,15.7 49.5,16.2 50.0,16.7 50.5,17.2 51.0,17.7 51.5,18.2 52.0,18.7 52.5,19.2 53.0,19.7 53.5,20.2 54.0,20.7 54.5,21.2 55.0,21.7 55.5,22.2 56.0,22.7 56.5,23.2 57.0,23.7 57.5,24.2 58.0,24.7 58.5,25.2 59.0,25.7 59.5,26.2 60.0,26.7 60.5,27.2 61.0,27.7 61.5,28.2 62.0,28.7 62.5,29.2 63.0,29.7 63.5,30.2 64.0,30.7 64.5,31.2 65.0,31.7 65.5,32.2 66.0,32.7 66.5,33.2 67.0,33.7 67.5,34.2 68.0,34.7 68.5,35.2 69.0,35.7 69.5,36.2 70.0,36.7 70.5,37.2 71.0,37.7 71.5,38.2 72.0,38.7 72.5,39.2 73.0,39.7 73.5,40.2 74.0,40.7 74.5,41.2 75.0,41.7 75.5,42.2 76.0,42.7 76.5,43.2 77.0,43.7 77.5,44.2 78.0,44.7 78.5,45.2 79.0,45.7 79.5,46.2 80.0,46.7 80.5,47.2 81.0,47.7 81.5,48.2 82.0,48.7 82.5,49.2 83.0,49.7 83.5,50.2 84.0,50.7 84.5,51.2 85.0,51.7 85.5,52.2 86.0,52.7 86.5,53.2 87.0,53.7 87.5,54.2 88.0,54.7 88.5,55.2 89.0,55.7 89.5,56.2 90.0,56.7 90.5,57.2 91.0,57.7 91.5,58.2 92.0,58.7 92.5,59.2 93.0,59.7 93.5,60.2 94.0,60.7 94.5,61.2 95.0,61.7 95.5,62.2 96.0,62.7 96.5,63.2 97.0,63.7 97.5,64.2 98.0,64.7 98.5,65.2 99.0,65.7 99.5,66.2 100.0,66.7 100.5,67.2 101.0,67.7 101.5,68.2 102.0,68.7 102.5,69.2 103.0,69.7 103.5,70.2 104.0,70.7 104.5,71.2 105.0,71.7 105.5,72.2 106.0,72.7 106.5,73.2 107.0,73.7 107.5,74.2 108.0,74.7 108.5,75.2 109.0,75.7 109.5,76.2 110.0,76.7 110.5,77.2 111.0,77.7 111.5,78.2 112.0,78.7 112.5,79.2 113.0,79.7 113.5,80.2 114.0,80.7 114.5,81.2 115.0,81.7 115.5,82.2 116.0,82.7 116.5,83.2 117.0,83.7 117.5,84.2 118.0,84.7 118.5,85.2 119.0,85.7 119.5,86.2 120.0,86.7 120.5,87.2 121.0,87.7 121.5,88.2 122.0,88.7 122.5,89.2 123.0,89.7 123.5,90.2 124.0,90.7 124.5,91.2 125.0,91.7 125.5,92.2 126.0,92.7 126.5,93.2 127.0,93.7 127.5,94.2 128.0,94.7 128.5,95.2 129.0,95.7 129.5,96.2 130.0,96.7 130.5,97.2 131.0,97.7 131.5,98.2 132.0,98.7 132.5,99.2 133.0,99.7 133.5,100.2 134.0,100.7 134.5,101.2 135.0,101.7 135.5,102.2 136.0,102.7 136.5,103.2 137.0,103.7 137.5,104.2 138.0,104.7 138.5,105.2 139.0,105.7 139.5,106.2 140.0,106.7 140.5,107.2 141.0,107.7 141.5,108.2 142.0,108.7 142.5,109.2 143.0,109.7 143.5,110.2 144.0,110.7 144.5,111.2 145.0,111.7 145.5,112.2 146.0,112.7 146.5,113.2 147.0,113.7 147.5,114.2 148.0,114.7 148.5,115.2 149.0,115.7 149.5,116.2 150.0,116.7 150.5,117.2 151.0,117.7 151.5,118.2 152.0,118.7 152.5,119.2 153.0,119.7 153.5,120.2 154.0,120.7 154.5,121.2 155.0,121.7 155.5,122.2 156.0,122.7 156.5,123.2 157.0,123.7 157.5,124.2 158.0,124.7 158.5,125.2 159.0,125.7 159.5,126.2 160.0,126.7 160.5,127.2 161.0,127.7 161.5,128.2 162.0,128.7 162.5,129.2 163.0,129.7 163.5,130.2 164.0,130.7 164.5,131.2 165.0,131.7 165.5,132.2 166.0,132.7 166.5,133.2 167.0,133.7 167.5,134.2 168.0,134.7 168.5,135.2 169.0,135.7 169.5,136.2 170.0,136.7 170.5,137.2 171.0,137.7 171.5,138.2 172.0,138.7 172.5,139.2 173.0,139.7 173.5,140.2 174.0,140.7 174.5,141.2 175.0,141.7 175.5,142.2 176.0,142.7 176.5,143.2 177.0,143.7 177.5,144.2 178.0,144.7 178.5,145.2 179.0,145.7 179.5,146.2 180.0,146.7 180.5,147.2 181.0,147.7 181.5,148.2 182.0,148.7 182.5,149.2 183.0,149.7 183.5,150.2 184.0,150.7 184.5,151.2 185.0,151.7 185.5,152.2 186.0,152.7 186.5,153.2 187.0,153.7 187.5,154.2 188.0,154.7 188.5,155.2 189.0,155.7 189.5,156.2 190.0,156.7 190.5,157.2 191.0,157.7 191.5,158.2 192.0,158.7 192.5,159.2 193.0,159.7 193.5,160.2 194.0,160.7 194.5,161.2 195.0,161.7 195.5,162.2 196.0,162.7 196.5,163.2 197.0,163.7 197.5,164.2 198.0,164.7 198.5,165.2 199.0,165.7 199.5,166.2 200.0,166.7 200.5,167.2 201.0,167.7 201.5,168.2 202.0,168.7 202.5,169.2 203.0,169.7 203.5,170.2 204.0,170.7 204.5,171.2 205.0,171.7 205.5,172.2 206.0,172.7 206.5,173.2 207.0,173.7 207.5,174.2 208.0,174.7 208.5,175.2 209.0,175.7 209.5,176.2 210.0,176.7 210.5,177.2 211.0,177.7 211.5,178.2 212.0,178.7 212.5,179.2 213.0,179.7 213.5,180.2 214.0,180.7 214.5,181.2 215.0,181.7 215.5,182.2 216.0,182.7 216.5,183.2 217.0,183.7 217.5,184.2 218.0,184.7 218.5,185.2 219.0,185.7 219.5,186.2 220.0,186.7 220.5,187.2 221.0,187.7 221.5,188.2 222.0,188.7 222.5,189.2 223.0,189.7 223.5,190.2 224.0,190.7 224.5,191.2 225.0,191.7 225.5,192.2 226.0,192.7 226.5,193.2 227.0,193.7 227.5,194.2 228.0,194.7 228.5,195.2 229.0,195.7 229.5,196.2 230.0,196.7 230.5,197.2 231.0,197.7 231.5,198.2 232.0,198.7 232.5,199.2 233.0,199.7 233.5,200.2 234.0,200.7 234.5,201.2 235.0,201.7 235.5,202.2 236.0,202.7 236.5,203.2 237.0,203.7 237.5,204.2 238.0,204.7 238.5,205.2 239.0,205.7 239.5,206.2 240.0,206.7 240.5,207.2 241.0,207.7 241.5,208.2 242.0,208.7 242.5,209.2 243.0,209.7 243.5,210.2 244.0,210.7 244.5,211.2 245.0,211.7 245.5,212.2 246.0,212.7 246.5,213.2 247.0,213.7 247.5,214.2 248.0,214.7 248.5,215.2 249.0,215.7 249.5,216.2 250.0,216.7 250.5,217.2 251.0,217.7 251.5,218.2 252.0,218.7 252.5,219.2 253.0,219.7 253.5,220.2 254.0,220.7 254.5,221.2 255.0,221.7 255.5,222.2 256.0,222.7 256.5,223.2 257.0,223.7 257.5,224.2 258.0,224.7 258.5,225.2 259.0,225.7 259.5,226.2 260.0,226.7 260.5,227.2 261.0,227.7 261.5,228.2 262.0,228.7 262.5,229.2 263.0,229.7 263.5,230.2 264.0,230.7 264.5,231.2 265.0,231.7 265.5,232.2 266.0,232.7 266.5,233.2 267.0,233.7 267.5,234.2 268.0,234.7 268.5,235.2 269.0,235.7 269.5,236.2 270.0,236.7 270.5,237.2 271.0,237.7 271.5,238.2 272.0,238.7 272.5,239.2 273.0,239.7 273.5,240.2 274.0,240.7 274.5,241.2 275.0,241.7 275.5,242.2 276.0,242.7 276.5,243.2 277.0,243.7 277.5,244.2 278.0,244.7 278.5,245.2 279.0,245.7 279.5,246.2 280.0,246.7 280.5,247.2 281.0,247.7 281.5,248.2 282.0,248.7 282.5,249.2 283.0,249.7 283.5,250.2 284.0,250.7 284.5,251.2 285.0,251.7 285.5,252.2 286.0,252.7 286.5,253.2 287.0,253.7 287.5,254.2 288.0,254.7 288.5,255.2 289.0,255.7 289.5,256.2 290.0,256.7 290.5,257.2 291.0,257.7 291.5,258.2 292.0,258.7 292.5,259.2 293.0,259.7 293.5,260.2 294.0,260.7 294.5,261.2 295.0,261.7 295.5,262.2 296.0,262.7 296.5,263.2 297.0,263.7 297.5,264.2 298.0,264.7 298.5,265.2 299.0,265.7 299.5,266.2 300.0,266.7" fill="none" stroke="#0f766e" stroke-width="2.5"/><polyline points="83.5,299.7 84.0,298.7 84.5,297.7 85.0,296.7 85.5,295.7 86.0,294.7 86.5,293.7 87.0,292.7 87.5,291.7 88.0,290.7 88.5,289.7 89.0,288.7 89.5,287.7 90.0,286.7 90.5,285.7 91.0,284.7 91.5,283.7 92.0,282.7 92.5,281.7 93.0,280.7 93.5,279.7 94.0,278.7 94.5,277.7 95.0,276.7 95.5,275.7 96.0,274.7 96.5,273.7 97.0,272.7 97.5,271.7 98.0,270.7 98.5,269.7 99.0,268.7 99.5,267.7 100.0,266.7 100.5,265.7 101.0,264.7 101.5,263.7 102.0,262.7 102.5,261.7 103.0,260.7 103.5,259.7 104.0,258.7 104.5,257.7 105.0,256.7 105.5,255.7 106.0,254.7 106.5,253.7 107.0,252.7 107.5,251.7 108.0,250.7 108.5,249.7 109.0,248.7 109.5,247.7 110.0,246.7 110.5,245.7 111.0,244.7 111.5,243.7 112.0,242.7 112.5,241.7 113.0,240.7 113.5,239.7 114.0,238.7 114.5,237.7 115.0,236.7 115.5,235.7 116.0,234.7 116.5,233.7 117.0,232.7 117.5,231.7 118.0,230.7 118.5,229.7 119.0,228.7 119.5,227.7 120.0,226.7 120.5,225.7 121.0,224.7 121.5,223.7 122.0,222.7 122.5,221.7 123.0,220.7 123.5,219.7 124.0,218.7 124.5,217.7 125.0,216.7 125.5,215.7 126.0,214.7 126.5,213.7 127.0,212.7 127.5,211.7 128.0,210.7 128.5,209.7 129.0,208.7 129.5,207.7 130.0,206.7 130.5,205.7 131.0,204.7 131.5,203.7 132.0,202.7 132.5,201.7 133.0,200.7 133.5,199.7 134.0,198.7 134.5,197.7 135.0,196.7 135.5,195.7 136.0,194.7 136.5,193.7 137.0,192.7 137.5,191.7 138.0,190.7 138.5,189.7 139.0,188.7 139.5,187.7 140.0,186.7 140.5,185.7 141.0,184.7 141.5,183.7 142.0,182.7 142.5,181.7 143.0,180.7 143.5,179.7 144.0,178.7 144.5,177.7 145.0,176.7 145.5,175.7 146.0,174.7 146.5,173.7 147.0,172.7 147.5,171.7 148.0,170.7 148.5,169.7 149.0,168.7 149.5,167.7 150.0,166.7 150.5,165.7 151.0,164.7 151.5,163.7 152.0,162.7 152.5,161.7 153.0,160.7 153.5,159.7 154.0,158.7 154.5,157.7 155.0,156.7 155.5,155.7 156.0,154.7 156.5,153.7 157.0,152.7 157.5,151.7 158.0,150.7 158.5,149.7 159.0,148.7 159.5,147.7 160.0,146.7 160.5,145.7 161.0,144.7 161.5,143.7 162.0,142.7 162.5,141.7 163.0,140.7 163.5,139.7 164.0,138.7 164.5,137.7 165.0,136.7 165.5,135.7 166.0,134.7 166.5,133.7 167.0,132.7 167.5,131.7 168.0,130.7 168.5,129.7 169.0,128.7 169.5,127.7 170.0,126.7 170.5,125.7 171.0,124.7 171.5,123.7 172.0,122.7 172.5,121.7 173.0,120.7 173.5,119.7 174.0,118.7 174.5,117.7 175.0,116.7 175.5,115.7 176.0,114.7 176.5,113.7 177.0,112.7 177.5,111.7 178.0,110.7 178.5,109.7 179.0,108.7 179.5,107.7 180.0,106.7 180.5,105.7 181.0,104.7 181.5,103.7 182.0,102.7 182.5,101.7 183.0,100.7 183.5,99.7 184.0,98.7 184.5,97.7 185.0,96.7 185.5,95.7 186.0,94.7 186.5,93.7 187.0,92.7 187.5,91.7 188.0,90.7 188.5,89.7 189.0,88.7 189.5,87.7 190.0,86.7 190.5,85.7 191.0,84.7 191.5,83.7 192.0,82.7 192.5,81.7 193.0,80.7 193.5,79.7 194.0,78.7 194.5,77.7 195.0,76.7 195.5,75.7 196.0,74.7 196.5,73.7 197.0,72.7 197.5,71.7 198.0,70.7 198.5,69.7 199.0,68.7 199.5,67.7 200.0,66.7 200.5,65.7 201.0,64.7 201.5,63.7 202.0,62.7 202.5,61.7 203.0,60.7 203.5,59.7 204.0,58.7 204.5,57.7 205.0,56.7 205.5,55.7 206.0,54.7 206.5,53.7 207.0,52.7 207.5,51.7 208.0,50.7 208.5,49.7 209.0,48.7 209.5,47.7 210.0,46.7 210.5,45.7 211.0,44.7 211.5,43.7 212.0,42.7 212.5,41.7 213.0,40.7 213.5,39.7 214.0,38.7 214.5,37.7 215.0,36.7 215.5,35.7 216.0,34.7 216.5,33.7 217.0,32.7 217.5,31.7 218.0,30.7 218.5,29.7 219.0,28.7 219.5,27.7 220.0,26.7 220.5,25.7 221.0,24.7 221.5,23.7 222.0,22.7 222.5,21.7 223.0,20.7 223.5,19.7 224.0,18.7 224.5,17.7 225.0,16.7 225.5,15.7 226.0,14.7 226.5,13.7 227.0,12.7 227.5,11.7 228.0,10.7 228.5,9.7 229.0,8.7 229.5,7.7 230.0,6.7 230.5,5.7 231.0,4.7 231.5,3.7 232.0,2.7 232.5,1.7 233.0,0.7" fill="none" stroke="#c2410c" stroke-width="2.5"/><g font-family="Cambria Math, Cambria, Times New Roman, serif" font-size="13" fill="#134e4a" stroke="#f0fdfa" stroke-width="3" paint-order="stroke"><text x="0.0" y="214.0" text-anchor="middle">−2</text><text x="33.3" y="214.0" text-anchor="middle">−1</text><text x="100.0" y="214.0" text-anchor="middle">1</text><text x="133.3" y="214.0" text-anchor="middle">2</text><text x="166.7" y="214.0" text-anchor="middle">3</text><text x="200.0" y="214.0" text-anchor="middle">4</text><text x="233.3" y="214.0" text-anchor="middle">5</text><text x="266.7" y="214.0" text-anchor="middle">6</text><text x="61.7" y="304.0" text-anchor="end">−3</text><text x="61.7" y="270.7" text-anchor="end">−2</text><text x="61.7" y="237.3" text-anchor="end">−1</text><text x="61.7" y="170.7" text-anchor="end">1</text><text x="61.7" y="137.3" text-anchor="end">2</text><text x="61.7" y="104.0" text-anchor="end">3</text><text x="61.7" y="70.7" text-anchor="end">4</text><text x="61.7" y="37.3" text-anchor="end">5</text><text x="294" y="193.0" font-style="italic">x</text><text x="74.7" y="9" font-style="italic">y</text></g><circle cx="166.7" cy="133.3" r="4.5" fill="#c2410c" stroke="#ffffff" stroke-width="1.5"/></svg>
+<ul class="wzory">
+<li>Proste się przecinają<small>układ <strong>oznaczony</strong>: dokładnie jedno rozwiązanie</small></li>
+<li>Proste są równoległe i różne<small>układ <strong>sprzeczny</strong>: brak rozwiązań, w rachunkach wychodzi np. <span class="m"><span class="c">0 = 3</span></span></small></li>
+<li>Proste się pokrywają<small>układ <strong>nieoznaczony</strong>: nieskończenie wiele rozwiązań, wychodzi <span class="m"><span class="c">0 = 0</span></span></small></li>
+</ul>
+
+<h2>Zadanie z matury — krok po kroku</h2>
+<p>Najpierw spróbuj rozwiązać zadanie samodzielnie, a potem porównaj z rozwiązaniem.</p>
+
+<article class="matura"><div class="matura-naglowek"><span>Matura próbna, grudzień 2026 · zadanie 7</span><span class="ile-pkt">1 pkt</span></div>
+<figure class="wycinek-ramka"><img class="wycinek" src="obrazy/MMAP-2612-zadanie-7.png" width="986" height="1057" alt="Zadanie 7. Na rysunku jest prosta pionowa przechodząca przez 2 na osi x oraz prosta ukośna przechodząca przez punkty (−1, 0) i (0, 1). Który układ równań przedstawiono? A. x − y = 1 i x = 2, B. −x + y = 1 i x = 2, C. x − y = 1 i y = 2, D. −x + y = 1 i y = 2."><figcaption>Treść zadania: Centralna Komisja Egzaminacyjna, arkusz MMAP-P0-100-2612.</figcaption></figure>
+<div class="rozw"><h3>Rozwiązanie</h3>
+<p class="pomysl"><strong>Pomysł:</strong> odczytujemy równanie każdej prostej z rysunku i dopasowujemy odpowiedź.</p>
+<ol class="kroki-m">
+<li><h4>Prosta pionowa</h4>
+<p>Każdy jej punkt ma pierwszą współrzędną równą 2, niezależnie od wysokości.</p>
+<div class="rachunek">
+<span class="m"><span class="c">x = 2</span></span>
+</div>
+<p>Odpadają odpowiedzi C i D, bo <span class="m"><span class="c">y = 2</span></span> to prosta <strong>pozioma</strong>.</p>
+</li>
+<li><h4>Prosta ukośna</h4>
+<p>Bierzemy z niej wygodny punkt, np. <span class="m"><span class="c">(0, 1)</span></span>, i sprawdzamy dwa pozostałe równania.</p>
+<div class="rachunek">
+<div class="wiersz">A: <span class="m"><span class="c">x − y</span> <span class="c">= 0 − 1</span> <span class="c">= −1</span></span>, a miało być <span class="m"><span class="c">1</span></span> — nie pasuje</div>
+<div class="wiersz">B: <span class="m"><span class="c">−x + y</span> <span class="c">= 0 + 1</span> <span class="c">= 1</span></span> — pasuje</div>
+</div>
+</li>
+<li><h4>Upewnij się drugim punktem</h4>
+<p>Punkt przecięcia to <span class="m"><span class="c">(2, 3)</span></span>.</p>
+<div class="rachunek">
+<span class="m"><span class="c">−2 + 3 = 1</span></span>
+</div>
+</li>
+</ol>
+<p class="odp">Odpowiedź: B</p>
+<p class="blad-typowy"><strong>Uwaga na błąd.</strong> Równanie <span class="m"><span class="c">x = 2</span></span> to prosta pionowa, a nie pozioma. Pomaga pytanie: „która współrzędna jest stała?”.</p>
+</div></article>
+
+<h2>Teraz Ty</h2>
+<p>Tu nie trzeba nawet liczyć dokładnych wartości — wystarczy znak.</p>
+
+<article class="matura"><div class="matura-naglowek"><span>Matura próbna, marzec 2026 · zadanie 9</span><span class="ile-pkt">1 pkt</span></div>
+<figure class="wycinek-ramka"><img class="wycinek" src="obrazy/MMAP-2601-zadanie-9.png" width="986" height="403" alt="Zadanie 9. Rozwiązaniem układu równań 20x + 20y = 1 i 26x − 26y = 1 jest para liczb x₀, y₀. Oceń, czy prawdą jest: suma x₀ + y₀ jest liczbą dodatnią; iloczyn x₀ · y₀ jest liczbą dodatnią."><figcaption>Treść zadania: Centralna Komisja Egzaminacyjna, arkusz MMAP-P0-100-2601.</figcaption></figure>
+<div class="rozw"><h3>Rozwiązanie</h3>
+<details class="rozwin"><summary>Pokaż rozwiązanie</summary>
+<ol class="kroki-m">
+<li><h4>Podziel oba równania</h4>
+<div class="rachunek">
+<div class="wiersz"><span class="m"><span class="c">20(x + y)</span> <span class="c">= 1</span></span>, czyli <span class="m"><span class="c">x + y = <span class="ulamek"><span>1</span><span>20</span></span></span></span></div>
+<div class="wiersz"><span class="m"><span class="c">26(x − y)</span> <span class="c">= 1</span></span>, czyli <span class="m"><span class="c">x − y = <span class="ulamek"><span>1</span><span>26</span></span></span></span></div>
+</div>
+<p>Suma jest dodatnia, więc pierwsze zdanie jest <strong>prawdziwe</strong>.</p>
+</li>
+<li><h4>Znajdź znaki obu liczb</h4>
+<p>Dodajemy równania stronami, a potem odejmujemy.</p>
+<div class="rachunek">
+<div class="wiersz"><span class="m"><span class="c">2x = <span class="ulamek"><span>1</span><span>20</span></span> + <span class="ulamek"><span>1</span><span>26</span></span></span></span>, więc <span class="m"><span class="c">x &gt; 0</span></span></div>
+<div class="wiersz"><span class="m"><span class="c">2y = <span class="ulamek"><span>1</span><span>20</span></span> − <span class="ulamek"><span>1</span><span>26</span></span></span></span>, więc <span class="m"><span class="c">y &gt; 0</span></span>, bo <span class="m"><span class="c"><span class="ulamek"><span>1</span><span>20</span></span> &gt; <span class="ulamek"><span>1</span><span>26</span></span></span></span></div>
+</div>
+</li>
+<li><h4>Wniosek</h4>
+<p>Obie liczby są dodatnie, więc ich iloczyn też. Drugie zdanie jest <strong>prawdziwe</strong>.</p>
+</li>
+</ol>
+<p class="odp">Odpowiedź: P, P</p>
+<p class="blad-typowy"><strong>Uwaga na błąd.</strong> <span class="m"><span class="c"><span class="ulamek"><span>1</span><span>20</span></span></span></span> jest większe niż <span class="m"><span class="c"><span class="ulamek"><span>1</span><span>26</span></span></span></span>. Przy takim samym liczniku większy jest ułamek z <strong>mniejszym</strong> mianownikiem.</p>
+</details>
+</div></article>
+
+<h2>Najczęstsze błędy</h2>
+<div class="uwaga"><ul class="bledy">
+<li><strong>Brak nawiasu przy podstawianiu.</strong> <span class="m"><span class="c">2x − (5 − x)</span> <span class="c">= 2x − 5 + x</span></span>, a nie <span class="m zle-zapis"><span class="c">2x − 5 − x</span></span>.</li>
+<li><strong>Mnożenie tylko lewej strony.</strong> Gdy mnożysz równanie przez liczbę, mnożysz <strong>wszystkie</strong> wyrazy, także ten po prawej.</li>
+<li><strong>Tylko jedna liczba w odpowiedzi.</strong> Rozwiązaniem jest para. Po znalezieniu <span class="m"><span class="c">x</span></span> policz jeszcze <span class="m"><span class="c">y</span></span>.</li>
+<li><strong>Sprawdzenie w jednym równaniu.</strong> Para może pasować do pierwszego i nie pasować do drugiego. Sprawdzaj oba.</li>
+</ul></div>
+
+<h2>Poćwicz sam</h2>
+<p>Dziewięć krótkich zadań po 1 punkcie i jedno zadanie na dowodzenie. Każde zadanie można sprawdzić tylko raz — najpierw policz na kartce.</p>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 1 <span class="punkty">(1 pkt)</span></h3>
+<p>Rozwiąż układ równań <span class="m"><span class="c">x + y = 7</span></span> i <span class="m"><span class="c">x − y = 3</span></span>.</p>
+<p class="wiersz-pol"><span class="m"><span class="c">x =</span></span> <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="5" aria-label="Wartość x"> <span class="m"><span class="c">, y =</span></span> <input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="2" aria-label="Wartość y"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Dodajemy stronami: <span class="m"><span class="c">2x = 10</span></span>, więc <span class="m"><span class="c">x = 5</span></span>. Z pierwszego równania <span class="m"><span class="c">y = 2</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 2 <span class="punkty">(1 pkt)</span></h3>
+<p>Rozwiąż układ równań <span class="m"><span class="c">y = 2x − 1</span></span> i <span class="m"><span class="c">3x + y = 14</span></span>.</p>
+<p class="wiersz-pol"><span class="m"><span class="c">x =</span></span> <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="3" aria-label="Wartość x"> <span class="m"><span class="c">, y =</span></span> <input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="5" aria-label="Wartość y"></span></p>
+<div class="podpowiedz"><span class="etykieta">Podpowiedź</span><p>Litera <span class="m"><span class="c">y</span></span> jest już wyznaczona — wstaw ją do drugiego równania.</p></div>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">3x + 2x − 1</span> <span class="c">= 14</span></span>, czyli <span class="m"><span class="c">5x = 15</span></span>, więc <span class="m"><span class="c">x = 3</span></span> oraz <span class="m"><span class="c">y</span> <span class="c">= 2 · 3 − 1</span> <span class="c">= 5</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 3 <span class="punkty">(1 pkt)</span></h3>
+<p>Układ równań <span class="m"><span class="c">x − 2y = 3</span></span> i <span class="m"><span class="c">2x − 4y = 6</span></span></p>
+<ol class="odpowiedzi dwie-kolumny">
+<li>nie ma rozwiązań</li>
+<li>ma dokładnie jedno rozwiązanie</li>
+<li>ma dokładnie dwa rozwiązania</li>
+<li data-poprawna>ma nieskończenie wiele rozwiązań</li>
+</ol>
+<div class="podpowiedz"><span class="etykieta">Podpowiedź</span><p>Pomnóż pierwsze równanie przez 2.</p></div>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Pierwsze równanie pomnożone przez 2 to dokładnie drugie. Obie proste się pokrywają, układ jest nieoznaczony. Odpowiedź D.</p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 4 <span class="punkty">(1 pkt)</span></h3>
+<p>Interpretacją geometryczną układu <span class="m"><span class="c">x + y = 2</span></span> i <span class="m"><span class="c">x + y = 5</span></span> są</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li data-poprawna>dwie proste równoległe bez punktów wspólnych</li>
+<li>dwie proste przecinające się w jednym punkcie</li>
+<li>dwie pokrywające się proste</li>
+<li>dwie proste przecinające się pod kątem prostym</li>
+</ol>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Ta sama suma nie może być naraz równa 2 i 5, więc układ jest sprzeczny, a proste są równoległe i różne. Odpowiedź A.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 5 <span class="punkty">(1 pkt)</span></h3>
+<p>Rozwiąż układ równań <span class="m"><span class="c">2x + 3y = 12</span></span> i <span class="m"><span class="c">3x − 2y = 5</span></span>.</p>
+<p class="wiersz-pol"><span class="m"><span class="c">x =</span></span> <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="3" aria-label="Wartość x"> <span class="m"><span class="c">, y =</span></span> <input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="2" aria-label="Wartość y"></span></p>
+<div class="podpowiedz"><span class="etykieta">Podpowiedź</span><p>Pomnóż pierwsze równanie przez 2, a drugie przez 3. Wtedy przy <span class="m"><span class="c">y</span></span> będą liczby <span class="m"><span class="c">6</span></span> i <span class="m"><span class="c">−6</span></span>.</p></div>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">4x + 6y = 24</span></span> oraz <span class="m"><span class="c">9x − 6y = 15</span></span>. Po dodaniu <span class="m"><span class="c">13x = 39</span></span>, więc <span class="m"><span class="c">x = 3</span></span>. Wtedy <span class="m"><span class="c">6 + 3y = 12</span></span>, czyli <span class="m"><span class="c">y = 2</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="pf"><h3>Zadanie 6 <span class="punkty">(1 pkt)</span></h3>
+<p>Oceń prawdziwość zdań. Punkt jest za obie poprawne odpowiedzi.</p>
+<ul class="zdania">
+<li data-odp="P"><span>Para <span class="m"><span class="c">x = 1</span></span>, <span class="m"><span class="c">y = −2</span></span> jest rozwiązaniem układu <span class="m"><span class="c">3x + y = 1</span></span> i <span class="m"><span class="c">x − y = 3</span></span>.</span></li>
+<li data-odp="F"><span>Układ dwóch równań liniowych może mieć dokładnie dwa rozwiązania.</span></li>
+</ul>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Pierwsze zdanie jest prawdziwe: <span class="m"><span class="c">3 − 2 = 1</span></span> oraz <span class="m"><span class="c">1 + 2 = 3</span></span>. Drugie jest fałszywe: dwie proste mają zero, jeden albo nieskończenie wiele punktów wspólnych.</p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 7 <span class="punkty">(1 pkt)</span></h3>
+<p>Układ równań <span class="m"><span class="c">y = 3x + 1</span></span> i <span class="m"><span class="c">y = ax − 2</span></span> jest sprzeczny, gdy liczba <span class="m"><span class="c">a</span></span> jest równa</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li>−3</li>
+<li><span class="m"><span class="c"><span class="ulamek"><span>1</span><span>3</span></span></span></span></li>
+<li data-poprawna>3</li>
+<li>1</li>
+</ol>
+<div class="podpowiedz"><span class="etykieta">Podpowiedź</span><p>Kiedy dwie proste są równoległe?</p></div>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Proste są równoległe, gdy mają tę samą liczbę przy <span class="m"><span class="c">x</span></span>, czyli <span class="m"><span class="c">a = 3</span></span>. Wyrazy wolne 1 i −2 są różne, więc proste się nie pokrywają. Odpowiedź C.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 8 <span class="punkty">(1 pkt)</span></h3>
+<p>Liczby <span class="m"><span class="c">x</span></span> i <span class="m"><span class="c">y</span></span> spełniają układ <span class="m"><span class="c">2x + y = 10</span></span> i <span class="m"><span class="c">x + 2y = 8</span></span>. Oblicz <span class="m"><span class="c">x + y</span></span>.</p>
+<p class="wiersz-pol"><span class="m"><span class="c">x + y =</span></span> <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="6" aria-label="Suma x i y"></span></p>
+<div class="podpowiedz"><span class="etykieta">Podpowiedź</span><p>Nie musisz liczyć <span class="m"><span class="c">x</span></span> i <span class="m"><span class="c">y</span></span> osobno. Co wyjdzie po dodaniu równań stronami?</p></div>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Po dodaniu: <span class="m"><span class="c">3x + 3y = 18</span></span>, czyli <span class="m"><span class="c">3(x + y)</span> <span class="c">= 18</span></span>, więc <span class="m"><span class="c">x + y = 6</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 9 <span class="punkty">(1 pkt)</span></h3>
+<p>Proste <span class="m"><span class="c">y = x + 2</span></span> oraz <span class="m"><span class="c">y = −x + 4</span></span> przecinają się w punkcie</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li><span class="m"><span class="c">(3, 1)</span></span></li>
+<li data-poprawna><span class="m"><span class="c">(1, 3)</span></span></li>
+<li><span class="m"><span class="c">(2, 4)</span></span></li>
+<li><span class="m"><span class="c">(−1, 1)</span></span></li>
+</ol>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">x + 2</span> <span class="c">= −x + 4</span></span>, czyli <span class="m"><span class="c">2x = 2</span></span>, więc <span class="m"><span class="c">x = 1</span></span> i <span class="m"><span class="c">y = 3</span></span>. Odpowiedź B.</p></div>
+</section>
+
+<section class="zadanie" data-typ="otwarte"><h3>Zadanie 10 <span class="punkty">(na dowodzenie, bez punktów)</span></h3>
+<p>Wykaż, że układ równań <span class="m"><span class="c">2x − y = 1</span></span> i <span class="m"><span class="c">−4x + 2y = 3</span></span> nie ma rozwiązań.</p>
+<div class="podpowiedz"><span class="etykieta">Podpowiedź</span><p>Pomnóż pierwsze równanie przez 2 i dodaj stronami.</p></div>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Pierwsze równanie mnożymy przez 2: <span class="m"><span class="c">4x − 2y = 2</span></span>.</p><p>Dodajemy do niego drugie równanie: <span class="m"><span class="c">4x − 2y − 4x + 2y</span> <span class="c">= 2 + 3</span></span>, czyli <span class="m"><span class="c">0 = 5</span></span>.</p><p>Gdyby istniała para <span class="m"><span class="c">(x, y)</span></span> spełniająca oba równania, to zachodziłoby <span class="m"><span class="c">0 = 5</span></span>, a to nieprawda. Układ nie ma więc rozwiązań, co należało wykazać.</p></div>
+</section>
+
+<section class="podsumowanie" aria-label="Wynik">
+  <h2 style="margin-top: 0">Twój wynik</h2>
+  <p id="wynik" role="status" aria-live="polite">Włącz obsługę JavaScript w przeglądarce, aby sprawdzać odpowiedzi.</p>
+  <button type="button" class="przycisk drugi" id="od-nowa">Zacznij od nowa</button>
+</section>
+
+<p><a href="../index.html">Wróć do spisu lekcji</a></p>
+</main>
+
+<footer class="stopka-strony">
+  Zakres: podstawa programowa, dział IV „Układy równań”, punkt 1.
+  Treści zadań maturalnych pochodzą z arkuszy Centralnej Komisji Egzaminacyjnej (egzaminy.gov.pl);
+  rozwiązania i komentarze są własne.
+</footer>
+
+<script src="../zadania.js"></script>
+</body>
+</html>

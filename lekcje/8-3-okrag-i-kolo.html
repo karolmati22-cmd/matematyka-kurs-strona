@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>8.3 Okrąg i koło — matura podstawowa z matematyki</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<!-- Plik zbudowany z narzedzia/tresci/8-3.txt - poprawki rób tam. -->
+
+<header class="pasek">
+  <div class="pasek-srodek">
+    <a class="marka" href="../index.html">Matura z matematyki — poziom podstawowy</a>
+    <span class="sciezka">Moduł 8. Planimetria</span>
+  </div>
+</header>
+
+<main>
+<p class="nadtytul">Lekcja 8.3</p>
+<h1>Okrąg i koło</h1>
+<p class="wstep">Zadanie z kątami w okręgu było w każdym z czterech ostatnich arkuszy. Jest warte 1 punkt i robi się je w minutę, jeśli zna się jedno twierdzenie i umie znaleźć promienie.</p>
+
+<h2>Kąt środkowy i wpisany</h2>
+<svg class="rysunek" style="max-width: 275px" viewBox="0 0 262 262" role="img" aria-label="Okrąg o środku O; kąt środkowy AOB dwa razy większy od kąta wpisanego ACB opartego na tym samym łuku"><g stroke="#0f766e" stroke-width="2.2" stroke-linecap="round"><ellipse cx="131.0" cy="131.0" rx="105.0" ry="105.0" fill="none"/><line x1="40.1" y1="183.5" x2="149.3" y2="27.7"/><line x1="211.4" y1="198.4" x2="149.3" y2="27.7"/><line x1="40.1" y1="183.5" x2="131.0" y2="131.0"/><line x1="211.4" y1="198.4" x2="131.0" y2="131.0"/><path d="M110.2 143.0 A24 24 0 0 0 149.4 146.4" fill="none" stroke="#c2410c" stroke-width="1.8"/><path d="M135.5 47.3 A24 24 0 0 0 157.5 50.2" fill="none" stroke="#c2410c" stroke-width="1.8"/></g><g font-family="Cambria Math, Cambria, Times New Roman, serif" font-size="16" text-anchor="middle" stroke="#ffffff" stroke-width="3" paint-order="stroke"><text x="127.6" y="174.9" fill="#9a3412" >2α</text><text x="144.2" y="71.3" fill="#9a3412" >α</text><circle cx="131.0" cy="131.0" r="3.5" fill="#c2410c" stroke="none"/><text x="140.8" y="126.2" fill="#134e4a" font-style="italic">O</text><text x="27.7" y="195.0" fill="#134e4a" font-style="italic">A</text><text x="222.3" y="212.2" fill="#134e4a" font-style="italic">B</text><text x="151.4" y="18.8" fill="#134e4a" font-style="italic">C</text></g></svg>
+<ul class="wzory">
+<li>kąt środkowy to <strong>dwa razy</strong> kąt wpisany<small>gdy oba są oparte na tym samym łuku</small></li>
+<li>kąty wpisane oparte na tym samym łuku<small>są równe</small></li>
+<li>kąt wpisany oparty na średnicy<small>jest prosty, ma 90°</small></li>
+</ul>
+<p><strong>Trójkąt z dwóch promieni jest zawsze równoramienny</strong>, więc kąty przy jego podstawie są równe. To drugi najczęściej używany fakt.</p>
+
+<h2>Styczna, łuk i wycinek</h2>
+<ul class="wzory">
+<li>styczna do okręgu<small>jest prostopadła do promienia poprowadzonego do punktu styczności</small></li>
+<li><span class="m"><span class="c">L = 2πr</span></span>, <span class="m"><span class="c">P = πr<sup>2</sup></span></span><small>długość okręgu i pole koła</small></li>
+<li><span class="m"><span class="c"><span class="ulamek"><span>α</span><span>360°</span></span> · 2πr</span></span><small>długość łuku</small></li>
+<li><span class="m"><span class="c"><span class="ulamek"><span>α</span><span>360°</span></span> · πr<sup>2</sup></span></span><small>pole wycinka</small></li>
+</ul>
+<details class="rozwin"><summary><span>Długość cięciwy</span></summary>
+<p>Cięciwa leży w odległości 3 od środka okręgu o promieniu 5. Prosta prostopadła ze środka dzieli cięciwę na połowy.</p>
+<svg class="rysunek" style="max-width: 275px" viewBox="0 0 262 262" role="img" aria-label="Okrąg o promieniu 5 z cięciwą AB odległą od środka o 3"><g stroke="#0f766e" stroke-width="2.2" stroke-linecap="round"><ellipse cx="131.0" cy="131.0" rx="105.0" ry="105.0" fill="none"/><line x1="47.0" y1="194.0" x2="215.0" y2="194.0"/><line x1="131.0" y1="131.0" x2="215.0" y2="194.0"/><line x1="131.0" y1="131.0" x2="131.0" y2="194.0" stroke-dasharray="5 4"/><path d="M131.0 183.0 L142.0 183.0 L142.0 194.0" fill="none" stroke="#c2410c" stroke-width="1.5"/></g><g font-family="Cambria Math, Cambria, Times New Roman, serif" font-size="16" text-anchor="middle" stroke="#ffffff" stroke-width="3" paint-order="stroke"><text x="180.7" y="157.1" fill="#9a3412" >5</text><text x="145.0" y="167.5" fill="#9a3412" >3</text><circle cx="131.0" cy="131.0" r="3.5" fill="#c2410c" stroke="none"/><text x="131.0" y="122.0" fill="#134e4a" font-style="italic">O</text><text x="33.2" y="201.6" fill="#134e4a" font-style="italic">A</text><text x="228.8" y="201.6" fill="#134e4a" font-style="italic">B</text></g></svg>
+<div class="przyklad"><ul class="kroki">
+<li>Połowa cięciwy: <span class="m"><span class="c"><span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>5<sup>2</sup> − 3<sup>2</sup></span> = 4</span></span></li>
+<li class="wynik-przykladu">Cięciwa ma długość 8.</li>
+</ul></div>
+</details>
+
+<h2>Zadania z matury — krok po kroku</h2>
+<p>Najpierw spróbuj rozwiązać zadanie samodzielnie, a potem porównaj z rozwiązaniem.</p>
+
+<article class="matura"><div class="matura-naglowek"><span>Matura, maj 2025 · zadanie 19</span><span class="ile-pkt">1 pkt</span></div>
+<figure class="wycinek-ramka"><img class="wycinek" src="obrazy/MMAP-2505-zadanie-19.png" width="968" height="794" alt="Zadanie 19. Punkty A, B, C leżą na okręgu o środku O. Kąt BCA ma miarę 50 stopni. Miara kąta ostrego ABO jest równa: A. 20, B. 35, C. 40, D. 50 stopni."><figcaption>Treść zadania: Centralna Komisja Egzaminacyjna, arkusz MMAP-P0-100-A-2505.</figcaption></figure>
+<div class="rozw"><h3>Rozwiązanie</h3>
+<p class="pomysl"><strong>Pomysł:</strong> kąt wpisany daje kąt środkowy <span class="m"><span class="c">AOB</span></span>, a trójkąt <span class="m"><span class="c">ABO</span></span> jest równoramienny.</p>
+<ol class="kroki-m">
+<li><h4>Kąt środkowy</h4>
+<div class="rachunek">
+<span class="m"><span class="c">∡AOB</span> <span class="c">= 2 · 50°</span> <span class="c">= 100°</span></span>
+</div>
+</li>
+<li><h4>Trójkąt z dwóch promieni</h4>
+<p><span class="m"><span class="c">|OA| = |OB|</span></span>, więc kąty przy boku <span class="m"><span class="c">AB</span></span> są równe.</p>
+<div class="rachunek">
+<span class="m"><span class="c">∡ABO</span> <span class="c">= <span class="ulamek"><span>180° − 100°</span><span>2</span></span></span> <span class="c">= 40°</span></span>
+</div>
+</li>
+</ol>
+<p class="odp">Odpowiedź: C</p>
+</div></article>
+
+<article class="matura"><div class="matura-naglowek"><span>Matura próbna, grudzień 2026 · zadanie 15</span><span class="ile-pkt">1 pkt</span></div>
+<figure class="wycinek-ramka"><img class="wycinek" src="obrazy/MMAP-2612-zadanie-15.png" width="968" height="421" alt="Zadanie 15. W okręgu kąt środkowy alfa oraz kąt wpisany beta są oparte na tym samym łuku. Suma ich miar jest równa 135 stopni. Oceń: kąt alfa jest prosty; kąt beta ma miarę 45 stopni."><figcaption>Treść zadania: Centralna Komisja Egzaminacyjna, arkusz MMAP-P0-100-2612.</figcaption></figure>
+<div class="rozw"><h3>Rozwiązanie</h3>
+<p class="pomysl"><strong>Pomysł:</strong> kąt środkowy jest dwa razy większy, więc razem są trzy równe części.</p>
+<ol class="kroki-m">
+<li><h4>Ułóż równanie</h4>
+<div class="rachunek">
+<span class="m"><span class="c">α = 2β</span></span>
+<span class="m"><span class="c">2β + β</span> <span class="c">= 135°</span></span>
+<div class="wiersz"><span class="m"><span class="c">β = 45°</span></span>, a <span class="m"><span class="c">α = 90°</span></span></div>
+</div>
+</li>
+</ol>
+<p class="odp">Odpowiedź: P, P</p>
+</div></article>
+
+<article class="matura"><div class="matura-naglowek"><span>Matura próbna, marzec 2026 · zadanie 20</span><span class="ile-pkt">1 pkt</span></div>
+<figure class="wycinek-ramka"><img class="wycinek" src="obrazy/MMAP-2601-zadanie-20.png" width="968" height="874" alt="Zadanie 20. Punkty A, B, C, D leżą na okręgu o środku O. Punkt K jest punktem przecięcia cięciwy AC i średnicy BD. Kąt COB jest prosty, a kąt AKD ma miarę 78 stopni. Miara kąta ostrego BDA jest równa: A. 45, B. 51, C. 57, D. 78 stopni."><figcaption>Treść zadania: Centralna Komisja Egzaminacyjna, arkusz MMAP-P0-100-2601.</figcaption></figure>
+<div class="rozw"><h3>Rozwiązanie</h3>
+<p class="pomysl"><strong>Pomysł:</strong> szukany kąt jest w trójkącie <span class="m"><span class="c">AKD</span></span>. Jeden kąt już znamy, brakuje kąta przy <span class="m"><span class="c">A</span></span>.</p>
+<ol class="kroki-m">
+<li><h4>Kąt środkowy COD</h4>
+<p><span class="m"><span class="c">BD</span></span> jest średnicą, więc kąty <span class="m"><span class="c">COB</span></span> i <span class="m"><span class="c">COD</span></span> razem mają 180°.</p>
+<div class="rachunek">
+<span class="m"><span class="c">∡COD</span> <span class="c">= 180° − 90°</span> <span class="c">= 90°</span></span>
+</div>
+</li>
+<li><h4>Kąt wpisany CAD</h4>
+<p>Jest oparty na tym samym łuku <span class="m"><span class="c">CD</span></span>.</p>
+<div class="rachunek">
+<span class="m"><span class="c">∡CAD</span> <span class="c">= <span class="ulamek"><span>90°</span><span>2</span></span></span> <span class="c">= 45°</span></span>
+</div>
+</li>
+<li><h4>Suma kątów trójkąta AKD</h4>
+<div class="rachunek">
+<span class="m"><span class="c">∡BDA</span> <span class="c">= 180° − 78° − 45°</span> <span class="c">= 57°</span></span>
+</div>
+</li>
+</ol>
+<p class="odp">Odpowiedź: C</p>
+</div></article>
+
+<h2>Teraz Ty</h2>
+<p>Najpierw znajdź kąt środkowy <span class="m"><span class="c">COA</span></span>, oparty na tym samym łuku co kąt <span class="m"><span class="c">CDA</span></span>.</p>
+
+<article class="matura"><div class="matura-naglowek"><span>Matura, maj 2026 · zadanie 19</span><span class="ile-pkt">1 pkt</span></div>
+<figure class="wycinek-ramka"><img class="wycinek" src="obrazy/MMAP-2605-zadanie-19.png" width="968" height="949" alt="Zadanie 19. Punkty A, B, C, D leżą na okręgu o środku O. Punkt B leży na krótszym łuku AC. Kąt CDA ma miarę 50 stopni, a kąt COB ma miarę 30 stopni. Miara kąta ostrego BOA jest równa: A. 50, B. 60, C. 70, D. 100 stopni."><figcaption>Treść zadania: Centralna Komisja Egzaminacyjna, arkusz MMAP-P0-100-A-2605.</figcaption></figure>
+<div class="rozw"><h3>Rozwiązanie</h3>
+<details class="rozwin"><summary>Pokaż rozwiązanie</summary>
+<ol class="kroki-m">
+<li><h4>Kąt środkowy COA</h4>
+<div class="rachunek">
+<span class="m"><span class="c">∡COA</span> <span class="c">= 2 · 50°</span> <span class="c">= 100°</span></span>
+</div>
+</li>
+<li><h4>Odejmij znaną część</h4>
+<p>Punkt <span class="m"><span class="c">B</span></span> leży na łuku <span class="m"><span class="c">AC</span></span>, więc kąt <span class="m"><span class="c">COA</span></span> składa się z kątów <span class="m"><span class="c">COB</span></span> i <span class="m"><span class="c">BOA</span></span>.</p>
+<div class="rachunek">
+<span class="m"><span class="c">∡BOA</span> <span class="c">= 100° − 30°</span> <span class="c">= 70°</span></span>
+</div>
+</li>
+</ol>
+<p class="odp">Odpowiedź: C</p>
+</details>
+</div></article>
+
+<h2>Najczęstsze błędy</h2>
+<div class="uwaga"><ul class="bledy">
+<li><strong>Różne łuki.</strong> Zanim użyjesz twierdzenia, sprawdź, czy oba kąty są oparte na tym samym łuku.</li>
+<li><strong>Podwajanie w złą stronę.</strong> Większy jest kąt środkowy, ten z wierzchołkiem w środku okręgu.</li>
+<li><strong>Średnica jako promień.</strong> W zadaniu może być podana średnica. Do wzorów wstawiaj jej połowę.</li>
+<li><strong>Obwód a pole.</strong> <span class="m"><span class="c">2πr</span></span> to długość, <span class="m"><span class="c">πr<sup>2</sup></span></span> to pole.</li>
+</ul></div>
+
+<h2>Poćwicz sam</h2>
+<p>Dziewięć krótkich zadań po 1 punkcie i jedno zadanie na dowodzenie. Każde zadanie można sprawdzić tylko raz — najpierw policz na kartce.</p>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 1 <span class="punkty">(1 pkt)</span></h3>
+<p>Kąt środkowy ma miarę 84°. Podaj w stopniach miarę kąta wpisanego opartego na tym samym łuku.</p>
+<p class="wiersz-pol">Miara: <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="42" aria-label="Miara kąta wpisanego"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">84° : 2</span> <span class="c">= 42°</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 2 <span class="punkty">(1 pkt)</span></h3>
+<p>Punkty <span class="m"><span class="c">A</span></span>, <span class="m"><span class="c">B</span></span>, <span class="m"><span class="c">C</span></span> leżą na okręgu, a <span class="m"><span class="c">AB</span></span> jest średnicą. Kąt <span class="m"><span class="c">ABC</span></span> ma 35°. Podaj w stopniach miarę kąta <span class="m"><span class="c">BAC</span></span>.</p>
+<svg class="rysunek" style="max-width: 275px" viewBox="0 0 262 262" role="img" aria-label="Trójkąt ABC wpisany w okrąg, bok AB jest średnicą, kąt przy B ma 35 stopni"><g stroke="#0f766e" stroke-width="2.2" stroke-linecap="round"><ellipse cx="131.0" cy="131.0" rx="105.0" ry="105.0" fill="none"/><line x1="26.0" y1="131.0" x2="236.0" y2="131.0"/><line x1="236.0" y1="131.0" x2="166.9" y2="32.3"/><line x1="26.0" y1="131.0" x2="166.9" y2="32.3"/><path d="M212.0 131.0 A24 24 0 0 1 222.2 111.3" fill="none" stroke="#c2410c" stroke-width="1.8"/></g><g font-family="Cambria Math, Cambria, Times New Roman, serif" font-size="16" text-anchor="middle" stroke="#ffffff" stroke-width="3" paint-order="stroke"><text x="201.4" y="118.0" fill="#9a3412" >35°</text><circle cx="131.0" cy="131.0" r="3.5" fill="#c2410c" stroke="none"/><text x="12.3" y="139.0" fill="#134e4a" font-style="italic">A</text><text x="249.6" y="139.5" fill="#134e4a" font-style="italic">B</text><text x="171.7" y="24.1" fill="#134e4a" font-style="italic">C</text></g></svg>
+<p class="wiersz-pol">Miara: <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="55" aria-label="Miara kąta BAC"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Kąt <span class="m"><span class="c">ACB</span></span> jest oparty na średnicy, więc ma 90°. Zostaje <span class="m"><span class="c">180° − 90° − 35°</span> <span class="c">= 55°</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 3 <span class="punkty">(1 pkt)</span></h3>
+<p>Kąt <span class="m"><span class="c">AOB</span></span> jest kątem środkowym o mierze 130°. Kąt <span class="m"><span class="c">OAB</span></span> ma miarę</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li>65°</li>
+<li>50°</li>
+<li data-poprawna>25°</li>
+<li>130°</li>
+</ol>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Trójkąt <span class="m"><span class="c">AOB</span></span> jest równoramienny: <span class="m"><span class="c"><span class="ulamek"><span>180° − 130°</span><span>2</span></span></span> <span class="c">= 25°</span></span>. Odpowiedź C.</p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 4 <span class="punkty">(1 pkt)</span></h3>
+<p>Pole wycinka koła o promieniu 6 i kącie 60° jest równe</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li data-poprawna><span class="m"><span class="c">6π</span></span></li>
+<li><span class="m"><span class="c">2π</span></span></li>
+<li><span class="m"><span class="c">12π</span></span></li>
+<li><span class="m"><span class="c">36π</span></span></li>
+</ol>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c"><span class="ulamek"><span>60°</span><span>360°</span></span> · 36π</span> <span class="c">= 6π</span></span>. Odpowiedź A.</p></div>
+</section>
+
+<section class="zadanie" data-typ="wybor"><h3>Zadanie 5 <span class="punkty">(1 pkt)</span></h3>
+<p>Łuk okręgu o promieniu 9 ma długość <span class="m"><span class="c">6π</span></span>. Kąt środkowy oparty na tym łuku ma miarę</p>
+<ol class="odpowiedzi dwie-kolumny">
+<li>60°</li>
+<li>90°</li>
+<li>100°</li>
+<li data-poprawna>120°</li>
+</ol>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c"><span class="ulamek"><span>α</span><span>360°</span></span> · 18π</span> <span class="c">= 6π</span></span>, więc <span class="m"><span class="c">α = 120°</span></span>. Odpowiedź D.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 6 <span class="punkty">(1 pkt)</span></h3>
+<p>Z punktu <span class="m"><span class="c">P</span></span> poprowadzono styczną do okręgu o środku <span class="m"><span class="c">O</span></span> i promieniu 8. Punkt styczności to <span class="m"><span class="c">A</span></span>, a <span class="m"><span class="c">|PO| = 17</span></span>. Podaj długość odcinka <span class="m"><span class="c">PA</span></span>.</p>
+<p class="wiersz-pol"><span class="m"><span class="c">|PA| =</span></span> <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="15" aria-label="Długość odcinka PA"></span></p>
+<div class="podpowiedz"><span class="etykieta">Podpowiedź</span><p>Jaki kąt tworzy styczna z promieniem?</p></div>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Kąt <span class="m"><span class="c">PAO</span></span> jest prosty, więc <span class="m"><span class="c">|PA|</span> <span class="c">= <span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>17<sup>2</sup> − 8<sup>2</sup></span></span> <span class="c">= 15</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="pf"><h3>Zadanie 7 <span class="punkty">(1 pkt)</span></h3>
+<p>Oceń prawdziwość zdań. Punkt jest za obie poprawne odpowiedzi.</p>
+<ul class="zdania">
+<li data-odp="P"><span>Jeśli promień koła zwiększymy 3 razy, jego pole wzrośnie 9 razy.</span></li>
+<li data-odp="F"><span>Dwie styczne poprowadzone z jednego punktu mogą mieć odcinki różnej długości.</span></li>
+</ul>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Pierwsze zdanie jest prawdziwe: <span class="m"><span class="c">(3r)<sup>2</sup> = 9r<sup>2</sup></span></span>. Drugie jest fałszywe: odcinki od punktu do punktów styczności są zawsze równe.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 8 <span class="punkty">(1 pkt)</span></h3>
+<p>Cięciwa okręgu o promieniu 13 ma długość 24. W jakiej odległości od środka leży?</p>
+<p class="wiersz-pol">Odległość: <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="5" aria-label="Odległość cięciwy od środka"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Połowa cięciwy to 12, więc odległość to <span class="m"><span class="c"><span class="pierw"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0.5 12.5 L2.8 11 L5.5 19 L9.8 0.4" vector-effect="non-scaling-stroke"/></svg><span class="ukryte">√</span>169 − 144</span></span> <span class="c">= 5</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="liczba"><h3>Zadanie 9 <span class="punkty">(1 pkt)</span></h3>
+<p>Kąt wpisany i kąt środkowy oparte na tym samym łuku różnią się o 38°. Podaj w stopniach miarę kąta środkowego.</p>
+<p class="wiersz-pol">Miara: <span class="prawa-strona"><input class="pole" type="text" inputmode="decimal" autocomplete="off" data-odp="76" aria-label="Miara kąta środkowego"></span></p>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p><span class="m"><span class="c">2β − β = 38°</span></span>, więc <span class="m"><span class="c">β = 38°</span></span>, a kąt środkowy ma <span class="m"><span class="c">76°</span></span>.</p></div>
+</section>
+
+<section class="zadanie" data-typ="otwarte"><h3>Zadanie 10 <span class="punkty">(na dowodzenie, bez punktów)</span></h3>
+<p>Z punktu <span class="m"><span class="c">P</span></span> leżącego poza okręgiem o środku <span class="m"><span class="c">O</span></span> poprowadzono dwie styczne. Punkty styczności to <span class="m"><span class="c">A</span></span> i <span class="m"><span class="c">B</span></span>. Wykaż, że <span class="m"><span class="c">|PA| = |PB|</span></span>.</p>
+<svg class="rysunek" style="max-width: 317px" viewBox="0 0 302 202" role="img" aria-label="Okrąg o środku O i dwie styczne PA oraz PB"><g stroke="#0f766e" stroke-width="2.2" stroke-linecap="round"><ellipse cx="101.0" cy="101.0" rx="75.0" ry="75.0" fill="none"/><line x1="276.0" y1="101.0" x2="133.1" y2="33.2"/><line x1="276.0" y1="101.0" x2="133.1" y2="168.8"/><line x1="101.0" y1="101.0" x2="133.1" y2="33.2"/><line x1="101.0" y1="101.0" x2="133.1" y2="168.8"/><line x1="101.0" y1="101.0" x2="276.0" y2="101.0" stroke-dasharray="5 4"/><path d="M128.4 43.2 L138.4 47.9 L143.1 37.9" fill="none" stroke="#c2410c" stroke-width="1.5"/><path d="M128.4 158.8 L138.4 154.1 L143.1 164.1" fill="none" stroke="#c2410c" stroke-width="1.5"/></g><g font-family="Cambria Math, Cambria, Times New Roman, serif" font-size="16" text-anchor="middle" stroke="#ffffff" stroke-width="3" paint-order="stroke"><text x="87.0" y="106.0" fill="#134e4a" font-style="italic">O</text><text x="290.0" y="106.0" fill="#134e4a" font-style="italic">P</text><text x="127.9" y="25.3" fill="#134e4a" font-style="italic">A</text><text x="127.9" y="186.7" fill="#134e4a" font-style="italic">B</text></g></svg>
+<div class="podpowiedz"><span class="etykieta">Podpowiedź</span><p>Połącz <span class="m"><span class="c">O</span></span> z punktami <span class="m"><span class="c">A</span></span>, <span class="m"><span class="c">B</span></span> i <span class="m"><span class="c">P</span></span>. Jakie trójkąty powstały?</p></div>
+<div class="rozwiazanie"><span class="etykieta">Rozwiązanie</span><p>Styczna jest prostopadła do promienia, więc trójkąty <span class="m"><span class="c">PAO</span></span> i <span class="m"><span class="c">PBO</span></span> są prostokątne.</p><p>Mają wspólną przeciwprostokątną <span class="m"><span class="c">PO</span></span> oraz <span class="m"><span class="c">|OA|</span> <span class="c">= |OB|</span> <span class="c">= r</span></span>.</p><p>Z twierdzenia Pitagorasa <span class="m"><span class="c">|PA|<sup>2</sup></span> <span class="c">= |PO|<sup>2</sup> − r<sup>2</sup></span></span> oraz <span class="m"><span class="c">|PB|<sup>2</sup></span> <span class="c">= |PO|<sup>2</sup> − r<sup>2</sup></span></span>.</p><p>Zatem <span class="m"><span class="c">|PA|<sup>2</sup></span> <span class="c">= |PB|<sup>2</sup></span></span>, a długości są dodatnie, więc <span class="m"><span class="c">|PA| = |PB|</span></span>, co należało wykazać.</p></div>
+</section>
+
+<section class="podsumowanie" aria-label="Wynik">
+  <h2 style="margin-top: 0">Twój wynik</h2>
+  <p id="wynik" role="status" aria-live="polite">Włącz obsługę JavaScript w przeglądarce, aby sprawdzać odpowiedzi.</p>
+  <button type="button" class="przycisk drugi" id="od-nowa">Zacznij od nowa</button>
+</section>
+
+<p><a href="../index.html">Wróć do spisu lekcji</a></p>
+</main>
+
+<footer class="stopka-strony">
+  Zakres: podstawa programowa, dział VIII „Planimetria”, punkty 1, 5 i 6.
+  Treści zadań maturalnych pochodzą z arkuszy Centralnej Komisji Egzaminacyjnej (egzaminy.gov.pl);
+  rozwiązania i komentarze są własne.
+</footer>
+
+<script src="../zadania.js"></script>
+</body>
+</html>
